@@ -1,0 +1,272 @@
+2026-02-23 01:08:33,803-INFO-Baseline process has started
+2026-02-23 01:08:52,415-INFO-Baseline process has started
+2026-02-23 01:23:21,104-INFO-Baseline process has started
+2026-02-23 01:24:40,564-INFO-Baseline process has started
+2026-02-23 01:24:48,247-INFO-Baseline process has started
+2026-02-23 01:24:48,258-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:24:48,259-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:24:48,424-INFO-Pipeline(steps=[('preprocessor',
+                 ColumnTransformer(transformers=[('num',
+                                                  Pipeline(steps=[('imputer',
+                                                                   SimpleImputer()),
+                                                                  ('scalar',
+                                                                   MinMaxScaler())]),
+                                                  ['AQI', 'Defining Site',
+                                                   'Number of Sites Reporting',
+                                                   'Month', 'Day']),
+                                                 ('cat',
+                                                  Pipeline(steps=[('imputer',
+                                                                   SimpleImputer(strategy='most_frequent')),
+                                                                  ('encode',
+                                                                   OrdinalEncoder(handle_unknown='use_encoded_value',
+                                                                                  unknown_value=-1))]),
+                                                  ['Defining Parameter'])])),
+                ('model', RandomForestClassifier(random_state=42))]) is trained successfully
+2026-02-23 01:24:48,450-INFO-Random_Forest was saved at C:\air_quality\Models\all_models\Random_Forest.joblib
+2026-02-23 01:24:48,460-INFO-Prediction is done for Random_Forest
+2026-02-23 01:24:48,473-INFO-Metrics for Random_Forest is saved at C:\air_quality\Metrics
+2026-02-23 01:24:48,475-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:24:48,476-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:24:48,504-INFO-Pipeline(steps=[('preprocessor',
+                 ColumnTransformer(transformers=[('num',
+                                                  Pipeline(steps=[('imputer',
+                                                                   SimpleImputer()),
+                                                                  ('scalar',
+                                                                   MinMaxScaler())]),
+                                                  ['AQI', 'Defining Site',
+                                                   'Number of Sites Reporting',
+                                                   'Month', 'Day']),
+                                                 ('cat',
+                                                  Pipeline(steps=[('imputer',
+                                                                   SimpleImputer(strategy='most_frequent')),
+                                                                  ('encode',
+                                                                   OrdinalEncoder(handle_unknown='use_encoded_value',
+                                                                                  unknown_value=-1))]),
+                                                  ['Defining Parameter'])])),
+                ('model', DecisionTreeClassifier(random_state=42))]) is trained successfully
+2026-02-23 01:24:48,506-INFO-Decision_Tree was saved at C:\air_quality\Models\all_models\Decision_Tree.joblib
+2026-02-23 01:24:48,510-INFO-Prediction is done for Decision_Tree
+2026-02-23 01:24:48,524-INFO-Metrics for Decision_Tree is saved at C:\air_quality\Metrics
+2026-02-23 01:24:48,527-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:24:48,528-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:37:12,449-INFO-Baseline process has started
+2026-02-23 01:38:38,364-INFO-Baseline process has started
+2026-02-23 01:38:38,370-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:38:38,371-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:39:03,587-INFO-Baseline process has started
+2026-02-23 01:39:09,095-INFO-Baseline process has started
+2026-02-23 01:39:09,115-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:39:09,116-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:39:09,236-INFO-Random_Forest is trained successfully
+2026-02-23 01:39:09,259-INFO-Random_Forest was saved at C:\air_quality\Models\all_models\Random_Forest.joblib
+2026-02-23 01:39:09,270-INFO-Prediction is done for Random_Forest
+2026-02-23 01:39:09,279-INFO-Metrics for Random_Forest is saved at C:\air_quality\Metrics
+2026-02-23 01:39:09,281-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:39:09,282-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:39:09,290-INFO-Decision_Tree is trained successfully
+2026-02-23 01:39:09,292-INFO-Decision_Tree was saved at C:\air_quality\Models\all_models\Decision_Tree.joblib
+2026-02-23 01:39:09,295-INFO-Prediction is done for Decision_Tree
+2026-02-23 01:39:09,302-INFO-Metrics for Decision_Tree is saved at C:\air_quality\Metrics
+2026-02-23 01:39:09,304-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:39:09,305-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:40:09,583-INFO-Baseline process has started
+2026-02-23 01:40:09,588-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:40:09,589-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:40:09,818-INFO-Random_Forest is trained successfully
+2026-02-23 01:40:09,849-INFO-Random_Forest was saved at C:\air_quality\Models\all_models\Random_Forest.joblib
+2026-02-23 01:40:09,865-INFO-Prediction is done for Random_Forest
+2026-02-23 01:40:09,875-INFO-Metrics for Random_Forest is saved at C:\air_quality\Metrics
+2026-02-23 01:40:09,877-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:40:09,878-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:40:09,890-INFO-Decision_Tree is trained successfully
+2026-02-23 01:40:09,893-INFO-Decision_Tree was saved at C:\air_quality\Models\all_models\Decision_Tree.joblib
+2026-02-23 01:40:09,896-INFO-Prediction is done for Decision_Tree
+2026-02-23 01:40:09,904-INFO-Metrics for Decision_Tree is saved at C:\air_quality\Metrics
+2026-02-23 01:40:09,906-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:40:09,922-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:40:10,899-INFO-OvO is trained successfully
+2026-02-23 01:40:10,914-INFO-OvO was saved at C:\air_quality\Models\all_models\OvO.joblib
+2026-02-23 01:40:10,919-INFO-Prediction is done for OvO
+2026-02-23 01:40:10,926-INFO-Metrics for OvO is saved at C:\air_quality\Metrics
+2026-02-23 01:40:10,928-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:40:10,928-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:40:11,426-INFO-OvR is trained successfully
+2026-02-23 01:40:11,431-INFO-OvR was saved at C:\air_quality\Models\all_models\OvR.joblib
+2026-02-23 01:40:11,435-INFO-Prediction is done for OvR
+2026-02-23 01:40:11,443-INFO-Metrics for OvR is saved at C:\air_quality\Metrics
+2026-02-23 01:43:35,510-INFO-Baseline process has started
+2026-02-23 01:43:35,515-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:43:35,516-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:43:35,646-INFO-Random_Forest is trained successfully
+2026-02-23 01:43:35,669-INFO-Random_Forest was saved at C:\air_quality\Models\all_models\Random_Forest.joblib
+2026-02-23 01:43:35,680-INFO-Prediction is done for Random_Forest
+2026-02-23 01:43:35,690-INFO-Metrics for Random_Forest is saved at C:\air_quality\Metrics
+2026-02-23 01:43:35,691-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:43:35,692-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:43:35,700-INFO-Decision_Tree is trained successfully
+2026-02-23 01:43:35,702-INFO-Decision_Tree was saved at C:\air_quality\Models\all_models\Decision_Tree.joblib
+2026-02-23 01:43:35,705-INFO-Prediction is done for Decision_Tree
+2026-02-23 01:43:35,713-INFO-Metrics for Decision_Tree is saved at C:\air_quality\Metrics
+2026-02-23 01:43:35,715-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:43:35,716-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:43:36,845-INFO-OvO is trained successfully
+2026-02-23 01:43:36,851-INFO-OvO was saved at C:\air_quality\Models\all_models\OvO.joblib
+2026-02-23 01:43:36,855-INFO-Prediction is done for OvO
+2026-02-23 01:43:36,864-INFO-Metrics for OvO is saved at C:\air_quality\Metrics
+2026-02-23 01:43:36,865-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:43:36,866-INFO-Numeric and Categorical Pipelines are done 
+2026-02-23 01:43:37,470-INFO-OvR is trained successfully
+2026-02-23 01:43:37,474-INFO-OvR was saved at C:\air_quality\Models\all_models\OvR.joblib
+2026-02-23 01:43:37,478-INFO-Prediction is done for OvR
+2026-02-23 01:43:37,485-INFO-Metrics for OvR is saved at C:\air_quality\Metrics
+2026-02-24 04:53:24,212-INFO-Baseline process has started
+2026-02-24 04:53:24,230-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 04:53:24,231-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 04:53:24,526-INFO-Random_Forest is trained successfully
+2026-02-24 04:53:24,548-INFO-Random_Forest was saved at C:\air_quality\Models\all_models\Random_Forest.joblib
+2026-02-24 04:53:24,562-INFO-Prediction is done for Random_Forest
+2026-02-24 04:53:24,570-INFO-Metrics for Random_Forest is saved at C:\air_quality\Metrics
+2026-02-24 04:53:24,572-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 04:53:24,572-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 04:53:24,582-INFO-Decision_Tree is trained successfully
+2026-02-24 04:53:24,584-INFO-Decision_Tree was saved at C:\air_quality\Models\all_models\Decision_Tree.joblib
+2026-02-24 04:53:24,585-INFO-Prediction is done for Decision_Tree
+2026-02-24 04:53:24,591-INFO-Metrics for Decision_Tree is saved at C:\air_quality\Metrics
+2026-02-24 04:53:24,593-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 04:53:24,594-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 04:53:25,773-INFO-OvO is trained successfully
+2026-02-24 04:53:25,781-INFO-OvO was saved at C:\air_quality\Models\all_models\OvO.joblib
+2026-02-24 04:53:25,786-INFO-Prediction is done for OvO
+2026-02-24 04:53:25,795-INFO-Metrics for OvO is saved at C:\air_quality\Metrics
+2026-02-24 04:53:25,797-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 04:53:25,799-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 04:53:26,780-INFO-OvR is trained successfully
+2026-02-24 04:53:26,784-INFO-OvR was saved at C:\air_quality\Models\all_models\OvR.joblib
+2026-02-24 04:53:26,786-INFO-Prediction is done for OvR
+2026-02-24 04:53:26,791-INFO-Metrics for OvR is saved at C:\air_quality\Metrics
+2026-02-24 05:03:39,773-INFO-Baseline process has started
+2026-02-24 05:03:39,778-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:03:39,779-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:03:39,900-INFO-Random_Forest is trained successfully
+2026-02-24 05:03:39,922-INFO-Random_Forest was saved at C:\air_quality\Models\all_models\Random_Forest.joblib
+2026-02-24 05:03:39,931-INFO-Prediction is done for Random_Forest
+2026-02-24 05:03:39,940-INFO-Metrics for Random_Forest is saved at C:\air_quality\Metrics
+2026-02-24 05:03:39,942-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:03:39,943-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:03:39,951-INFO-Decision_Tree is trained successfully
+2026-02-24 05:03:39,952-INFO-Decision_Tree was saved at C:\air_quality\Models\all_models\Decision_Tree.joblib
+2026-02-24 05:03:39,955-INFO-Prediction is done for Decision_Tree
+2026-02-24 05:03:39,962-INFO-Metrics for Decision_Tree is saved at C:\air_quality\Metrics
+2026-02-24 05:03:39,963-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:03:39,964-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:03:40,973-INFO-OvO is trained successfully
+2026-02-24 05:03:40,979-INFO-OvO was saved at C:\air_quality\Models\all_models\OvO.joblib
+2026-02-24 05:03:40,986-INFO-Prediction is done for OvO
+2026-02-24 05:03:40,996-INFO-Metrics for OvO is saved at C:\air_quality\Metrics
+2026-02-24 05:03:40,997-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:03:40,998-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:03:41,535-INFO-OvR is trained successfully
+2026-02-24 05:03:41,539-INFO-OvR was saved at C:\air_quality\Models\all_models\OvR.joblib
+2026-02-24 05:03:41,543-INFO-Prediction is done for OvR
+2026-02-24 05:03:41,550-INFO-Metrics for OvR is saved at C:\air_quality\Metrics
+2026-02-24 05:06:56,019-INFO-Baseline process has started
+2026-02-24 05:07:47,586-INFO-Baseline process has started
+2026-02-24 05:07:47,591-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:07:47,592-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:07:47,710-INFO-Random_Forest is trained successfully
+2026-02-24 05:07:47,734-INFO-Random_Forest was saved at C:\air_quality\Models\base_models\Random_Forest.joblib
+2026-02-24 05:07:47,743-INFO-Prediction is done for Random_Forest
+2026-02-24 05:07:47,753-INFO-Metrics for Random_Forest is saved at C:\air_quality\Metrics\Base_metrics
+2026-02-24 05:07:47,755-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:07:47,756-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:07:47,764-INFO-Decision_Tree is trained successfully
+2026-02-24 05:07:47,766-INFO-Decision_Tree was saved at C:\air_quality\Models\base_models\Decision_Tree.joblib
+2026-02-24 05:07:47,769-INFO-Prediction is done for Decision_Tree
+2026-02-24 05:07:47,777-INFO-Metrics for Decision_Tree is saved at C:\air_quality\Metrics\Base_metrics
+2026-02-24 05:07:47,778-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:07:47,779-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:07:48,774-INFO-OvO is trained successfully
+2026-02-24 05:07:48,781-INFO-OvO was saved at C:\air_quality\Models\base_models\OvO.joblib
+2026-02-24 05:07:48,787-INFO-Prediction is done for OvO
+2026-02-24 05:07:48,797-INFO-Metrics for OvO is saved at C:\air_quality\Metrics\Base_metrics
+2026-02-24 05:07:48,799-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:07:48,800-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:07:49,387-INFO-OvR is trained successfully
+2026-02-24 05:07:49,391-INFO-OvR was saved at C:\air_quality\Models\base_models\OvR.joblib
+2026-02-24 05:07:49,395-INFO-Prediction is done for OvR
+2026-02-24 05:07:49,403-INFO-Metrics for OvR is saved at C:\air_quality\Metrics\Base_metrics
+2026-02-24 05:08:03,315-INFO-Baseline process has started
+2026-02-24 05:08:03,326-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:08:03,327-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:08:03,635-INFO-Random_Forest is trained successfully
+2026-02-24 05:08:03,658-INFO-Random_Forest was saved at C:\air_quality\Models\base_models\Random_Forest.joblib
+2026-02-24 05:08:03,672-INFO-Prediction is done for Random_Forest
+2026-02-24 05:08:03,679-INFO-Metrics for Random_Forest is saved at C:\air_quality\Metrics\Base_metrics
+2026-02-24 05:08:03,681-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:08:03,682-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:08:03,691-INFO-Decision_Tree is trained successfully
+2026-02-24 05:08:03,693-INFO-Decision_Tree was saved at C:\air_quality\Models\base_models\Decision_Tree.joblib
+2026-02-24 05:08:03,694-INFO-Prediction is done for Decision_Tree
+2026-02-24 05:08:03,700-INFO-Metrics for Decision_Tree is saved at C:\air_quality\Metrics\Base_metrics
+2026-02-24 05:08:03,702-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:08:03,703-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:08:04,872-INFO-OvO is trained successfully
+2026-02-24 05:08:04,877-INFO-OvO was saved at C:\air_quality\Models\base_models\OvO.joblib
+2026-02-24 05:08:04,881-INFO-Prediction is done for OvO
+2026-02-24 05:08:04,886-INFO-Metrics for OvO is saved at C:\air_quality\Metrics\Base_metrics
+2026-02-24 05:08:04,888-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:08:04,888-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:08:05,829-INFO-OvR is trained successfully
+2026-02-24 05:08:05,832-INFO-OvR was saved at C:\air_quality\Models\base_models\OvR.joblib
+2026-02-24 05:08:05,835-INFO-Prediction is done for OvR
+2026-02-24 05:08:05,840-INFO-Metrics for OvR is saved at C:\air_quality\Metrics\Base_metrics
+2026-02-24 05:09:47,078-INFO-Baseline process has started
+2026-02-24 05:09:47,089-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:09:47,090-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:09:47,406-INFO-Random_Forest is trained successfully
+2026-02-24 05:09:47,429-INFO-Random_Forest was saved at C:\air_quality\Models\base_models\Random_Forest.joblib
+2026-02-24 05:09:47,443-INFO-Prediction is done for Random_Forest
+2026-02-24 05:09:47,450-INFO-Metrics for Random_Forest is saved at C:\air_quality\Metrics\Base_metrics
+2026-02-24 05:09:47,451-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:09:47,452-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:09:47,462-INFO-Decision_Tree is trained successfully
+2026-02-24 05:09:47,463-INFO-Decision_Tree was saved at C:\air_quality\Models\base_models\Decision_Tree.joblib
+2026-02-24 05:09:47,465-INFO-Prediction is done for Decision_Tree
+2026-02-24 05:09:47,471-INFO-Metrics for Decision_Tree is saved at C:\air_quality\Metrics\Base_metrics
+2026-02-24 05:09:47,472-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:09:47,473-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:09:48,638-INFO-OvO is trained successfully
+2026-02-24 05:09:48,644-INFO-OvO was saved at C:\air_quality\Models\base_models\OvO.joblib
+2026-02-24 05:09:48,647-INFO-Prediction is done for OvO
+2026-02-24 05:09:48,653-INFO-Metrics for OvO is saved at C:\air_quality\Metrics\Base_metrics
+2026-02-24 05:09:48,654-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:09:48,655-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:09:49,595-INFO-OvR is trained successfully
+2026-02-24 05:09:49,598-INFO-OvR was saved at C:\air_quality\Models\base_models\OvR.joblib
+2026-02-24 05:09:49,601-INFO-Prediction is done for OvR
+2026-02-24 05:09:49,606-INFO-Metrics for OvR is saved at C:\air_quality\Metrics\Base_metrics
+2026-02-24 05:12:55,476-INFO-Baseline process has started
+2026-02-24 05:12:55,481-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:12:55,482-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:12:55,602-INFO-Random_Forest is trained successfully
+2026-02-24 05:12:55,624-INFO-Random_Forest was saved at C:\air_quality\Models\base_models\Random_Forest.joblib
+2026-02-24 05:12:55,634-INFO-Prediction is done for Random_Forest
+2026-02-24 05:12:55,643-INFO-Metrics for Random_Forest is saved at C:\air_quality\Metrics\Base_metrics
+2026-02-24 05:12:55,644-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:12:55,645-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:12:55,653-INFO-Decision_Tree is trained successfully
+2026-02-24 05:12:55,655-INFO-Decision_Tree was saved at C:\air_quality\Models\base_models\Decision_Tree.joblib
+2026-02-24 05:12:55,658-INFO-Prediction is done for Decision_Tree
+2026-02-24 05:12:55,665-INFO-Metrics for Decision_Tree is saved at C:\air_quality\Metrics\Base_metrics
+2026-02-24 05:12:55,666-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:12:55,667-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:12:56,621-INFO-OvO is trained successfully
+2026-02-24 05:12:56,626-INFO-OvO was saved at C:\air_quality\Models\base_models\OvO.joblib
+2026-02-24 05:12:56,631-INFO-Prediction is done for OvO
+2026-02-24 05:12:56,638-INFO-Metrics for OvO is saved at C:\air_quality\Metrics\Base_metrics
+2026-02-24 05:12:56,640-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:12:56,641-INFO-Numeric and Categorical Pipelines are done 
+2026-02-24 05:12:57,146-INFO-OvR is trained successfully
+2026-02-24 05:12:57,150-INFO-OvR was saved at C:\air_quality\Models\base_models\OvR.joblib
+2026-02-24 05:12:57,153-INFO-Prediction is done for OvR
+2026-02-24 05:12:57,160-INFO-Metrics for OvR is saved at C:\air_quality\Metrics\Base_metrics

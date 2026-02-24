@@ -1,0 +1,2501 @@
+State Name,county Name,State Code,County Code,Date,AQI,Category,Defining Parameter,Defining Site,Number of Sites Reporting,Year
+Washington,King,53,33,2020-03-04,51,Moderate,PM2.5,53-033-0057,10,2020
+Idaho,Ada,16,1,2020-04-13,41,Good,Ozone,16-001-0017,5,2020
+Arkansas,Ashley,5,3,2020-10-15,48,Good,PM2.5,05-003-0005,1,2020
+Massachusetts,Bristol,25,5,2020-11-11,30,Good,Ozone,25-005-1006,2,2020
+Idaho,Idaho,16,49,2020-12-22,31,Good,Ozone,16-049-9991,3,2020
+Idaho,Bonner,16,17,2020-01-19,37,Good,PM2.5,16-017-0003,1,2020
+Alaska,Denali ,2,68,2020-04-29,43,Good,Ozone,02-068-0003,1,2020
+California,Tulare,6,107,2020-11-29,85,Moderate,PM2.5,06-107-2002,4,2020
+Wisconsin,Dane,55,25,2020-06-14,43,Good,Ozone,55-025-0041,2,2020
+Kansas,Sedgwick,20,173,2020-09-07,48,Good,PM2.5,20-173-0010,2,2020
+Illinois,Kane,17,89,2020-05-11,34,Good,Ozone,17-089-0005,1,2020
+Colorado,Jefferson,8,59,2020-06-19,42,Good,Ozone,08-059-0011,3,2020
+Alaska,Bethel ,2,50,2020-03-10,5,Good,PM10,02-050-0001,1,2020
+Florida,Bay,12,5,2020-04-21,44,Good,Ozone,12-005-0006,1,2020
+California,Los Angeles,6,37,2020-09-11,223,Very Unhealthy,PM2.5,06-037-0016,16,2020
+Illinois,Macoupin,17,117,2020-01-19,1,Good,NO2,17-117-0002,1,2020
+Michigan,Kalamazoo,26,77,2020-07-05,109,Unhealthy for Sensitive Groups,PM2.5,26-077-0008,1,2020
+Indiana,Henry,18,65,2020-08-13,52,Moderate,PM2.5,18-065-0003,1,2020
+West Virginia,Kanawha,54,39,2020-05-15,44,Good,Ozone,54-039-0020,2,2020
+Illinois,Winnebago,17,201,2020-05-13,44,Good,Ozone,17-201-2001,2,2020
+District Of Columbia,District of Columbia,11,1,2020-05-16,48,Good,Ozone,11-001-0043,5,2020
+Missouri,Jefferson,29,99,2020-08-12,46,Good,PM2.5,29-099-0019,1,2020
+Minnesota,Cass,27,21,2020-03-06,23,Good,PM2.5,27-021-3410,1,2020
+California,Sutter,6,101,2020-11-19,28,Good,PM2.5,06-101-0003,1,2020
+Oregon,Linn,41,43,2020-08-11,28,Good,PM2.5,41-043-2003,3,2020
+Oregon,Klamath,41,35,2020-01-27,39,Good,PM2.5,41-035-0004,1,2020
+Wyoming,Platte,56,31,2020-10-17,7,Good,PM10,56-031-0805,1,2020
+Texas,Harrison,48,203,2020-07-01,71,Moderate,PM2.5,48-203-0002,1,2020
+Montana,Phillips,30,71,2020-11-06,22,Good,Ozone,30-071-0010,1,2020
+Puerto Rico,Caguas,72,25,2020-11-04,10,Good,CO,72-025-0007,1,2020
+California,San Luis Obispo,6,79,2020-01-09,31,Good,Ozone,06-079-8006,10,2020
+Texas,Tarrant,48,439,2020-09-08,57,Moderate,PM2.5,48-439-1002,6,2020
+Alaska,Matanuska-Susitna ,2,170,2020-09-07,0,Good,PM2.5,02-170-0008,1,2020
+Arizona,Pima,4,19,2020-03-30,58,Moderate,Ozone,04-019-1030,15,2020
+Illinois,Clark,17,23,2020-04-01,28,Good,Ozone,17-023-0001,1,2020
+Pennsylvania,Centre,42,27,2020-02-20,36,Good,Ozone,42-027-9991,2,2020
+Ohio,Greene,39,57,2020-03-09,42,Good,Ozone,39-057-0006,1,2020
+Colorado,Douglas,8,35,2020-11-09,35,Good,Ozone,08-035-0004,1,2020
+Iowa,Johnson,19,103,2020-03-19,33,Good,PM2.5,19-103-2001,1,2020
+Oklahoma,Johnston,40,69,2020-09-01,32,Good,Ozone,40-069-0324,1,2020
+Ohio,Washington,39,167,2020-10-25,16,Good,Ozone,39-167-0004,1,2020
+Kentucky,Edmonson,21,61,2020-03-11,23,Good,Ozone,21-061-0501,1,2020
+Arkansas,Pulaski,5,119,2020-01-19,34,Good,Ozone,05-119-0007,3,2020
+Maine,Oxford,23,17,2020-12-11,36,Good,PM2.5,23-017-2011,1,2020
+Indiana,Madison,18,95,2020-05-04,29,Good,Ozone,18-095-0010,2,2020
+Wyoming,Laramie,56,21,2020-04-15,37,Good,Ozone,56-021-0003,3,2020
+Indiana,Howard,18,67,2020-12-26,40,Good,PM2.5,18-067-0004,1,2020
+Michigan,Keweenaw,26,83,2020-09-06,18,Good,PM2.5,26-083-9000,1,2020
+North Dakota,Burke,38,13,2020-11-14,36,Good,PM2.5,38-013-0004,1,2020
+Arizona,Gila,4,7,2020-08-30,49,Good,Ozone,04-007-0010,4,2020
+Texas,Montgomery,48,339,2020-03-19,57,Moderate,PM2.5,48-339-0078,1,2020
+Kansas,Trego,20,195,2020-09-12,44,Good,Ozone,20-195-0001,1,2020
+Colorado,Fremont,8,43,2020-12-05,11,Good,PM10,08-043-0003,1,2020
+Idaho,Bannock,16,5,2020-08-07,38,Good,Ozone,16-005-0015,1,2020
+South Carolina,Aiken,45,3,2020-09-23,34,Good,Ozone,45-003-0003,1,2020
+New Jersey,Cumberland,34,11,2020-07-31,42,Good,PM2.5,34-011-0007,1,2020
+Massachusetts,Suffolk,25,25,2020-01-06,44,Good,PM2.5,25-025-0044,3,2020
+Florida,Lee,12,71,2020-07-02,56,Moderate,PM2.5,12-071-0005,3,2020
+Oklahoma,Tulsa,40,143,2020-06-23,47,Good,Ozone,40-143-0178,3,2020
+Kentucky,Perry,21,193,2020-03-05,36,Good,Ozone,21-193-0003,1,2020
+Texas,Dallas,48,113,2020-09-20,57,Moderate,PM2.5,48-113-0069,4,2020
+Pennsylvania,Allegheny,42,3,2020-03-17,52,Moderate,PM2.5,42-003-1376,10,2020
+Tennessee,Knox,47,93,2020-03-16,35,Good,PM2.5,47-093-1013,5,2020
+South Carolina,Greenville,45,45,2020-03-18,63,Moderate,PM2.5,45-045-0015,2,2020
+Kentucky,Pulaski,21,199,2020-07-20,55,Moderate,PM2.5,21-199-0003,1,2020
+Pennsylvania,Montgomery,42,91,2020-03-28,37,Good,Ozone,42-091-0013,1,2020
+California,Glenn,6,21,2020-01-25,57,Moderate,PM2.5,06-021-0003,1,2020
+Georgia,Houston,13,153,2020-09-24,43,Good,PM2.5,13-153-0001,1,2020
+Idaho,Benewah,16,9,2020-06-24,32,Good,PM2.5,16-009-0010,1,2020
+South Carolina,York,45,91,2020-03-25,33,Good,Ozone,45-091-0008,2,2020
+Minnesota,Beltrami,27,7,2020-12-21,43,Good,PM2.5,27-007-2304,1,2020
+Missouri,Cass,29,37,2020-03-17,39,Good,PM2.5,29-037-0003,1,2020
+Montana,Flathead,30,29,2020-01-04,36,Good,Ozone,30-029-8001,4,2020
+California,Stanislaus,6,99,2020-08-19,70,Moderate,PM2.5,06-099-0006,2,2020
+Iowa,Johnson,19,103,2020-04-09,29,Good,PM2.5,19-103-2001,1,2020
+Wyoming,Big Horn,56,3,2020-12-02,29,Good,Ozone,56-003-0002,1,2020
+Oregon,Douglas,41,19,2020-02-15,42,Good,PM2.5,41-019-0002,1,2020
+South Carolina,Lexington,45,63,2020-11-22,57,Moderate,PM2.5,45-063-0008,2,2020
+South Carolina,Lexington,45,63,2020-07-26,32,Good,PM2.5,45-063-0008,2,2020
+Ohio,Hamilton,39,61,2020-10-13,43,Good,PM2.5,39-061-0040,6,2020
+Washington,Snohomish,53,61,2020-08-10,28,Good,PM2.5,53-061-1007,3,2020
+Maryland,Prince George's,24,33,2020-09-27,21,Good,Ozone,24-033-9991,3,2020
+Michigan,Tuscola,26,157,2020-03-25,40,Good,Ozone,26-157-9991,1,2020
+Iowa,Montgomery,19,137,2020-02-02,21,Good,PM2.5,19-137-0002,1,2020
+Wisconsin,Brown,55,9,2020-02-10,57,Moderate,PM2.5,55-009-0005,1,2020
+Washington,Lewis,53,41,2020-01-06,7,Good,PM2.5,53-041-0004,1,2020
+Tennessee,Hamilton,47,65,2020-09-22,41,Good,Ozone,47-065-4003,3,2020
+New York,Jefferson,36,45,2020-12-04,26,Good,Ozone,36-045-0002,1,2020
+Mississippi,Forrest,28,35,2020-12-29,52,Moderate,PM2.5,28-035-0004,1,2020
+Arizona,Coconino,4,5,2020-11-10,33,Good,Ozone,04-005-1008,1,2020
+Indiana,Howard,18,67,2020-06-14,42,Good,Ozone,18-067-0004,1,2020
+Illinois,Lake,17,97,2020-03-16,24,Good,Ozone,17-097-1007,1,2020
+Kansas,Ford,20,57,2020-05-10,13,Good,PM10,20-057-0002,1,2020
+North Carolina,Montgomery,37,123,2020-06-04,39,Good,Ozone,37-123-9991,1,2020
+Kentucky,Bullitt,21,29,2020-03-01,50,Good,Ozone,21-029-0006,1,2020
+Illinois,Winnebago,17,201,2020-02-24,42,Good,PM2.5,17-201-0118,1,2020
+California,San Bernardino,6,71,2020-02-15,82,Moderate,PM2.5,06-071-0027,16,2020
+Kansas,Sedgwick,20,173,2020-04-16,44,Good,Ozone,20-173-0010,2,2020
+Ohio,Washington,39,167,2020-03-09,46,Good,Ozone,39-167-0004,1,2020
+Illinois,Will,17,197,2020-04-13,40,Good,Ozone,17-197-1011,2,2020
+Wyoming,Natrona,56,25,2020-11-13,41,Good,Ozone,56-025-0100,2,2020
+Texas,Denton,48,121,2020-07-12,50,Good,Ozone,48-121-1032,2,2020
+Pennsylvania,Wyoming,42,131,2020-09-12,30,Good,PM2.5,42-131-0010,1,2020
+Mississippi,Hinds,28,49,2020-04-15,48,Good,PM2.5,28-049-0021,2,2020
+Pennsylvania,Lehigh,42,77,2020-01-01,29,Good,Ozone,42-077-0004,1,2020
+North Carolina,Alexander,37,3,2020-10-30,29,Good,Ozone,37-003-0005,1,2020
+New York,Wayne,36,117,2020-02-17,35,Good,Ozone,36-117-3001,1,2020
+Louisiana,St. Bernard,22,87,2020-08-08,57,Moderate,PM2.5,22-087-0007,2,2020
+Louisiana,Lafayette,22,55,2020-01-21,33,Good,Ozone,22-055-0007,1,2020
+Pennsylvania,Fayette,42,51,2020-02-12,58,Moderate,PM2.5,42-051-0524,1,2020
+Arkansas,Garland,5,51,2020-08-13,45,Good,PM2.5,05-051-0003,1,2020
+Kentucky,Bullitt,21,29,2020-08-01,28,Good,Ozone,21-029-0006,1,2020
+New Mexico,Valencia,35,61,2020-03-09,42,Good,Ozone,35-061-0008,1,2020
+Vermont,Rutland,50,21,2020-10-07,37,Good,Ozone,50-021-0002,1,2020
+Oregon,Linn,41,43,2020-03-11,52,Moderate,PM2.5,41-043-2003,3,2020
+Minnesota,Scott,27,139,2020-11-04,23,Good,Ozone,27-139-0505,1,2020
+Kentucky,Campbell,21,37,2020-05-30,33,Good,Ozone,21-037-3002,1,2020
+Connecticut,New Haven,9,9,2020-01-11,55,Moderate,PM2.5,09-009-0027,2,2020
+Oklahoma,Cleveland,40,27,2020-09-09,14,Good,PM2.5,40-027-0049,1,2020
+Pennsylvania,Wyoming,42,131,2020-08-13,37,Good,PM2.5,42-131-0010,1,2020
+Colorado,Douglas,8,35,2020-10-19,60,Moderate,PM2.5,08-035-0004,1,2020
+North Carolina,Swain,37,173,2020-10-28,47,Good,PM2.5,37-173-0002,2,2020
+Kentucky,Carter,21,43,2020-09-07,33,Good,Ozone,21-043-0500,1,2020
+Colorado,San Miguel,8,113,2020-07-23,45,Good,Ozone,08-113-0008,2,2020
+Washington,Clark,53,11,2020-02-10,56,Moderate,PM2.5,53-011-0024,2,2020
+Indiana,Hamilton,18,57,2020-04-10,37,Good,Ozone,18-057-0006,2,2020
+Maryland,Washington,24,43,2020-06-19,35,Good,Ozone,24-043-0009,1,2020
+Utah,Uintah,49,47,2020-07-23,46,Good,Ozone,49-047-7022,7,2020
+Washington,Jefferson,53,31,2020-07-26,26,Good,PM2.5,53-031-0003,1,2020
+Montana,Yellowstone,30,111,2020-11-26,35,Good,PM2.5,30-111-0087,1,2020
+Colorado,Delta,8,29,2020-11-12,39,Good,Ozone,08-029-0007,1,2020
+Florida,Liberty,12,77,2020-08-05,34,Good,Ozone,12-077-9991,1,2020
+Utah,Salt Lake,49,35,2020-03-04,49,Good,PM2.5,49-035-4002,6,2020
+Washington,Walla Walla,53,71,2020-12-30,25,Good,PM2.5,53-071-0005,2,2020
+Minnesota,Mille Lacs,27,95,2020-07-04,37,Good,Ozone,27-095-3051,1,2020
+Pennsylvania,Washington,42,125,2020-04-17,54,Moderate,PM2.5,42-125-0005,3,2020
+Oregon,Wasco,41,65,2020-07-13,23,Good,PM2.5,41-065-0007,1,2020
+Nevada,White Pine,32,33,2020-07-13,44,Good,Ozone,32-033-0101,1,2020
+New York,Richmond,36,85,2020-10-16,25,Good,Ozone,36-085-0111,2,2020
+Utah,Garfield,49,17,2020-04-19,44,Good,Ozone,49-017-0006,1,2020
+Pennsylvania,Armstrong,42,5,2020-10-16,31,Good,Ozone,42-005-0001,1,2020
+Tennessee,Shelby,47,157,2020-04-05,65,Moderate,PM2.5,47-157-0100,5,2020
+Michigan,Macomb,26,99,2020-12-26,25,Good,PM2.5,26-099-0009,1,2020
+Oregon,Union,41,61,2020-04-06,19,Good,PM2.5,41-061-0123,2,2020
+Oregon,Harney,41,25,2020-01-10,51,Moderate,PM2.5,41-025-0003,1,2020
+Ohio,Allen,39,3,2020-04-27,44,Good,Ozone,39-003-0009,1,2020
+Utah,Duchesne,49,13,2020-06-12,48,Good,Ozone,49-013-7011,2,2020
+Washington,Clark,53,11,2020-04-20,39,Good,PM2.5,53-011-0024,2,2020
+California,Ventura,6,111,2020-04-13,36,Good,Ozone,06-111-2002,5,2020
+Minnesota,Goodhue,27,49,2020-05-23,36,Good,Ozone,27-049-5302,1,2020
+New Hampshire,Grafton,33,9,2020-04-05,31,Good,Ozone,33-009-9991,2,2020
+Virginia,Hanover,51,85,2020-09-10,19,Good,Ozone,51-085-0003,1,2020
+Florida,Escambia,12,33,2020-09-06,63,Moderate,PM2.5,12-033-0004,2,2020
+Arizona,Yavapai,4,25,2020-01-27,38,Good,Ozone,04-025-8034,1,2020
+California,Imperial,6,25,2020-03-15,40,Good,Ozone,06-025-0005,5,2020
+Nevada,Nye,32,23,2020-02-06,14,Good,PM10,32-023-0014,4,2020
+New Jersey,Union,34,39,2020-09-26,52,Moderate,PM2.5,34-039-2003,3,2020
+Florida,Brevard,12,9,2020-11-11,51,Moderate,PM2.5,12-009-0007,2,2020
+Washington,Jefferson,53,31,2020-07-25,25,Good,PM2.5,53-031-0003,1,2020
+Oregon,Marion,41,47,2020-09-22,28,Good,Ozone,41-047-0004,3,2020
+Oklahoma,Creek,40,37,2020-02-27,38,Good,Ozone,40-037-0144,1,2020
+Idaho,Jerome,16,53,2020-03-05,14,Good,PM2.5,16-053-0003,1,2020
+Colorado,Montezuma,8,83,2020-11-06,39,Good,Ozone,08-083-0101,3,2020
+Kansas,Sherman,20,181,2020-01-07,15,Good,PM10,20-181-0003,1,2020
+Georgia,Houston,13,153,2020-01-14,32,Good,PM2.5,13-153-0001,1,2020
+Ohio,Scioto,39,145,2020-04-22,16,Good,PM10,39-145-0021,3,2020
+Pennsylvania,Centre,42,27,2020-08-02,35,Good,Ozone,42-027-9991,2,2020
+Louisiana,Calcasieu,22,19,2020-03-11,46,Good,PM2.5,22-019-0008,3,2020
+Wisconsin,Marathon,55,73,2020-09-11,29,Good,Ozone,55-073-0012,1,2020
+Idaho,Benewah,16,9,2020-08-23,37,Good,PM2.5,16-009-0010,1,2020
+Georgia,Cobb,13,67,2020-10-16,34,Good,Ozone,13-067-0003,1,2020
+Utah,Utah,49,49,2020-04-23,43,Good,Ozone,49-049-5010,2,2020
+Massachusetts,Berkshire,25,3,2020-10-26,23,Good,PM2.5,25-003-6001,2,2020
+Pennsylvania,Philadelphia,42,101,2020-08-27,56,Moderate,PM2.5,42-101-0076,6,2020
+Idaho,Lemhi,16,59,2020-05-01,22,Good,PM2.5,16-059-0004,1,2020
+Virginia,Prince William,51,153,2020-02-13,30,Good,Ozone,51-153-0009,1,2020
+Pennsylvania,Adams,42,1,2020-11-01,39,Good,PM2.5,42-001-0001,2,2020
+Kansas,Sumner,20,191,2020-08-20,58,Moderate,PM2.5,20-191-0002,1,2020
+Tennessee,Knox,47,93,2020-07-11,42,Good,Ozone,47-093-0021,5,2020
+Idaho,Benewah,16,9,2020-06-08,15,Good,PM2.5,16-009-0010,1,2020
+Arkansas,Polk,5,113,2020-08-05,36,Good,Ozone,05-113-0003,1,2020
+Tennessee,Dyer,47,45,2020-01-13,14,Good,PM2.5,47-045-0004,1,2020
+Indiana,Delaware,18,35,2020-05-30,31,Good,Ozone,18-035-0010,2,2020
+Indiana,Lake,18,89,2020-04-19,47,Good,PM2.5,18-089-0034,4,2020
+South Carolina,Darlington,45,31,2020-09-28,23,Good,Ozone,45-031-0003,1,2020
+Vermont,Windham,50,25,2020-04-18,16,Good,PM2.5,50-025-9000,1,2020
+Ohio,Montgomery,39,113,2020-07-03,80,Moderate,Ozone,39-113-0037,2,2020
+Missouri,Boone,29,19,2020-10-03,17,Good,Ozone,29-019-0011,1,2020
+Illinois,Macoupin,17,117,2020-10-24,28,Good,Ozone,17-117-0002,1,2020
+North Carolina,Forsyth,37,67,2020-03-12,46,Good,PM2.5,37-067-0030,3,2020
+District Of Columbia,District of Columbia,11,1,2020-03-24,34,Good,Ozone,11-001-0043,5,2020
+West Virginia,Berkeley,54,3,2020-03-15,31,Good,Ozone,54-003-0003,1,2020
+Maine,Knox,23,13,2020-07-10,16,Good,Ozone,23-013-0004,1,2020
+Kentucky,Perry,21,193,2020-03-03,38,Good,Ozone,21-193-0003,1,2020
+Louisiana,Lafayette,22,55,2020-11-19,57,Moderate,PM2.5,22-055-0007,1,2020
+Kentucky,Trigg,21,221,2020-12-31,23,Good,Ozone,21-221-9991,1,2020
+California,Amador,6,5,2020-08-05,36,Good,Ozone,06-005-0002,1,2020
+Arizona,Maricopa,4,13,2020-10-29,172,Unhealthy,Ozone,04-013-5100,29,2020
+Colorado,Larimer,8,69,2020-11-07,53,Moderate,PM2.5,08-069-0009,4,2020
+Wyoming,Albany,56,1,2020-12-28,41,Good,Ozone,56-001-9991,5,2020
+Missouri,Greene,29,77,2020-11-14,55,Moderate,PM2.5,29-077-0036,1,2020
+Wisconsin,Eau Claire,55,35,2020-08-19,31,Good,Ozone,55-035-0014,1,2020
+Georgia,Murray,13,213,2020-03-05,33,Good,Ozone,13-213-0003,1,2020
+Minnesota,Crow Wing,27,35,2020-04-21,34,Good,Ozone,27-035-3204,1,2020
+North Carolina,Swain,37,173,2020-07-06,45,Good,PM2.5,37-173-0002,2,2020
+Pennsylvania,Tioga,42,117,2020-08-25,52,Moderate,PM2.5,42-117-4000,1,2020
+Florida,Liberty,12,77,2020-12-05,30,Good,Ozone,12-077-9991,1,2020
+Ohio,Miami,39,109,2020-05-06,47,Good,Ozone,39-109-0005,1,2020
+Pennsylvania,Lackawanna,42,69,2020-05-01,37,Good,Ozone,42-069-2006,1,2020
+Washington,Benton,53,5,2020-04-17,24,Good,PM2.5,53-005-0002,1,2020
+Iowa,Pottawattamie,19,155,2020-08-25,63,Moderate,PM2.5,19-155-0009,1,2020
+Arkansas,Union,5,139,2020-10-30,34,Good,PM2.5,05-139-0006,1,2020
+Wisconsin,Forest,55,41,2020-09-21,40,Good,Ozone,55-041-0007,1,2020
+California,Yolo,6,113,2020-03-09,34,Good,Ozone,06-113-1003,2,2020
+Virginia,Hampton City,51,650,2020-09-28,30,Good,Ozone,51-650-0008,1,2020
+Mississippi,Hinds,28,49,2020-04-26,44,Good,Ozone,28-049-0021,2,2020
+Pennsylvania,Clearfield,42,33,2020-08-24,34,Good,Ozone,42-033-4000,1,2020
+Indiana,LaPorte,18,91,2020-07-24,54,Moderate,Ozone,18-091-0005,2,2020
+Wyoming,Albany,56,1,2020-07-16,48,Good,Ozone,56-001-9991,5,2020
+Colorado,Garfield,8,45,2020-08-30,67,Moderate,Ozone,08-045-0015,6,2020
+California,Nevada,6,57,2020-07-13,48,Good,Ozone,06-057-0005,2,2020
+Colorado,Archuleta,8,7,2020-05-06,18,Good,PM10,08-007-0001,1,2020
+Michigan,Kent,26,81,2020-08-30,29,Good,Ozone,26-081-0020,2,2020
+New Jersey,Atlantic,34,1,2020-09-04,52,Moderate,PM2.5,34-001-0006,1,2020
+Wisconsin,Vilas,55,125,2020-02-11,42,Good,PM2.5,55-125-0001,1,2020
+Washington,Cowlitz,53,15,2020-06-29,21,Good,PM2.5,53-015-0015,1,2020
+Massachusetts,Bristol,25,5,2020-05-10,44,Good,Ozone,25-005-1006,2,2020
+New York,Bronx,36,5,2020-12-11,69,Moderate,PM2.5,36-005-0110,4,2020
+Ohio,Licking,39,89,2020-06-12,44,Good,Ozone,39-089-0005,2,2020
+Florida,Collier,12,21,2020-06-02,40,Good,PM2.5,12-021-0004,1,2020
+Georgia,Bibb,13,21,2020-01-09,32,Good,PM2.5,13-021-0012,1,2020
+Oregon,Douglas,41,19,2020-10-26,53,Moderate,PM2.5,41-019-0002,1,2020
+Oklahoma,Tulsa,40,143,2020-12-15,64,Moderate,PM2.5,40-143-0174,4,2020
+Utah,Uintah,49,47,2020-03-02,47,Good,Ozone,49-047-0014,6,2020
+California,Fresno,6,19,2020-02-16,69,Moderate,PM2.5,06-019-2016,9,2020
+Kentucky,Pulaski,21,199,2020-04-16,46,Good,Ozone,21-199-0003,1,2020
+Ohio,Lucas,39,95,2020-07-29,52,Moderate,PM2.5,39-095-0024,4,2020
+Illinois,Will,17,197,2020-09-28,21,Good,Ozone,17-197-1011,2,2020
+California,San Luis Obispo,6,79,2020-07-22,39,Good,Ozone,06-079-8006,9,2020
+Florida,Wakulla,12,129,2020-06-09,43,Good,PM2.5,12-129-0001,1,2020
+West Virginia,Hancock,54,29,2020-06-16,64,Moderate,Ozone,54-029-0009,1,2020
+Wyoming,Sheridan,56,33,2020-07-25,45,Good,Ozone,56-033-0004,2,2020
+Arkansas,Polk,5,113,2020-08-14,45,Good,Ozone,05-113-0003,1,2020
+Illinois,Cook,17,31,2020-11-02,54,Moderate,PM10,17-031-0022,11,2020
+Mississippi,Lauderdale,28,75,2020-05-25,28,Good,Ozone,28-075-0003,1,2020
+Utah,San Juan,49,37,2020-04-13,47,Good,Ozone,49-037-0101,1,2020
+Connecticut,Fairfield,9,1,2020-06-02,49,Good,Ozone,09-001-0017,5,2020
+Washington,Franklin,53,21,2020-01-09,14,Good,PM2.5,53-021-0002,1,2020
+New Hampshire,Belknap,33,1,2020-07-20,49,Good,PM2.5,33-001-2004,1,2020
+Washington,Mason,53,45,2020-04-07,33,Good,PM2.5,53-045-0007,1,2020
+Wisconsin,Eau Claire,55,35,2020-05-27,33,Good,Ozone,55-035-0014,1,2020
+Indiana,Vanderburgh,18,163,2020-02-11,52,Moderate,PM2.5,18-163-0021,3,2020
+Colorado,Prowers,8,99,2020-08-31,29,Good,PM10,08-099-0002,1,2020
+Texas,Culberson,48,109,2020-05-18,23,Good,PM2.5,48-109-0101,1,2020
+Texas,Wilson,48,493,2020-05-17,8,Good,NO2,48-493-1038,1,2020
+New Mexico,Rio Arriba,35,39,2020-07-18,46,Good,Ozone,35-039-0026,1,2020
+Texas,Navarro,48,349,2020-03-01,39,Good,PM2.5,48-349-1051,1,2020
+Nevada,Douglas,32,5,2020-11-01,27,Good,PM2.5,32-005-0007,1,2020
+Massachusetts,Hampshire,25,15,2020-10-14,38,Good,Ozone,25-015-4002,1,2020
+Colorado,Archuleta,8,7,2020-09-08,55,Moderate,PM10,08-007-0001,2,2020
+Wisconsin,Fond du Lac,55,39,2020-04-12,34,Good,Ozone,55-039-0006,1,2020
+Georgia,Charlton,13,49,2020-12-08,28,Good,PM2.5,13-049-9000,1,2020
+Indiana,Hamilton,18,57,2020-12-22,32,Good,PM2.5,18-057-0007,2,2020
+Virginia,Norfolk City,51,710,2020-05-27,7,Good,NO2,51-710-0024,1,2020
+Indiana,Posey,18,129,2020-12-12,27,Good,Ozone,18-129-0003,1,2020
+Pennsylvania,Lehigh,42,77,2020-04-14,40,Good,Ozone,42-077-0004,1,2020
+Ohio,Franklin,39,49,2020-09-09,55,Moderate,PM2.5,39-049-0038,4,2020
+Washington,Stevens,53,65,2020-01-31,56,Moderate,PM2.5,53-065-0005,2,2020
+North Carolina,Caswell,37,33,2020-09-12,25,Good,Ozone,37-033-0001,1,2020
+California,Trinity,6,105,2020-08-06,17,Good,PM2.5,06-105-0002,1,2020
+Nebraska,Douglas,31,55,2020-10-20,46,Good,PM2.5,31-055-0019,4,2020
+Maryland,Cecil,24,15,2020-11-04,51,Moderate,PM2.5,24-015-0003,1,2020
+Louisiana,St. James,22,93,2020-03-06,40,Good,Ozone,22-093-0002,1,2020
+North Carolina,Pitt,37,147,2020-05-14,48,Good,Ozone,37-147-0006,1,2020
+Kentucky,McCracken,21,145,2020-05-27,34,Good,Ozone,21-145-1024,1,2020
+Georgia,Hall,13,139,2020-02-13,21,Good,PM2.5,13-139-0003,1,2020
+Alabama,Mobile,1,97,2020-02-10,52,Moderate,PM2.5,01-097-0003,1,2020
+North Carolina,Catawba,37,35,2020-08-09,39,Good,PM2.5,37-035-0004,1,2020
+Alabama,Elmore,1,51,2020-04-02,34,Good,Ozone,01-051-0004,1,2020
+California,Monterey,6,53,2020-04-18,36,Good,Ozone,06-053-0008,3,2020
+Pennsylvania,Greene,42,59,2020-02-21,36,Good,Ozone,42-059-0002,1,2020
+Kentucky,Pike,21,195,2020-05-19,26,Good,Ozone,21-195-0002,1,2020
+Utah,Iron,49,21,2020-11-18,28,Good,Ozone,49-021-0005,1,2020
+New Hampshire,Grafton,33,9,2020-06-23,54,Moderate,Ozone,33-009-0010,2,2020
+Louisiana,Iberville,22,47,2020-02-13,31,Good,Ozone,22-047-0012,2,2020
+Missouri,Lincoln,29,113,2020-07-25,43,Good,Ozone,29-113-0004,1,2020
+Missouri,Buchanan,29,21,2020-07-21,23,Good,PM2.5,29-021-0005,1,2020
+Pennsylvania,Lehigh,42,77,2020-06-12,48,Good,Ozone,42-077-0004,1,2020
+Alaska,Matanuska-Susitna ,2,170,2020-01-23,53,Moderate,PM2.5,02-170-0008,1,2020
+South Carolina,Lexington,45,63,2020-07-24,24,Good,PM2.5,45-063-0008,2,2020
+Montana,Lincoln,30,53,2020-03-11,46,Good,PM2.5,30-053-0018,1,2020
+Ohio,Delaware,39,41,2020-07-07,54,Moderate,Ozone,39-041-0002,1,2020
+West Virginia,Hancock,54,29,2020-07-17,58,Moderate,Ozone,54-029-0009,1,2020
+California,Calaveras,6,9,2020-07-01,58,Moderate,Ozone,06-009-0001,1,2020
+Alabama,Etowah,1,55,2020-06-27,20,Good,Ozone,01-055-0011,1,2020
+Florida,Brevard,12,9,2020-07-07,43,Good,PM2.5,12-009-0007,2,2020
+New York,Queens,36,81,2020-07-24,33,Good,Ozone,36-081-0124,2,2020
+California,Del Norte,6,15,2020-05-24,26,Good,PM2.5,06-015-0002,1,2020
+Oklahoma,Canadian,40,17,2020-02-14,33,Good,Ozone,40-017-0101,1,2020
+Wisconsin,La Crosse,55,63,2020-01-16,44,Good,PM2.5,55-063-0012,1,2020
+Minnesota,Becker,27,5,2020-11-13,24,Good,PM2.5,27-005-2013,1,2020
+Montana,Powder River,30,75,2020-01-12,30,Good,Ozone,30-075-0001,1,2020
+Texas,Orange,48,361,2020-01-17,40,Good,PM2.5,48-361-1100,2,2020
+New York,Oneida,36,65,2020-12-26,41,Good,PM2.5,36-065-2001,1,2020
+North Carolina,Forsyth,37,67,2020-10-12,22,Good,Ozone,37-067-1008,3,2020
+Wisconsin,Dodge,55,27,2020-03-28,33,Good,PM2.5,55-027-0001,1,2020
+Oregon,Klamath,41,35,2020-04-20,54,Moderate,PM2.5,41-035-0004,1,2020
+South Carolina,Lexington,45,63,2020-07-10,34,Good,PM2.5,45-063-0008,2,2020
+Oklahoma,Sequoyah,40,135,2020-05-25,31,Good,Ozone,40-135-9021,1,2020
+Louisiana,Terrebonne,22,109,2020-05-27,27,Good,PM2.5,22-109-0001,1,2020
+North Carolina,Jackson,37,99,2020-10-24,32,Good,PM2.5,37-099-0006,1,2020
+Delaware,Kent,10,1,2020-07-31,33,Good,Ozone,10-001-0002,1,2020
+Michigan,Ottawa,26,139,2020-09-12,48,Good,PM2.5,26-139-0005,1,2020
+Missouri,Sainte Genevieve,29,186,2020-10-21,11,Good,Ozone,29-186-0005,1,2020
+Washington,Cowlitz,53,15,2020-09-09,143,Unhealthy for Sensitive Groups,PM2.5,53-015-0015,1,2020
+Colorado,Rio Blanco,8,103,2020-10-08,68,Moderate,PM2.5,08-103-0006,1,2020
+Florida,Palm Beach,12,99,2020-07-27,57,Moderate,PM2.5,12-099-0022,4,2020
+Pennsylvania,Lebanon,42,75,2020-11-18,16,Good,PM2.5,42-075-0100,1,2020
+Texas,Brewster,48,43,2020-05-01,49,Good,Ozone,48-043-0101,1,2020
+Minnesota,Scott,27,139,2020-06-06,35,Good,Ozone,27-139-0505,1,2020
+Country Of Mexico,SONORA,80,26,2020-04-11,44,Good,Ozone,80-026-8012,1,2020
+Indiana,Marion,18,97,2020-08-22,80,Moderate,Ozone,18-097-0057,7,2020
+Tennessee,Claiborne,47,25,2020-11-12,24,Good,Ozone,47-025-9991,1,2020
+California,Amador,6,5,2020-02-19,33,Good,Ozone,06-005-0002,1,2020
+North Carolina,Union,37,179,2020-05-07,46,Good,Ozone,37-179-0003,1,2020
+Florida,Brevard,12,9,2020-11-01,35,Good,Ozone,12-009-4001,2,2020
+California,Kern,6,29,2020-04-16,61,Moderate,Ozone,06-029-0007,10,2020
+Georgia,DeKalb,13,89,2020-09-18,41,Good,PM2.5,13-089-0002,2,2020
+Illinois,McLean,17,113,2020-08-19,39,Good,PM2.5,17-113-2003,1,2020
+Kentucky,Bullitt,21,29,2020-08-15,46,Good,Ozone,21-029-0006,1,2020
+Connecticut,New London,9,11,2020-11-04,31,Good,PM2.5,09-011-0124,1,2020
+New York,Putnam,36,79,2020-07-31,31,Good,Ozone,36-079-0005,1,2020
+Colorado,Arapahoe,8,5,2020-05-16,61,Moderate,Ozone,08-005-0002,2,2020
+Oklahoma,Pittsburg,40,121,2020-11-10,33,Good,PM2.5,40-121-0415,1,2020
+Wisconsin,Eau Claire,55,35,2020-11-11,42,Good,PM2.5,55-035-0014,1,2020
+Washington,Grays Harbor,53,27,2020-01-04,31,Good,PM2.5,53-027-0011,2,2020
+Virginia,Henrico,51,87,2020-10-31,26,Good,Ozone,51-087-0014,1,2020
+Pennsylvania,Wyoming,42,131,2020-06-15,26,Good,PM2.5,42-131-0010,1,2020
+Texas,Wilson,48,493,2020-04-18,3,Good,NO2,48-493-1038,1,2020
+Montana,Flathead,30,29,2020-04-09,47,Good,PM2.5,30-029-0049,4,2020
+Indiana,Shelby,18,145,2020-02-16,29,Good,Ozone,18-145-0001,1,2020
+Washington,Walla Walla,53,71,2020-09-03,46,Good,PM2.5,53-071-0005,2,2020
+New Hampshire,Belknap,33,1,2020-01-06,6,Good,PM2.5,33-001-2004,1,2020
+Wyoming,Sheridan,56,33,2020-11-22,29,Good,Ozone,56-033-0004,2,2020
+Idaho,Jerome,16,53,2020-06-08,9,Good,PM2.5,16-053-0003,1,2020
+Utah,Duchesne,49,13,2020-06-18,46,Good,Ozone,49-013-0002,2,2020
+Wyoming,Campbell,56,5,2020-07-28,58,Moderate,Ozone,56-005-0123,22,2020
+Indiana,Shelby,18,145,2020-06-10,42,Good,Ozone,18-145-0001,1,2020
+Arizona,Pima,4,19,2020-09-10,58,Moderate,PM10,04-019-0020,15,2020
+Missouri,Monroe,29,137,2020-08-20,43,Good,Ozone,29-137-0001,1,2020
+Missouri,Clinton,29,49,2020-06-12,87,Moderate,Ozone,29-049-0001,1,2020
+New York,Kings,36,47,2020-01-04,57,Moderate,PM2.5,36-047-0122,3,2020
+Idaho,Bonner,16,17,2020-09-07,17,Good,PM10,16-017-0003,1,2020
+Michigan,Kent,26,81,2020-11-14,55,Moderate,PM2.5,26-081-0020,1,2020
+Wisconsin,Forest,55,41,2020-01-12,35,Good,Ozone,55-041-0007,1,2020
+Ohio,Franklin,39,49,2020-08-26,61,Moderate,Ozone,39-049-0029,4,2020
+New York,Orange,36,71,2020-05-30,38,Good,Ozone,36-071-5001,2,2020
+Virginia,Henrico,51,87,2020-11-09,54,Moderate,PM2.5,51-087-0014,1,2020
+Florida,Lake,12,69,2020-08-05,28,Good,Ozone,12-069-0002,1,2020
+Missouri,Perry,29,157,2020-10-04,31,Good,Ozone,29-157-0001,1,2020
+Washington,Whatcom,53,73,2020-11-09,18,Good,PM2.5,53-073-0019,1,2020
+Virginia,Hampton City,51,650,2020-01-18,12,Good,PM2.5,51-650-0008,1,2020
+Ohio,Belmont,39,13,2020-03-10,33,Good,PM2.5,39-013-0006,1,2020
+Illinois,Kane,17,89,2020-06-07,47,Good,Ozone,17-089-0005,1,2020
+Texas,Bell,48,27,2020-03-30,39,Good,PM2.5,48-027-1045,2,2020
+Missouri,Cass,29,37,2020-09-19,44,Good,PM2.5,29-037-0003,1,2020
+New Jersey,Gloucester,34,15,2020-03-30,29,Good,Ozone,34-015-0002,1,2020
+Maryland,Calvert,24,9,2020-05-23,39,Good,Ozone,24-009-0011,1,2020
+California,Humboldt,6,23,2020-08-17,18,Good,Ozone,06-023-1004,1,2020
+Indiana,Posey,18,129,2020-09-01,28,Good,Ozone,18-129-0003,1,2020
+California,Tulare,6,107,2020-11-15,72,Moderate,PM2.5,06-107-2002,3,2020
+Georgia,Muscogee,13,215,2020-04-03,69,Moderate,PM2.5,13-215-0001,3,2020
+North Dakota,Burleigh,38,15,2020-08-27,55,Moderate,PM2.5,38-015-0003,1,2020
+Ohio,Noble,39,121,2020-11-24,24,Good,Ozone,39-121-9991,1,2020
+Oregon,Klamath,41,35,2020-11-15,51,Moderate,PM2.5,41-035-0004,1,2020
+Texas,Hidalgo,48,215,2020-10-04,48,Good,PM2.5,48-215-0043,1,2020
+Ohio,Cuyahoga,39,35,2020-11-10,41,Good,PM2.5,39-035-0060,3,2020
+Georgia,Clayton,13,63,2020-12-26,22,Good,PM2.5,13-063-0091,1,2020
+Michigan,Washtenaw,26,161,2020-12-24,24,Good,PM2.5,26-161-0008,2,2020
+Missouri,Taney,29,213,2020-12-02,19,Good,PM2.5,29-213-0003,1,2020
+North Carolina,Pitt,37,147,2020-02-12,9,Good,PM2.5,37-147-0006,1,2020
+Connecticut,Hartford,9,3,2020-02-04,63,Moderate,PM2.5,09-003-1003,2,2020
+North Carolina,Yancey,37,199,2020-03-16,37,Good,Ozone,37-199-0004,1,2020
+Illinois,Champaign,17,19,2020-05-04,28,Good,Ozone,17-019-0007,2,2020
+Hawaii,Kauai,15,7,2020-12-09,9,Good,PM2.5,15-007-0007,1,2020
+Puerto Rico,Bayamon,72,21,2020-12-01,7,Good,CO,72-021-0010,1,2020
+Pennsylvania,York,42,133,2020-02-17,71,Moderate,PM2.5,42-133-0008,2,2020
+Michigan,Clinton,26,37,2020-08-27,46,Good,Ozone,26-037-0002,1,2020
+Pennsylvania,Lackawanna,42,69,2020-02-29,35,Good,Ozone,42-069-2006,2,2020
+Ohio,Montgomery,39,113,2020-09-29,31,Good,PM2.5,39-113-0038,2,2020
+Oregon,Lane,41,39,2020-07-11,32,Good,PM2.5,41-039-0101,9,2020
+Michigan,Kalamazoo,26,77,2020-05-19,38,Good,Ozone,26-077-0008,1,2020
+North Carolina,Caswell,37,33,2020-08-12,16,Good,PM10,37-033-0001,1,2020
+Colorado,Delta,8,29,2020-03-24,44,Good,Ozone,08-029-0007,1,2020
+Wisconsin,Dodge,55,27,2020-05-22,42,Good,PM2.5,55-027-0001,1,2020
+North Carolina,Lenoir,37,107,2020-05-25,29,Good,Ozone,37-107-0004,1,2020
+Massachusetts,Plymouth,25,23,2020-02-12,46,Good,PM2.5,25-023-0005,1,2020
+Arizona,Santa Cruz,4,23,2020-07-27,21,Good,PM2.5,04-023-0004,1,2020
+Iowa,Harrison,19,85,2020-08-13,40,Good,Ozone,19-085-0007,1,2020
+Oregon,Deschutes,41,17,2020-06-14,10,Good,PM2.5,41-017-0004,2,2020
+Washington,Stevens,53,65,2020-02-15,44,Good,PM2.5,53-065-0005,2,2020
+Oregon,Columbia,41,9,2020-11-21,42,Good,PM2.5,41-009-0004,1,2020
+Nebraska,Cass,31,25,2020-05-04,13,Good,PM10,31-025-0002,1,2020
+Puerto Rico,Catano,72,33,2020-04-26,26,Good,Ozone,72-033-0008,1,2020
+New York,Dutchess,36,27,2020-10-08,28,Good,Ozone,36-027-0007,1,2020
+Texas,Atascosa,48,13,2020-09-06,53,Moderate,PM2.5,48-013-1090,1,2020
+Wyoming,Campbell,56,5,2020-07-03,54,Moderate,Ozone,56-005-0123,22,2020
+New Mexico,San Juan,35,45,2020-05-19,47,Good,Ozone,35-045-1005,5,2020
+Washington,Klickitat,53,39,2020-06-21,16,Good,PM2.5,53-039-0006,1,2020
+Kentucky,Trigg,21,221,2020-12-04,23,Good,Ozone,21-221-9991,1,2020
+California,Inyo,6,27,2020-02-27,35,Good,Ozone,06-027-0101,14,2020
+Washington,Pierce,53,53,2020-07-20,36,Good,Ozone,53-053-0012,6,2020
+Maryland,Baltimore,24,5,2020-12-25,23,Good,Ozone,24-005-3001,3,2020
+Texas,Hood,48,221,2020-04-03,23,Good,Ozone,48-221-0001,1,2020
+Washington,Franklin,53,21,2020-09-07,65,Moderate,PM2.5,53-021-0002,1,2020
+Nebraska,Hall,31,79,2020-07-29,16,Good,PM2.5,31-079-0005,1,2020
+Tennessee,Wilson,47,189,2020-10-26,7,Good,Ozone,47-189-0103,1,2020
+West Virginia,Harrison,54,33,2020-02-21,33,Good,PM2.5,54-033-0003,1,2020
+Florida,Wakulla,12,129,2020-05-01,50,Good,Ozone,12-129-0001,1,2020
+New York,Westchester,36,119,2020-03-08,38,Good,Ozone,36-119-2004,1,2020
+North Dakota,McKenzie,38,53,2020-01-24,32,Good,Ozone,38-053-0002,1,2020
+Arkansas,Clark,5,19,2020-03-05,67,Moderate,Ozone,05-019-9991,1,2020
+North Carolina,Pitt,37,147,2020-12-11,52,Moderate,PM2.5,37-147-0006,1,2020
+Kentucky,Trigg,21,221,2020-07-15,43,Good,Ozone,21-221-9991,1,2020
+South Dakota,Pennington,46,103,2020-01-09,23,Good,NO2,46-103-0020,1,2020
+Colorado,Jefferson,8,59,2020-07-21,119,Unhealthy for Sensitive Groups,Ozone,08-059-0011,3,2020
+Iowa,Harrison,19,85,2020-10-28,31,Good,Ozone,19-085-0007,1,2020
+Puerto Rico,Catano,72,33,2020-05-29,17,Good,Ozone,72-033-0008,1,2020
+Texas,Nueces,48,355,2020-06-02,51,Moderate,PM2.5,48-355-0032,3,2020
+North Carolina,Cumberland,37,51,2020-10-21,29,Good,PM2.5,37-051-0009,3,2020
+Indiana,Tippecanoe,18,157,2020-11-18,28,Good,PM2.5,18-157-0008,1,2020
+Tennessee,Anderson,47,1,2020-08-17,39,Good,Ozone,47-001-0101,1,2020
+Pennsylvania,Mercer,42,85,2020-08-23,45,Good,PM2.5,42-085-0100,2,2020
+Missouri,Greene,29,77,2020-02-05,16,Good,PM2.5,29-077-0036,1,2020
+Michigan,Mason,26,105,2020-08-03,18,Good,Ozone,26-105-0007,1,2020
+Tennessee,Williamson,47,187,2020-03-03,40,Good,Ozone,47-187-0106,1,2020
+Wisconsin,Manitowoc,55,71,2020-07-03,31,Good,Ozone,55-071-0007,1,2020
+Indiana,Whitley,18,183,2020-12-31,54,Moderate,PM2.5,18-183-0003,1,2020
+California,Napa,6,55,2020-07-14,31,Good,Ozone,06-055-0004,1,2020
+Texas,Potter,48,375,2020-01-29,14,Good,PM2.5,48-375-0320,1,2020
+New York,Suffolk,36,103,2020-07-01,71,Moderate,Ozone,36-103-0002,3,2020
+Montana,Powder River,30,75,2020-07-11,32,Good,PM2.5,30-075-0001,1,2020
+Maryland,Dorchester,24,19,2020-08-18,49,Good,Ozone,24-019-0004,2,2020
+Oregon,Douglas,41,19,2020-08-17,40,Good,PM2.5,41-019-0002,1,2020
+Connecticut,Middlesex,9,7,2020-03-30,35,Good,Ozone,09-007-9007,1,2020
+California,Shasta,6,89,2020-04-29,40,Good,Ozone,06-089-3003,4,2020
+Oregon,Josephine,41,33,2020-09-08,161,Unhealthy,PM2.5,41-033-0036,3,2020
+Illinois,Sangamon,17,167,2020-05-09,44,Good,Ozone,17-167-0014,2,2020
+Colorado,Larimer,8,69,2020-04-11,49,Good,Ozone,08-069-0011,3,2020
+Arizona,Cochise,4,3,2020-06-17,42,Good,Ozone,04-003-8001,3,2020
+Texas,Tarrant,48,439,2020-10-28,19,Good,NO2,48-439-1053,7,2020
+California,Riverside,6,65,2020-04-30,119,Unhealthy for Sensitive Groups,Ozone,06-065-8005,16,2020
+Alabama,DeKalb,1,49,2020-07-27,31,Good,Ozone,01-049-9991,1,2020
+Alabama,Tuscaloosa,1,125,2020-05-13,44,Good,Ozone,01-125-0010,1,2020
+Indiana,Allen,18,3,2020-05-09,41,Good,Ozone,18-003-0004,2,2020
+Texas,Orange,48,361,2020-01-04,29,Good,Ozone,48-361-1001,2,2020
+Texas,Johnson,48,251,2020-09-30,43,Good,Ozone,48-251-0003,1,2020
+Idaho,Nez Perce,16,69,2020-10-26,58,Moderate,PM2.5,16-069-0012,2,2020
+Virginia,Norfolk City,51,710,2020-01-29,27,Good,NO2,51-710-0024,1,2020
+Alaska,Denali ,2,68,2020-12-13,25,Good,Ozone,02-068-0003,1,2020
+District Of Columbia,District of Columbia,11,1,2020-11-01,27,Good,Ozone,11-001-0043,5,2020
+Wyoming,Converse,56,9,2020-11-30,50,Good,PM10,56-009-0850,5,2020
+New Hampshire,Grafton,33,9,2020-08-28,26,Good,Ozone,33-009-0010,2,2020
+Wyoming,Fremont,56,13,2020-09-18,106,Unhealthy for Sensitive Groups,PM2.5,56-013-0004,4,2020
+Tennessee,DeKalb,47,41,2020-04-09,48,Good,Ozone,47-041-9991,1,2020
+Tennessee,Shelby,47,157,2020-05-08,52,Moderate,PM2.5,47-157-0100,5,2020
+West Virginia,Wood,54,107,2020-08-02,29,Good,Ozone,54-107-1002,1,2020
+Arkansas,Ashley,5,3,2020-08-16,54,Moderate,PM2.5,05-003-0005,1,2020
+Florida,Bay,12,5,2020-03-24,35,Good,PM2.5,12-005-0006,1,2020
+North Carolina,Yancey,37,199,2020-04-29,71,Moderate,Ozone,37-199-0004,1,2020
+Washington,Jefferson,53,31,2020-07-12,21,Good,PM2.5,53-031-0003,1,2020
+Michigan,Bay,26,17,2020-12-08,52,Moderate,PM2.5,26-017-0014,1,2020
+Oregon,Jefferson,41,31,2020-10-22,36,Good,PM2.5,41-031-0007,1,2020
+Arizona,Yuma,4,27,2020-06-13,58,Moderate,Ozone,04-027-8011,1,2020
+Florida,Pasco,12,101,2020-11-08,30,Good,Ozone,12-101-2001,2,2020
+Tennessee,Putnam,47,141,2020-10-12,16,Good,PM2.5,47-141-0005,1,2020
+Washington,Columbia,53,13,2020-06-17,11,Good,PM2.5,53-013-0002,1,2020
+North Carolina,Northampton,37,131,2020-04-10,19,Good,PM2.5,37-131-0003,1,2020
+California,Marin,6,41,2020-08-21,63,Moderate,PM2.5,06-041-0001,1,2020
+West Virginia,Berkeley,54,3,2020-10-21,53,Moderate,PM2.5,54-003-0003,1,2020
+Utah,Weber,49,57,2020-10-12,32,Good,Ozone,49-057-1003,1,2020
+Mississippi,Yalobusha,28,161,2020-01-10,35,Good,Ozone,28-161-9991,1,2020
+North Dakota,Cass,38,17,2020-04-30,42,Good,Ozone,38-017-1004,1,2020
+Pennsylvania,Delaware,42,45,2020-01-07,58,Moderate,PM2.5,42-045-0002,2,2020
+Alabama,Lawrence,1,79,2020-05-27,14,Good,PM2.5,01-079-0002,1,2020
+Ohio,Clermont,39,25,2020-05-13,36,Good,Ozone,39-025-0022,1,2020
+North Carolina,Wake,37,183,2020-12-17,21,Good,Ozone,37-183-0014,2,2020
+Kansas,Johnson,20,91,2020-03-04,33,Good,Ozone,20-091-0010,1,2020
+Louisiana,Ouachita,22,73,2020-07-22,25,Good,Ozone,22-073-0004,1,2020
+Alaska,Kenai Peninsula ,2,122,2020-08-10,11,Good,PM2.5,02-122-9000,1,2020
+Kentucky,Perry,21,193,2020-10-11,21,Good,PM2.5,21-193-0003,1,2020
+Montana,Flathead,30,29,2020-02-04,53,Moderate,PM10,30-029-0009,4,2020
+Ohio,Stark,39,151,2020-04-17,56,Moderate,PM2.5,39-151-0020,4,2020
+Idaho,Bonner,16,17,2020-06-13,23,Good,PM2.5,16-017-0003,1,2020
+Colorado,Gilpin,8,47,2020-09-11,46,Good,Ozone,08-047-0003,1,2020
+Virginia,Lynchburg City,51,680,2020-02-06,9,Good,PM2.5,51-680-0015,1,2020
+Indiana,Shelby,18,145,2020-01-18,25,Good,Ozone,18-145-0001,1,2020
+Tennessee,Sumner,47,165,2020-12-19,51,Moderate,PM2.5,47-165-0007,1,2020
+Idaho,Valley,16,85,2020-08-13,31,Good,PM2.5,16-085-0002,1,2020
+Wisconsin,Milwaukee,55,79,2020-04-11,65,Moderate,PM2.5,55-079-0010,4,2020
+Pennsylvania,Washington,42,125,2020-03-26,46,Good,Ozone,42-125-5200,3,2020
+Washington,Pierce,53,53,2020-12-05,86,Moderate,PM2.5,53-053-0029,5,2020
+Washington,Asotin,53,3,2020-07-07,27,Good,PM2.5,53-003-0004,1,2020
+Hawaii,Hawaii,15,1,2020-03-11,8,Good,PM2.5,15-001-1012,5,2020
+New York,Richmond,36,85,2020-01-30,46,Good,PM2.5,36-085-0111,2,2020
+Maryland,Montgomery,24,31,2020-07-17,44,Good,Ozone,24-031-3001,1,2020
+Oregon,Benton,41,3,2020-02-10,53,Moderate,PM2.5,41-003-0013,1,2020
+New Mexico,San Juan,35,45,2020-11-09,39,Good,Ozone,35-045-1005,5,2020
+Pennsylvania,York,42,133,2020-01-19,51,Moderate,PM2.5,42-133-0008,2,2020
+Missouri,Sainte Genevieve,29,186,2020-03-19,30,Good,Ozone,29-186-0005,1,2020
+New York,Putnam,36,79,2020-11-02,32,Good,Ozone,36-079-0005,1,2020
+Tennessee,Davidson,47,37,2020-10-23,42,Good,PM2.5,47-037-0040,4,2020
+Montana,Lake,30,47,2020-04-24,8,Good,PM2.5,30-047-9000,1,2020
+Maryland,Washington,24,43,2020-04-14,39,Good,Ozone,24-043-0009,1,2020
+Ohio,Medina,39,103,2020-08-13,87,Moderate,Ozone,39-103-0004,1,2020
+Florida,Baker,12,3,2020-08-25,64,Moderate,PM2.5,12-003-0002,1,2020
+Minnesota,Dakota,27,37,2020-09-17,35,Good,PM2.5,27-037-0480,4,2020
+California,Colusa,6,11,2020-12-30,56,Moderate,PM2.5,06-011-1002,1,2020
+Virginia,Rockbridge,51,163,2020-10-13,29,Good,Ozone,51-163-0003,1,2020
+Maine,Androscoggin,23,1,2020-02-06,19,Good,PM2.5,23-001-0011,1,2020
+Georgia,Richmond,13,245,2020-07-18,59,Moderate,PM2.5,13-245-0091,1,2020
+Wisconsin,Marathon,55,73,2020-07-04,31,Good,Ozone,55-073-0012,1,2020
+Illinois,Randolph,17,157,2020-01-30,56,Moderate,PM2.5,17-157-0001,1,2020
+New York,Onondaga,36,67,2020-08-11,51,Moderate,PM2.5,36-067-1015,1,2020
+Michigan,Kalamazoo,26,77,2020-01-24,38,Good,PM2.5,26-077-0008,1,2020
+Wisconsin,Walworth,55,127,2020-08-20,42,Good,Ozone,55-127-0006,1,2020
+Texas,Bexar,48,29,2020-03-24,65,Moderate,PM2.5,48-029-0677,6,2020
+Oklahoma,Kay,40,71,2020-09-29,40,Good,PM2.5,40-071-9030,2,2020
+New Mexico,San Juan,35,45,2020-12-07,32,Good,Ozone,35-045-0020,5,2020
+Minnesota,Cass,27,21,2020-03-09,28,Good,PM2.5,27-021-3410,1,2020
+Mississippi,Lee,28,81,2020-07-04,39,Good,Ozone,28-081-0005,1,2020
+Pennsylvania,Lackawanna,42,69,2020-01-30,45,Good,PM2.5,42-069-2006,2,2020
+Texas,Polk,48,373,2020-03-24,31,Good,Ozone,48-373-9991,1,2020
+Kansas,Trego,20,195,2020-05-24,47,Good,Ozone,20-195-0001,1,2020
+New York,Essex,36,31,2020-02-08,42,Good,Ozone,36-031-0002,3,2020
+Tennessee,Claiborne,47,25,2020-08-14,32,Good,Ozone,47-025-9991,1,2020
+Tennessee,Knox,47,93,2020-12-23,53,Moderate,PM2.5,47-093-1013,4,2020
+Washington,Yakima,53,77,2020-08-03,42,Good,PM2.5,53-077-0005,3,2020
+New Jersey,Mercer,34,21,2020-05-30,52,Moderate,PM2.5,34-021-0005,2,2020
+New York,Tompkins,36,109,2020-06-07,30,Good,Ozone,36-109-9991,1,2020
+Montana,Lincoln,30,53,2020-11-16,64,Moderate,PM2.5,30-053-0018,1,2020
+Ohio,Greene,39,57,2020-09-04,38,Good,Ozone,39-057-0006,1,2020
+Nebraska,Washington,31,177,2020-08-19,32,Good,PM2.5,31-177-0002,1,2020
+Idaho,Lemhi,16,59,2020-12-04,60,Moderate,PM2.5,16-059-0004,1,2020
+Texas,Brazos,48,41,2020-09-05,45,Good,PM2.5,48-041-1086,1,2020
+Michigan,Huron,26,63,2020-09-29,17,Good,Ozone,26-063-0007,1,2020
+Kentucky,Livingston,21,139,2020-07-25,31,Good,Ozone,21-139-0003,1,2020
+Arizona,Maricopa,4,13,2020-11-17,76,Moderate,PM2.5,04-013-4020,28,2020
+Hawaii,Kauai,15,7,2020-10-03,2,Good,NO2,15-007-0007,1,2020
+Pennsylvania,Armstrong,42,5,2020-05-01,27,Good,PM2.5,42-005-0001,1,2020
+Washington,Yakima,53,77,2020-07-24,31,Good,PM2.5,53-077-0005,3,2020
+Michigan,St. Clair,26,147,2020-05-25,58,Moderate,PM2.5,26-147-0005,1,2020
+Washington,Mason,53,45,2020-05-05,17,Good,PM2.5,53-045-0007,1,2020
+New York,Steuben,36,101,2020-02-13,31,Good,Ozone,36-101-0003,1,2020
+Florida,Escambia,12,33,2020-10-28,56,Moderate,PM2.5,12-033-0004,2,2020
+Massachusetts,Middlesex,25,17,2020-12-25,37,Good,Ozone,25-017-0010,2,2020
+Washington,Spokane,53,63,2020-09-25,28,Good,Ozone,53-063-0046,4,2020
+Ohio,Ashtabula,39,7,2020-04-12,42,Good,Ozone,39-007-1001,1,2020
+Missouri,Callaway,29,27,2020-10-15,31,Good,Ozone,29-027-0002,1,2020
+Louisiana,Lafourche,22,57,2020-02-10,53,Moderate,PM2.5,22-057-0004,1,2020
+Missouri,Clay,29,47,2020-04-29,45,Good,Ozone,29-047-0003,3,2020
+Alaska,Matanuska-Susitna ,2,170,2020-01-13,19,Good,PM2.5,02-170-0008,2,2020
+Missouri,Andrew,29,3,2020-06-09,43,Good,Ozone,29-003-0001,1,2020
+Texas,Rockwall,48,397,2020-03-30,36,Good,Ozone,48-397-0001,1,2020
+New York,Westchester,36,119,2020-03-15,40,Good,Ozone,36-119-2004,1,2020
+West Virginia,Marion,54,49,2020-01-22,60,Moderate,PM2.5,54-049-0006,1,2020
+Wisconsin,Outagamie,55,87,2020-04-10,36,Good,Ozone,55-087-0009,1,2020
+North Carolina,Buncombe,37,21,2020-08-18,34,Good,Ozone,37-021-0030,2,2020
+Arkansas,Clark,5,19,2020-04-26,45,Good,Ozone,05-019-9991,1,2020
+West Virginia,Greenbrier,54,25,2020-09-28,27,Good,Ozone,54-025-0003,1,2020
+Mississippi,Hancock,28,45,2020-06-11,36,Good,Ozone,28-045-0003,1,2020
+Texas,Potter,48,375,2020-07-29,8,Good,PM2.5,48-375-0320,1,2020
+North Dakota,Burleigh,38,15,2020-03-23,44,Good,PM2.5,38-015-0003,1,2020
+Alabama,Baldwin,1,3,2020-09-06,52,Moderate,PM2.5,01-003-0010,1,2020
+Florida,Santa Rosa,12,113,2020-12-19,49,Good,PM2.5,12-113-0015,1,2020
+California,San Benito,6,69,2020-11-10,36,Good,Ozone,06-069-0003,2,2020
+Alabama,Elmore,1,51,2020-03-03,30,Good,Ozone,01-051-0004,1,2020
+Oregon,Umatilla,41,59,2020-07-15,44,Good,Ozone,41-059-1003,2,2020
+Minnesota,Cass,27,21,2020-05-31,4,Good,PM2.5,27-021-3410,1,2020
+Connecticut,Windham,9,15,2020-07-17,20,Good,Ozone,09-015-9991,1,2020
+Idaho,Ada,16,1,2020-07-29,77,Moderate,Ozone,16-001-0010,5,2020
+Florida,Citrus,12,17,2020-02-09,51,Moderate,PM2.5,12-017-9000,2,2020
+Pennsylvania,Franklin,42,55,2020-08-31,23,Good,Ozone,42-055-0001,1,2020
+Georgia,Washington,13,303,2020-06-06,46,Good,PM2.5,13-303-0001,1,2020
+Virgin Islands,St Croix,78,10,2020-10-24,67,Moderate,PM2.5,78-010-0012,1,2020
+Missouri,Jasper,29,97,2020-11-12,15,Good,PM10,29-097-0003,1,2020
+Maryland,Baltimore (City),24,510,2020-07-04,64,Moderate,PM2.5,24-510-0040,2,2020
+Texas,Culberson,48,109,2020-10-20,51,Moderate,Ozone,48-109-0002,1,2020
+Washington,Thurston,53,67,2020-04-03,18,Good,PM2.5,53-067-0013,1,2020
+Ohio,Adams,39,1,2020-08-27,57,Moderate,PM2.5,39-001-0001,1,2020
+Ohio,Miami,39,109,2020-03-30,36,Good,Ozone,39-109-0005,1,2020
+South Dakota,Custer,46,33,2020-06-25,42,Good,Ozone,46-033-0132,1,2020
+Louisiana,East Baton Rouge,22,33,2020-06-12,51,Moderate,Ozone,22-033-0009,3,2020
+Maryland,Baltimore (City),24,510,2020-03-19,59,Moderate,PM2.5,24-510-0040,1,2020
+Wyoming,Natrona,56,25,2020-01-22,40,Good,Ozone,56-025-0100,3,2020
+Texas,Hidalgo,48,215,2020-11-26,56,Moderate,PM2.5,48-215-0043,2,2020
+Minnesota,Lake,27,75,2020-07-14,30,Good,Ozone,27-075-0005,1,2020
+Illinois,Adams,17,1,2020-07-17,45,Good,Ozone,17-001-0007,1,2020
+Mississippi,Lauderdale,28,75,2020-06-17,42,Good,Ozone,28-075-0003,1,2020
+Tennessee,DeKalb,47,41,2020-04-03,46,Good,Ozone,47-041-9991,1,2020
+Montana,Powder River,30,75,2020-04-22,48,Good,PM10,30-075-0001,1,2020
+California,Shasta,6,89,2020-12-13,47,Good,PM2.5,06-089-0004,4,2020
+Florida,Volusia,12,127,2020-10-09,33,Good,PM2.5,12-127-5002,1,2020
+Utah,Garfield,49,17,2020-09-11,38,Good,Ozone,49-017-0006,1,2020
+Illinois,Clark,17,23,2020-01-14,18,Good,Ozone,17-023-0001,1,2020
+Michigan,Wexford,26,165,2020-04-29,37,Good,Ozone,26-165-9991,1,2020
+Arizona,Santa Cruz,4,23,2020-10-16,68,Moderate,PM10,04-023-0004,1,2020
+Ohio,Montgomery,39,113,2020-05-04,33,Good,Ozone,39-113-0037,1,2020
+New York,Queens,36,81,2020-01-03,65,Moderate,PM2.5,36-081-0120,3,2020
+Louisiana,Lafourche,22,57,2020-03-21,36,Good,PM2.5,22-057-0004,1,2020
+Florida,Orange,12,95,2020-11-12,20,Good,Ozone,12-095-2002,2,2020
+North Carolina,Mecklenburg,37,119,2020-12-26,42,Good,PM2.5,37-119-0041,4,2020
+Colorado,Mesa,8,77,2020-04-07,48,Good,Ozone,08-077-0020,2,2020
+North Carolina,Forsyth,37,67,2020-04-23,37,Good,Ozone,37-067-1008,3,2020
+Kentucky,Trigg,21,221,2020-02-16,38,Good,Ozone,21-221-9991,1,2020
+Georgia,Walker,13,295,2020-02-15,52,Moderate,PM2.5,13-295-0002,1,2020
+Oregon,Douglas,41,19,2020-09-27,37,Good,PM2.5,41-019-0002,1,2020
+Michigan,Allegan,26,5,2020-04-30,32,Good,Ozone,26-005-0003,1,2020
+Kentucky,Simpson,21,213,2020-06-04,36,Good,Ozone,21-213-0004,1,2020
+California,Sutter,6,101,2020-05-15,44,Good,Ozone,06-101-0004,2,2020
+Oregon,Union,41,61,2020-10-07,56,Moderate,PM2.5,41-061-0120,2,2020
+Louisiana,Livingston,22,63,2020-02-04,42,Good,PM2.5,22-063-0002,1,2020
+Pennsylvania,Monroe,42,89,2020-06-22,47,Good,Ozone,42-089-0002,1,2020
+New Hampshire,Hillsborough,33,11,2020-05-04,43,Good,Ozone,33-011-5001,2,2020
+Iowa,Bremer,19,17,2020-07-16,34,Good,Ozone,19-017-0011,1,2020
+Utah,Tooele,49,45,2020-12-07,71,Moderate,PM2.5,49-045-0004,1,2020
+North Carolina,Durham,37,63,2020-03-08,40,Good,PM2.5,37-063-9999,2,2020
+California,San Benito,6,69,2020-09-09,64,Moderate,PM2.5,06-069-0002,2,2020
+Oregon,Lane,41,39,2020-11-01,85,Moderate,PM2.5,41-039-0059,7,2020
+Ohio,Lawrence,39,87,2020-08-19,34,Good,PM2.5,39-087-0012,2,2020
+Washington,Columbia,53,13,2020-11-30,31,Good,Ozone,53-013-9991,2,2020
+Utah,Utah,49,49,2020-08-28,74,Moderate,Ozone,49-049-5010,2,2020
+Wisconsin,Waukesha,55,133,2020-03-11,64,Moderate,PM2.5,55-133-0027,1,2020
+Maryland,Kent,24,29,2020-03-02,46,Good,Ozone,24-029-0002,1,2020
+Oklahoma,Adair,40,1,2020-09-11,16,Good,Ozone,40-001-9009,1,2020
+New Mexico,Lincoln,35,27,2020-06-29,27,Good,PM2.5,35-027-9000,1,2020
+Colorado,Montezuma,8,83,2020-04-03,45,Good,Ozone,08-083-8001,3,2020
+North Dakota,Dunn,38,25,2020-02-27,34,Good,Ozone,38-025-0004,1,2020
+New Mexico,San Juan,35,45,2020-06-15,50,Good,Ozone,35-045-1005,5,2020
+South Dakota,Codington,46,29,2020-04-20,36,Good,Ozone,46-029-0002,1,2020
+Colorado,Gunnison,8,51,2020-07-28,46,Good,Ozone,08-051-9991,2,2020
+Missouri,Buchanan,29,21,2020-07-04,126,Unhealthy for Sensitive Groups,PM2.5,29-021-0005,1,2020
+New York,Bronx,36,5,2020-12-14,35,Good,PM2.5,36-005-0110,4,2020
+Louisiana,Lafourche,22,57,2020-12-23,43,Good,PM2.5,22-057-0004,1,2020
+Nevada,Churchill,32,1,2020-03-02,40,Good,Ozone,32-001-0002,1,2020
+Washington,Grant,53,25,2020-08-30,16,Good,PM2.5,53-025-1002,2,2020
+Washington,Cowlitz,53,15,2020-07-07,11,Good,PM2.5,53-015-0015,1,2020
+Florida,Lee,12,71,2020-02-15,34,Good,Ozone,12-071-2002,3,2020
+South Carolina,Greenville,45,45,2020-04-28,49,Good,Ozone,45-045-0016,2,2020
+Oklahoma,Sequoyah,40,135,2020-07-24,29,Good,Ozone,40-135-9021,1,2020
+Puerto Rico,Guaynabo,72,61,2020-09-27,26,Good,PM2.5,72-061-0005,1,2020
+Wyoming,Carbon,56,7,2020-05-15,9,Good,NO2,56-007-0009,1,2020
+North Carolina,Lenoir,37,107,2020-07-03,45,Good,Ozone,37-107-0004,1,2020
+Alaska,Matanuska-Susitna ,2,170,2020-02-20,0,Good,PM10,02-170-0008,1,2020
+Puerto Rico,Mayagnez,72,97,2020-12-24,20,Good,Ozone,72-097-0007,1,2020
+Ohio,Stark,39,151,2020-01-03,52,Moderate,PM2.5,39-151-0020,1,2020
+South Carolina,York,45,91,2020-08-28,18,Good,Ozone,45-091-8801,2,2020
+Tennessee,Sullivan,47,163,2020-10-31,30,Good,Ozone,47-163-2002,3,2020
+Minnesota,Anoka,27,3,2020-08-22,44,Good,Ozone,27-003-1002,2,2020
+New Mexico,Taos,35,55,2020-07-02,27,Good,PM2.5,35-055-0005,2,2020
+Pennsylvania,Wyoming,42,131,2020-08-10,53,Moderate,PM2.5,42-131-0010,1,2020
+Utah,Salt Lake,49,35,2020-12-04,68,Moderate,PM2.5,49-035-4002,7,2020
+Montana,Lewis and Clark,30,49,2020-06-12,43,Good,Ozone,30-049-0004,2,2020
+Colorado,Jefferson,8,59,2020-06-05,64,Moderate,Ozone,08-059-0006,3,2020
+Illinois,Adams,17,1,2020-05-27,31,Good,Ozone,17-001-0007,1,2020
+Arkansas,Union,5,139,2020-10-18,49,Good,PM2.5,05-139-0006,1,2020
+Florida,Lee,12,71,2020-11-24,40,Good,Ozone,12-071-3002,3,2020
+North Carolina,Catawba,37,35,2020-03-19,59,Moderate,PM2.5,37-035-0004,1,2020
+Texas,Montgomery,48,339,2020-05-11,67,Moderate,Ozone,48-339-0078,1,2020
+Indiana,Whitley,18,183,2020-10-06,36,Good,PM2.5,18-183-0003,1,2020
+Nevada,Churchill,32,1,2020-05-23,39,Good,Ozone,32-001-0002,1,2020
+Wyoming,Lincoln,56,23,2020-10-19,17,Good,PM10,56-023-0820,3,2020
+Virginia,Arlington,51,13,2020-11-04,32,Good,Ozone,51-013-0020,1,2020
+Massachusetts,Norfolk,25,21,2020-02-07,31,Good,Ozone,25-021-3003,2,2020
+Florida,Martin,12,85,2020-07-26,31,Good,Ozone,12-085-0007,1,2020
+Kansas,Wyandotte,20,209,2020-01-30,55,Moderate,PM2.5,20-209-0021,1,2020
+Nebraska,Knox,31,107,2020-04-26,47,Good,Ozone,31-107-9991,1,2020
+Missouri,Cedar,29,39,2020-03-09,51,Moderate,PM2.5,29-039-0001,1,2020
+California,Calaveras,6,9,2020-12-07,42,Good,PM2.5,06-009-0001,1,2020
+Kentucky,Hardin,21,93,2020-09-26,31,Good,Ozone,21-093-0006,1,2020
+New Mexico,Rio Arriba,35,39,2020-04-04,44,Good,Ozone,35-039-0026,1,2020
+Florida,Seminole,12,117,2020-01-27,41,Good,PM2.5,12-117-1002,1,2020
+Washington,Pierce,53,53,2020-01-04,40,Good,Ozone,53-053-0012,6,2020
+Texas,Cameron,48,61,2020-10-15,29,Good,PM2.5,48-061-0006,2,2020
+Montana,Cascade,30,13,2020-12-25,6,Good,PM2.5,30-013-0001,1,2020
+Pennsylvania,Elk,42,47,2020-02-26,34,Good,Ozone,42-047-9991,1,2020
+New York,Monroe,36,55,2020-09-05,27,Good,Ozone,36-055-1007,2,2020
+Montana,Sanders,30,89,2020-11-08,24,Good,PM2.5,30-089-0007,2,2020
+California,Plumas,6,63,2020-05-09,43,Good,PM2.5,06-063-1007,3,2020
+Michigan,Washtenaw,26,161,2020-09-20,52,Moderate,PM2.5,26-161-0008,2,2020
+Colorado,La Plata,8,67,2020-08-20,133,Unhealthy for Sensitive Groups,PM2.5,08-067-7003,3,2020
+Pennsylvania,Mercer,42,85,2020-08-26,43,Good,PM2.5,42-085-0100,2,2020
+Idaho,Bannock,16,5,2020-08-01,54,Moderate,Ozone,16-005-0015,1,2020
+Texas,Galveston,48,167,2020-03-04,32,Good,PM2.5,48-167-1034,2,2020
+North Carolina,New Hanover,37,129,2020-11-08,21,Good,PM2.5,37-129-0002,1,2020
+Ohio,Trumbull,39,155,2020-10-12,23,Good,Ozone,39-155-0013,3,2020
+Texas,Cameron,48,61,2020-10-10,53,Moderate,PM2.5,48-061-0006,2,2020
+Indiana,Hendricks,18,63,2020-08-06,42,Good,Ozone,18-063-0004,1,2020
+California,Marin,6,41,2020-12-20,59,Moderate,PM2.5,06-041-0001,2,2020
+Wisconsin,Jefferson,55,55,2020-09-01,29,Good,Ozone,55-055-0009,1,2020
+Colorado,Weld,8,123,2020-11-23,60,Moderate,PM2.5,08-123-0008,6,2020
+Texas,Cameron,48,61,2020-03-11,51,Moderate,PM2.5,48-061-0006,3,2020
+Kentucky,Carter,21,43,2020-08-28,42,Good,PM2.5,21-043-0500,1,2020
+New York,Oneida,36,65,2020-04-09,12,Good,PM2.5,36-065-2001,1,2020
+Kansas,Shawnee,20,177,2020-04-16,55,Moderate,PM2.5,20-177-0013,1,2020
+West Virginia,Gilmer,54,21,2020-03-13,37,Good,Ozone,54-021-9991,1,2020
+New York,Kings,36,47,2020-02-16,44,Good,PM2.5,36-047-0118,2,2020
+New York,Kings,36,47,2020-03-29,7,Good,PM2.5,36-047-0118,2,2020
+Georgia,Muscogee,13,215,2020-02-06,26,Good,PM2.5,13-215-0011,3,2020
+Arkansas,Newton,5,101,2020-10-19,19,Good,Ozone,05-101-0002,1,2020
+Idaho,Ada,16,1,2020-09-27,37,Good,Ozone,16-001-0020,5,2020
+Michigan,Wayne,26,163,2020-07-06,115,Unhealthy for Sensitive Groups,Ozone,26-163-0019,13,2020
+Colorado,Delta,8,29,2020-11-04,35,Good,Ozone,08-029-0007,1,2020
+Tennessee,Dyer,47,45,2020-10-24,13,Good,PM2.5,47-045-0004,1,2020
+California,Merced,6,47,2020-11-05,71,Moderate,PM2.5,06-047-2510,2,2020
+District Of Columbia,District of Columbia,11,1,2020-06-14,46,Good,Ozone,11-001-0050,5,2020
+New Jersey,Cumberland,34,11,2020-05-31,36,Good,Ozone,34-011-0007,1,2020
+Kansas,Wyandotte,20,209,2020-03-08,81,Moderate,PM2.5,20-209-0021,1,2020
+New York,Kings,36,47,2020-11-25,34,Good,PM2.5,36-047-0118,2,2020
+West Virginia,Tucker,54,93,2020-01-04,27,Good,Ozone,54-093-9991,2,2020
+Indiana,Greene,18,55,2020-10-31,31,Good,Ozone,18-055-0001,1,2020
+New Mexico,Santa Fe,35,49,2020-05-31,47,Good,Ozone,35-049-0021,1,2020
+Arizona,Santa Cruz,4,23,2020-02-25,24,Good,PM2.5,04-023-0004,1,2020
+Virginia,Caroline,51,33,2020-10-19,31,Good,Ozone,51-033-0001,1,2020
+Pennsylvania,Fayette,42,51,2020-08-28,40,Good,PM2.5,42-051-0524,1,2020
+North Carolina,Carteret,37,31,2020-07-05,32,Good,Ozone,37-031-9991,1,2020
+Colorado,Adams,8,1,2020-04-16,45,Good,Ozone,08-001-3001,2,2020
+Texas,Victoria,48,469,2020-05-19,30,Good,Ozone,48-469-0003,1,2020
+Ohio,Butler,39,17,2020-09-02,33,Good,Ozone,39-017-0018,3,2020
+Florida,Okaloosa,12,91,2020-09-18,25,Good,Ozone,12-091-0002,1,2020
+Kentucky,Daviess,21,59,2020-07-21,39,Good,Ozone,21-059-0005,1,2020
+Maryland,Prince George's,24,33,2020-09-02,34,Good,Ozone,24-033-9991,3,2020
+Tennessee,Lawrence,47,99,2020-12-08,61,Moderate,PM2.5,47-099-0003,1,2020
+North Carolina,Davidson,37,57,2020-10-25,31,Good,PM2.5,37-057-0002,1,2020
+Illinois,Macoupin,17,117,2020-07-24,39,Good,Ozone,17-117-0002,1,2020
+Texas,Victoria,48,469,2020-04-02,41,Good,Ozone,48-469-0003,1,2020
+Iowa,Johnson,19,103,2020-06-04,38,Good,PM2.5,19-103-2001,1,2020
+Wyoming,Sheridan,56,33,2020-12-04,34,Good,Ozone,56-033-0004,2,2020
+Washington,Snohomish,53,61,2020-10-17,11,Good,PM2.5,53-061-0020,2,2020
+North Carolina,Caldwell,37,27,2020-10-21,32,Good,Ozone,37-027-0003,1,2020
+North Carolina,Person,37,145,2020-04-21,44,Good,Ozone,37-145-0003,1,2020
+Florida,Miami-Dade,12,86,2020-12-16,36,Good,PM2.5,12-086-6001,7,2020
+Florida,Okaloosa,12,91,2020-04-24,44,Good,Ozone,12-091-0002,1,2020
+Oregon,Washington,41,67,2020-03-10,56,Moderate,PM2.5,41-067-0005,3,2020
+Michigan,Mason,26,105,2020-04-13,40,Good,Ozone,26-105-0007,1,2020
+Indiana,Allen,18,3,2020-05-14,36,Good,Ozone,18-003-0002,2,2020
+Alabama,Tuscaloosa,1,125,2020-01-07,20,Good,PM2.5,01-125-0004,1,2020
+Colorado,Adams,8,1,2020-03-01,36,Good,NO2,08-001-3001,2,2020
+Pennsylvania,Dauphin,42,43,2020-03-16,41,Good,Ozone,42-043-0401,2,2020
+California,San Mateo,6,81,2020-04-15,44,Good,PM2.5,06-081-1001,1,2020
+California,San Benito,6,69,2020-04-12,33,Good,Ozone,06-069-0002,2,2020
+Illinois,Randolph,17,157,2020-10-09,94,Moderate,PM2.5,17-157-0001,1,2020
+Idaho,Jerome,16,53,2020-04-24,21,Good,PM2.5,16-053-0003,1,2020
+Indiana,Clark,18,19,2020-12-18,77,Moderate,PM2.5,18-019-0010,2,2020
+New York,Kings,36,47,2020-08-24,23,Good,PM2.5,36-047-0052,2,2020
+California,Amador,6,5,2020-09-18,32,Good,Ozone,06-005-0002,1,2020
+South Carolina,Aiken,45,3,2020-06-17,28,Good,Ozone,45-003-0003,1,2020
+Illinois,Macoupin,17,117,2020-03-22,24,Good,Ozone,17-117-0002,1,2020
+Wisconsin,Jefferson,55,55,2020-05-15,45,Good,Ozone,55-055-0009,1,2020
+Louisiana,East Baton Rouge,22,33,2020-08-13,24,Good,PM2.5,22-033-0009,3,2020
+New York,Essex,36,31,2020-08-18,31,Good,Ozone,36-031-0002,3,2020
+Maryland,Harford,24,25,2020-09-29,26,Good,Ozone,24-025-1001,1,2020
+North Carolina,Durham,37,63,2020-03-15,36,Good,Ozone,37-063-0015,2,2020
+Maryland,Carroll,24,13,2020-05-12,42,Good,Ozone,24-013-0001,1,2020
+Ohio,Ashtabula,39,7,2020-08-07,39,Good,Ozone,39-007-1001,1,2020
+Kentucky,Campbell,21,37,2020-12-14,55,Moderate,PM2.5,21-037-3002,1,2020
+Pennsylvania,Centre,42,27,2020-10-30,20,Good,Ozone,42-027-9991,2,2020
+Ohio,Lawrence,39,87,2020-12-01,26,Good,PM2.5,39-087-0012,1,2020
+Missouri,Sainte Genevieve,29,186,2020-08-20,45,Good,Ozone,29-186-0005,1,2020
+Florida,Polk,12,105,2020-05-15,41,Good,PM2.5,12-105-6006,2,2020
+Oregon,Lake,41,37,2020-01-26,16,Good,PM2.5,41-037-0001,1,2020
+Georgia,Cobb,13,67,2020-07-07,25,Good,Ozone,13-067-0003,1,2020
+Florida,Leon,12,73,2020-08-19,34,Good,Ozone,12-073-0012,1,2020
+Texas,Hunt,48,231,2020-06-06,35,Good,Ozone,48-231-1006,1,2020
+Colorado,Larimer,8,69,2020-11-12,48,Good,Ozone,08-069-0007,4,2020
+Utah,Utah,49,49,2020-06-13,45,Good,Ozone,49-049-4001,2,2020
+Washington,Whatcom,53,73,2020-07-18,29,Good,Ozone,53-073-0005,2,2020
+Alabama,DeKalb,1,49,2020-07-13,45,Good,Ozone,01-049-9991,1,2020
+California,Madera,6,39,2020-05-30,31,Good,Ozone,06-039-2010,2,2020
+Wyoming,Albany,56,1,2020-04-13,45,Good,Ozone,56-001-9991,5,2020
+Illinois,McHenry,17,111,2020-10-09,57,Moderate,PM2.5,17-111-0001,1,2020
+North Carolina,Mecklenburg,37,119,2020-04-13,42,Good,Ozone,37-119-0046,4,2020
+Virginia,Albemarle,51,3,2020-03-06,39,Good,PM2.5,51-003-0001,1,2020
+Pennsylvania,Monroe,42,89,2020-12-23,27,Good,Ozone,42-089-0002,1,2020
+Washington,Cowlitz,53,15,2020-04-07,23,Good,PM2.5,53-015-0015,1,2020
+New York,Saratoga,36,91,2020-10-22,28,Good,Ozone,36-091-0004,1,2020
+Georgia,Bibb,13,21,2020-06-01,48,Good,PM2.5,13-021-0012,1,2020
+New Jersey,Passaic,34,31,2020-05-13,44,Good,Ozone,34-031-5001,1,2020
+Alabama,Madison,1,89,2020-09-21,45,Good,PM2.5,01-089-0014,3,2020
+Texas,Ector,48,135,2020-04-19,33,Good,PM2.5,48-135-1014,1,2020
+Alabama,Shelby,1,117,2020-10-25,15,Good,Ozone,01-117-0004,1,2020
+Idaho,Kootenai,16,55,2020-02-10,33,Good,PM2.5,16-055-0015,1,2020
+Tennessee,Putnam,47,141,2020-01-24,6,Good,PM2.5,47-141-0005,1,2020
+Arizona,La Paz,4,12,2020-02-20,43,Good,Ozone,04-012-8000,1,2020
+Indiana,Floyd,18,43,2020-04-17,35,Good,Ozone,18-043-1004,1,2020
+Kentucky,Pulaski,21,199,2020-04-18,43,Good,Ozone,21-199-0003,1,2020
+New York,Kings,36,47,2020-11-15,29,Good,PM2.5,36-047-0052,2,2020
+New Mexico,Rio Arriba,35,39,2020-11-22,32,Good,Ozone,35-039-0026,1,2020
+Puerto Rico,Bayamon,72,21,2020-09-03,69,Moderate,PM2.5,72-021-0010,1,2020
+Michigan,Kalamazoo,26,77,2020-02-15,54,Moderate,PM2.5,26-077-0008,1,2020
+Missouri,Perry,29,157,2020-10-01,31,Good,Ozone,29-157-0001,1,2020
+Texas,Hidalgo,48,215,2020-07-19,58,Moderate,PM2.5,48-215-0043,1,2020
+Virginia,Madison,51,113,2020-06-25,45,Good,Ozone,51-113-0003,1,2020
+Louisiana,St. Bernard,22,87,2020-10-26,38,Good,PM2.5,22-087-0007,2,2020
+South Dakota,Brown,46,13,2020-02-09,53,Moderate,PM2.5,46-013-0004,1,2020
+Washington,Pierce,53,53,2020-06-18,37,Good,Ozone,53-053-0012,5,2020
+Wyoming,Sublette,56,35,2020-01-07,42,Good,Ozone,56-035-1002,6,2020
+Alaska,Matanuska-Susitna ,2,170,2020-07-29,24,Good,PM2.5,02-170-0011,2,2020
+Virginia,Fairfax,51,59,2020-12-17,38,Good,PM2.5,51-059-0031,2,2020
+Virginia,Henrico,51,87,2020-11-06,59,Moderate,PM2.5,51-087-0014,1,2020
+Texas,Navarro,48,349,2020-03-13,52,Moderate,PM2.5,48-349-1051,1,2020
+Oregon,Douglas,41,19,2020-01-08,25,Good,PM2.5,41-019-0002,1,2020
+Ohio,Lawrence,39,87,2020-05-08,35,Good,Ozone,39-087-0012,2,2020
+Wisconsin,Eau Claire,55,35,2020-06-11,44,Good,Ozone,55-035-0014,1,2020
+Alabama,Madison,1,89,2020-10-15,58,Moderate,PM2.5,01-089-0014,3,2020
+California,Tuolumne,6,109,2020-04-17,36,Good,Ozone,06-109-0005,1,2020
+Pennsylvania,Elk,42,47,2020-01-08,34,Good,Ozone,42-047-9991,1,2020
+Tennessee,Madison,47,113,2020-04-30,11,Good,PM2.5,47-113-0010,1,2020
+Louisiana,Jefferson,22,51,2020-03-20,37,Good,PM2.5,22-051-1001,1,2020
+Alaska,Denali ,2,68,2020-01-29,26,Good,Ozone,02-068-0003,1,2020
+Tennessee,Sevier,47,155,2020-04-18,71,Moderate,Ozone,47-155-0101,1,2020
+Kentucky,Campbell,21,37,2020-02-20,34,Good,PM2.5,21-037-3002,1,2020
+Texas,Montgomery,48,339,2020-02-23,42,Good,PM2.5,48-339-0078,1,2020
+Nebraska,Thomas,31,171,2020-04-06,26,Good,PM2.5,31-171-9000,1,2020
+Mississippi,Lee,28,81,2020-08-30,30,Good,Ozone,28-081-0005,1,2020
+Mississippi,Forrest,28,35,2020-07-17,46,Good,PM2.5,28-035-0004,1,2020
+Texas,Galveston,48,167,2020-01-05,39,Good,Ozone,48-167-1034,1,2020
+South Dakota,Meade,46,93,2020-07-10,43,Good,Ozone,46-093-0001,1,2020
+Wisconsin,Kewaunee,55,61,2020-06-14,31,Good,Ozone,55-061-0002,1,2020
+Arizona,Coconino,4,5,2020-10-11,51,Moderate,Ozone,04-005-8001,2,2020
+Arizona,Yavapai,4,25,2020-01-30,38,Good,Ozone,04-025-8034,1,2020
+Louisiana,St. Martin,22,99,2020-02-01,35,Good,Ozone,22-099-0001,1,2020
+Indiana,Hamilton,18,57,2020-09-22,44,Good,Ozone,18-057-0006,2,2020
+Vermont,Rutland,50,21,2020-02-18,49,Good,PM2.5,50-021-0002,1,2020
+Georgia,Pike,13,231,2020-10-24,25,Good,Ozone,13-231-9991,1,2020
+Kentucky,Edmonson,21,61,2020-05-02,50,Good,Ozone,21-061-0501,1,2020
+Massachusetts,Dukes,25,7,2020-08-09,28,Good,Ozone,25-007-0001,1,2020
+Colorado,Boulder,8,13,2020-03-03,41,Good,Ozone,08-013-0014,2,2020
+Georgia,Murray,13,213,2020-05-10,44,Good,Ozone,13-213-0003,1,2020
+Ohio,Lawrence,39,87,2020-04-29,48,Good,Ozone,39-087-0012,2,2020
+Texas,Victoria,48,469,2020-03-17,20,Good,Ozone,48-469-0003,1,2020
+New Jersey,Ocean,34,29,2020-07-08,42,Good,PM2.5,34-029-2002,2,2020
+New York,Niagara,36,63,2020-06-27,44,Good,Ozone,36-063-1006,1,2020
+Florida,Columbia,12,23,2020-07-05,66,Moderate,PM2.5,12-023-0002,1,2020
+Washington,Asotin,53,3,2020-08-06,39,Good,PM2.5,53-003-0004,1,2020
+Washington,Thurston,53,67,2020-09-20,29,Good,Ozone,53-067-0005,2,2020
+Georgia,Columbia,13,73,2020-07-17,40,Good,Ozone,13-073-0001,1,2020
+Tennessee,Loudon,47,105,2020-08-12,48,Good,Ozone,47-105-0109,1,2020
+Oklahoma,Creek,40,37,2020-01-01,34,Good,Ozone,40-037-0144,1,2020
+Florida,Santa Rosa,12,113,2020-05-28,46,Good,Ozone,12-113-0015,1,2020
+Texas,Hood,48,221,2020-07-27,31,Good,Ozone,48-221-0001,1,2020
+Pennsylvania,Bradford,42,15,2020-06-18,24,Good,Ozone,42-015-0011,1,2020
+Ohio,Knox,39,83,2020-04-19,39,Good,Ozone,39-083-0003,1,2020
+Puerto Rico,Bayamon,72,21,2020-11-05,6,Good,CO,72-021-0010,1,2020
+Pennsylvania,Indiana,42,63,2020-06-08,41,Good,Ozone,42-063-0004,1,2020
+New Jersey,Union,34,39,2020-11-04,57,Moderate,PM2.5,34-039-0004,3,2020
+West Virginia,Gilmer,54,21,2020-11-05,38,Good,Ozone,54-021-9991,1,2020
+Idaho,Kootenai,16,55,2020-06-09,18,Good,PM2.5,16-055-0015,1,2020
+Kentucky,Washington,21,229,2020-01-04,25,Good,Ozone,21-229-9991,1,2020
+Ohio,Medina,39,103,2020-10-14,35,Good,Ozone,39-103-0004,1,2020
+Michigan,Oakland,26,125,2020-08-22,90,Moderate,Ozone,26-125-0001,1,2020
+North Carolina,Lincoln,37,109,2020-04-08,37,Good,Ozone,37-109-0004,1,2020
+Michigan,Cass,26,27,2020-08-22,58,Moderate,Ozone,26-027-0003,1,2020
+Indiana,Clark,18,19,2020-11-11,26,Good,PM2.5,18-019-0010,2,2020
+Florida,Sarasota,12,115,2020-11-25,49,Good,PM2.5,12-115-2002,4,2020
+Colorado,Boulder,8,13,2020-09-19,83,Moderate,PM2.5,08-013-0003,2,2020
+Louisiana,St. Tammany,22,103,2020-06-13,47,Good,PM2.5,22-103-0002,1,2020
+Missouri,Buchanan,29,21,2020-07-13,42,Good,PM2.5,29-021-0005,1,2020
+Idaho,Canyon,16,27,2020-08-02,52,Moderate,PM2.5,16-027-0002,1,2020
+Utah,Davis,49,11,2020-09-01,38,Good,Ozone,49-011-0004,1,2020
+New Hampshire,Cheshire,33,5,2020-10-25,29,Good,PM2.5,33-005-0007,1,2020
+New York,Richmond,36,85,2020-02-16,45,Good,PM2.5,36-085-0055,2,2020
+New Hampshire,Grafton,33,9,2020-04-23,44,Good,Ozone,33-009-9991,2,2020
+Wisconsin,Brown,55,9,2020-05-09,40,Good,Ozone,55-009-0026,2,2020
+Florida,Volusia,12,127,2020-08-30,23,Good,PM2.5,12-127-5002,1,2020
+Tennessee,Sevier,47,155,2020-08-04,40,Good,Ozone,47-155-0102,2,2020
+North Carolina,Durham,37,63,2020-04-11,54,Moderate,PM2.5,37-063-0015,2,2020
+Arizona,Navajo,4,17,2020-03-14,35,Good,Ozone,04-017-0119,2,2020
+Indiana,Vanderburgh,18,163,2020-08-28,42,Good,PM2.5,18-163-0016,4,2020
+Michigan,Oakland,26,125,2020-10-27,14,Good,Ozone,26-125-0001,1,2020
+West Virginia,Wood,54,107,2020-10-28,9,Good,Ozone,54-107-1002,1,2020
+Kentucky,Jessamine,21,113,2020-10-10,24,Good,Ozone,21-113-0001,1,2020
+Montana,Lewis and Clark,30,49,2020-05-17,45,Good,Ozone,30-049-0004,2,2020
+Tennessee,DeKalb,47,41,2020-04-08,39,Good,Ozone,47-041-9991,1,2020
+Tennessee,Montgomery,47,125,2020-04-05,56,Moderate,PM2.5,47-125-2001,1,2020
+Kansas,Johnson,20,91,2020-09-20,46,Good,PM2.5,20-091-0010,1,2020
+North Dakota,Dunn,38,25,2020-06-25,39,Good,Ozone,38-025-0004,1,2020
+Kansas,Sedgwick,20,173,2020-09-24,44,Good,Ozone,20-173-0018,2,2020
+New Hampshire,Belknap,33,1,2020-11-01,34,Good,PM2.5,33-001-2004,1,2020
+Pennsylvania,Berks,42,11,2020-04-27,34,Good,Ozone,42-011-0011,2,2020
+Oregon,Jackson,41,29,2020-07-23,39,Good,Ozone,41-029-0201,4,2020
+North Dakota,Oliver,38,65,2020-03-25,33,Good,Ozone,38-065-0002,1,2020
+Alabama,Russell,1,113,2020-04-23,29,Good,PM2.5,01-113-0003,1,2020
+North Carolina,Caswell,37,33,2020-01-10,10,Good,PM10,37-033-0001,1,2020
+Colorado,Denver,8,31,2020-02-21,62,Moderate,NO2,08-031-0028,5,2020
+Iowa,Johnson,19,103,2020-01-20,61,Moderate,PM2.5,19-103-2001,1,2020
+Indiana,Tippecanoe,18,157,2020-08-26,59,Moderate,PM2.5,18-157-0008,1,2020
+California,Alameda,6,1,2020-02-13,52,Moderate,PM2.5,06-001-0015,7,2020
+Illinois,Lake,17,97,2020-06-01,46,Good,Ozone,17-097-1007,1,2020
+Florida,Broward,12,11,2020-08-01,57,Moderate,PM2.5,12-011-0035,6,2020
+California,Del Norte,6,15,2020-03-29,21,Good,PM2.5,06-015-0007,1,2020
+Washington,Yakima,53,77,2020-12-26,77,Moderate,PM2.5,53-077-0005,3,2020
+Louisiana,Lafayette,22,55,2020-06-11,40,Good,Ozone,22-055-0007,1,2020
+Arkansas,Pulaski,5,119,2020-12-14,27,Good,NO2,05-119-0007,3,2020
+Indiana,Floyd,18,43,2020-12-30,24,Good,Ozone,18-043-1004,1,2020
+Nebraska,Cass,31,25,2020-12-02,27,Good,PM10,31-025-0002,1,2020
+Texas,Dallas,48,113,2020-10-04,46,Good,PM2.5,48-113-0069,4,2020
+Texas,Travis,48,453,2020-06-23,37,Good,Ozone,48-453-0020,3,2020
+Nevada,Lyon,32,19,2020-05-29,39,Good,Ozone,32-019-0006,1,2020
+Texas,Montgomery,48,339,2020-12-20,30,Good,Ozone,48-339-0078,1,2020
+Illinois,Will,17,197,2020-06-25,50,Good,Ozone,17-197-1011,1,2020
+Louisiana,Rapides,22,79,2020-07-05,85,Moderate,PM2.5,22-079-0002,1,2020
+Tennessee,Madison,47,113,2020-06-08,20,Good,PM2.5,47-113-0010,1,2020
+Rhode Island,Kent,44,3,2020-03-14,39,Good,Ozone,44-003-0002,1,2020
+North Carolina,Mecklenburg,37,119,2020-10-11,24,Good,Ozone,37-119-0046,5,2020
+Kentucky,Fayette,21,67,2020-07-23,31,Good,Ozone,21-067-0012,1,2020
+Georgia,Gwinnett,13,135,2020-04-10,44,Good,Ozone,13-135-0002,1,2020
+Texas,Nueces,48,355,2020-06-29,73,Moderate,PM2.5,48-355-0032,4,2020
+North Carolina,Union,37,179,2020-07-22,25,Good,Ozone,37-179-0003,1,2020
+Ohio,Warren,39,165,2020-09-07,45,Good,Ozone,39-165-0007,1,2020
+South Carolina,Charleston,45,19,2020-06-03,28,Good,PM2.5,45-019-0049,4,2020
+Washington,Columbia,53,13,2020-07-03,49,Good,PM2.5,53-013-0002,1,2020
+South Dakota,Custer,46,33,2020-02-19,50,Good,PM2.5,46-033-0132,1,2020
+Michigan,Cass,26,27,2020-06-01,45,Good,Ozone,26-027-0003,1,2020
+Mississippi,Yalobusha,28,161,2020-07-08,18,Good,Ozone,28-161-9991,1,2020
+Iowa,Harrison,19,85,2020-05-06,33,Good,Ozone,19-085-0007,1,2020
+California,Monterey,6,53,2020-10-10,22,Good,Ozone,06-053-0008,3,2020
+Michigan,Clinton,26,37,2020-02-28,37,Good,Ozone,26-037-0002,1,2020
+Maryland,Dorchester,24,19,2020-07-19,54,Moderate,PM2.5,24-019-0004,2,2020
+Pennsylvania,Luzerne,42,79,2020-07-11,38,Good,Ozone,42-079-1101,1,2020
+Louisiana,Pointe Coupee,22,77,2020-10-01,44,Good,Ozone,22-077-0001,1,2020
+Illinois,McHenry,17,111,2020-09-29,28,Good,PM2.5,17-111-0001,1,2020
+Colorado,La Plata,8,67,2020-04-30,47,Good,Ozone,08-067-7003,3,2020
+Arizona,Pima,4,19,2020-05-01,52,Moderate,PM10,04-019-0020,15,2020
+Virginia,Hanover,51,85,2020-04-24,31,Good,Ozone,51-085-0003,1,2020
+Georgia,Glynn,13,127,2020-09-19,32,Good,Ozone,13-127-0006,1,2020
+Florida,Putnam,12,107,2020-09-17,9,Good,PM10,12-107-1008,1,2020
+Tennessee,Loudon,47,105,2020-01-13,36,Good,PM2.5,47-105-0109,1,2020
+Texas,Gregg,48,183,2020-09-10,21,Good,Ozone,48-183-0001,1,2020
+Texas,Randall,48,381,2020-05-26,47,Good,Ozone,48-381-9991,1,2020
+Kentucky,Hardin,21,93,2020-11-30,24,Good,PM2.5,21-093-0006,1,2020
+Oklahoma,Mayes,40,97,2020-09-25,29,Good,Ozone,40-097-9014,1,2020
+Montana,Richland,30,83,2020-08-20,53,Moderate,PM2.5,30-083-0002,1,2020
+West Virginia,Berkeley,54,3,2020-10-22,30,Good,Ozone,54-003-0003,1,2020
+Maine,Hancock,23,9,2020-01-17,36,Good,Ozone,23-009-0103,1,2020
+Pennsylvania,Cambria,42,21,2020-04-22,37,Good,Ozone,42-021-0011,1,2020
+Kentucky,Pulaski,21,199,2020-06-16,43,Good,Ozone,21-199-0003,1,2020
+Iowa,Bremer,19,17,2020-04-22,44,Good,Ozone,19-017-0011,1,2020
+Arizona,Gila,4,7,2020-06-11,90,Moderate,Ozone,04-007-0010,4,2020
+California,Contra Costa,6,13,2020-03-18,33,Good,Ozone,06-013-2007,4,2020
+New York,Putnam,36,79,2020-03-16,40,Good,Ozone,36-079-0005,1,2020
+South Dakota,Pennington,46,103,2020-08-31,17,Good,PM2.5,46-103-0020,1,2020
+California,Lake,6,33,2020-10-19,26,Good,Ozone,06-033-3002,1,2020
+Georgia,Washington,13,303,2020-12-11,89,Moderate,PM2.5,13-303-0001,1,2020
+Kentucky,Hardin,21,93,2020-07-07,48,Good,PM2.5,21-093-0006,1,2020
+South Carolina,York,45,91,2020-08-09,48,Good,PM2.5,45-091-8801,2,2020
+Puerto Rico,Caguas,72,25,2020-04-20,10,Good,CO,72-025-0007,1,2020
+Wyoming,Park,56,29,2020-07-08,18,Good,PM2.5,56-029-0001,2,2020
+New Jersey,Union,34,39,2020-06-25,52,Moderate,PM2.5,34-039-0004,3,2020
+Mississippi,Hinds,28,49,2020-01-13,58,Moderate,PM2.5,28-049-0021,2,2020
+Florida,Miami-Dade,12,86,2020-06-08,52,Moderate,PM2.5,12-086-6001,9,2020
+South Carolina,Aiken,45,3,2020-07-01,34,Good,Ozone,45-003-0003,1,2020
+Michigan,Mason,26,105,2020-04-14,37,Good,Ozone,26-105-0007,1,2020
+Kansas,Shawnee,20,177,2020-03-09,32,Good,Ozone,20-177-0013,1,2020
+Kentucky,McCracken,21,145,2020-01-07,28,Good,PM2.5,21-145-1024,1,2020
+Colorado,Denver,8,31,2020-05-03,53,Moderate,PM2.5,08-031-0028,5,2020
+Wisconsin,Ashland,55,3,2020-07-01,54,Moderate,PM2.5,55-003-0010,1,2020
+California,Imperial,6,25,2020-10-21,77,Moderate,PM10,06-025-0005,5,2020
+Idaho,Canyon,16,27,2020-06-19,39,Good,PM2.5,16-027-0002,1,2020
+Kentucky,Hardin,21,93,2020-06-28,50,Good,PM2.5,21-093-0006,1,2020
+Idaho,Benewah,16,9,2020-10-01,31,Good,PM2.5,16-009-0010,1,2020
+Florida,Osceola,12,97,2020-12-07,31,Good,Ozone,12-097-2002,1,2020
+Colorado,Denver,8,31,2020-12-29,68,Moderate,PM2.5,08-031-0027,5,2020
+Texas,Collin,48,85,2020-09-21,29,Good,Ozone,48-085-0005,1,2020
+Ohio,Ashtabula,39,7,2020-10-10,35,Good,Ozone,39-007-1001,1,2020
+Florida,Pinellas,12,103,2020-03-01,59,Moderate,PM2.5,12-103-0018,6,2020
+Utah,Weber,49,57,2020-07-10,51,Moderate,Ozone,49-057-1003,1,2020
+Montana,Missoula,30,63,2020-06-25,41,Good,Ozone,30-063-0024,3,2020
+Ohio,Noble,39,121,2020-08-04,33,Good,Ozone,39-121-9991,2,2020
+Maryland,Howard,24,27,2020-09-25,56,Moderate,PM2.5,24-027-0006,1,2020
+Wyoming,Big Horn,56,3,2020-08-12,40,Good,Ozone,56-003-0002,1,2020
+Ohio,Montgomery,39,113,2020-12-29,46,Good,PM2.5,39-113-0038,1,2020
+Minnesota,Wright,27,171,2020-08-19,29,Good,Ozone,27-171-3201,1,2020
+Nevada,Douglas,32,5,2020-11-20,29,Good,PM2.5,32-005-0007,1,2020
+Ohio,Lorain,39,93,2020-09-03,28,Good,PM2.5,39-093-3002,1,2020
+Delaware,Kent,10,1,2020-01-14,53,Moderate,PM2.5,10-001-0002,1,2020
+California,Calaveras,6,9,2020-03-17,37,Good,Ozone,06-009-0001,1,2020
+Colorado,Mesa,8,77,2020-07-29,47,Good,Ozone,08-077-0020,2,2020
+South Dakota,Brookings,46,11,2020-01-16,32,Good,Ozone,46-011-0003,1,2020
+Kentucky,Trigg,21,221,2020-09-03,31,Good,Ozone,21-221-9991,1,2020
+Washington,Stevens,53,65,2020-06-10,33,Good,PM2.5,53-065-0005,2,2020
+Oregon,Jefferson,41,31,2020-01-19,39,Good,PM2.5,41-031-0007,1,2020
+New Mexico,Santa Fe,35,49,2020-10-21,52,Moderate,PM2.5,35-049-0021,1,2020
+Virginia,Rockingham,51,165,2020-10-16,33,Good,Ozone,51-165-0003,1,2020
+Minnesota,Lyon,27,83,2020-06-19,35,Good,Ozone,27-083-4210,1,2020
+Maine,York,23,31,2020-05-06,37,Good,Ozone,23-031-0040,3,2020
+Alaska,Denali ,2,68,2020-03-28,36,Good,Ozone,02-068-0003,1,2020
+Georgia,Sumter,13,261,2020-07-28,20,Good,Ozone,13-261-1001,1,2020
+New York,Saratoga,36,91,2020-09-15,20,Good,Ozone,36-091-0004,1,2020
+Oregon,Klamath,41,35,2020-05-11,65,Moderate,PM10,41-035-0004,1,2020
+Nevada,Lyon,32,19,2020-08-30,63,Moderate,PM10,32-019-2012,2,2020
+Utah,San Juan,49,37,2020-07-18,44,Good,Ozone,49-037-0101,2,2020
+Texas,Orange,48,361,2020-10-08,60,Moderate,PM2.5,48-361-1100,2,2020
+California,Marin,6,41,2020-07-11,48,Good,PM2.5,06-041-0002,2,2020
+Texas,Jefferson,48,245,2020-01-08,45,Good,PM2.5,48-245-0022,6,2020
+Texas,Karnes,48,255,2020-05-14,3,Good,NO2,48-255-1070,1,2020
+Louisiana,Livingston,22,63,2020-09-09,53,Moderate,PM2.5,22-063-0002,1,2020
+California,Los Angeles,6,37,2020-09-05,235,Very Unhealthy,Ozone,06-037-0016,16,2020
+Montana,Cascade,30,13,2020-11-01,18,Good,PM2.5,30-013-0001,1,2020
+Texas,Dallas,48,113,2020-01-30,29,Good,PM2.5,48-113-0069,4,2020
+Wisconsin,Forest,55,41,2020-09-23,63,Moderate,PM2.5,55-041-0007,1,2020
+Mississippi,DeSoto,28,33,2020-11-03,38,Good,PM2.5,28-033-0002,1,2020
+Louisiana,St. Tammany,22,103,2020-05-06,46,Good,Ozone,22-103-0002,1,2020
+Louisiana,Ouachita,22,73,2020-07-04,38,Good,Ozone,22-073-0004,1,2020
+Indiana,Wabash,18,169,2020-12-08,22,Good,Ozone,18-169-9991,1,2020
+Indiana,Elkhart,18,39,2020-04-23,59,Moderate,PM2.5,18-039-0008,2,2020
+Maryland,Garrett,24,23,2020-05-07,48,Good,Ozone,24-023-0002,1,2020
+Ohio,Harrison,39,67,2020-08-19,19,Good,PM2.5,39-067-0005,1,2020
+Missouri,Saint Charles,29,183,2020-03-20,29,Good,Ozone,29-183-1004,2,2020
+Virginia,Arlington,51,13,2020-01-27,30,Good,NO2,51-013-0020,1,2020
+Pennsylvania,Luzerne,42,79,2020-08-24,40,Good,Ozone,42-079-1101,1,2020
+Pennsylvania,Lackawanna,42,69,2020-04-17,51,Moderate,PM2.5,42-069-2006,1,2020
+Washington,Garfield,53,23,2020-02-23,22,Good,PM2.5,53-023-0001,1,2020
+Florida,Lee,12,71,2020-04-14,74,Moderate,PM2.5,12-071-0005,3,2020
+Virginia,Wythe,51,197,2020-06-10,19,Good,Ozone,51-197-0002,1,2020
+Ohio,Medina,39,103,2020-01-29,26,Good,PM2.5,39-103-0004,1,2020
+Indiana,Clark,18,19,2020-03-23,53,Moderate,PM2.5,18-019-0010,2,2020
+Indiana,Tippecanoe,18,157,2020-12-17,66,Moderate,PM2.5,18-157-0008,1,2020
+Mississippi,Hinds,28,49,2020-09-30,52,Moderate,PM2.5,28-049-0020,2,2020
+Utah,Duchesne,49,13,2020-07-01,47,Good,Ozone,49-013-7011,2,2020
+Louisiana,Iberville,22,47,2020-10-24,22,Good,PM2.5,22-047-0005,3,2020
+Connecticut,New Haven,9,9,2020-09-07,33,Good,Ozone,09-009-0027,2,2020
+Texas,Orange,48,361,2020-05-09,41,Good,Ozone,48-361-1001,2,2020
+Georgia,Bibb,13,21,2020-02-12,36,Good,PM2.5,13-021-0012,2,2020
+North Carolina,Hyde,37,95,2020-09-18,23,Good,PM2.5,37-095-9000,1,2020
+Michigan,Huron,26,63,2020-09-01,44,Good,Ozone,26-063-0007,1,2020
+California,San Luis Obispo,6,79,2020-01-27,44,Good,PM2.5,06-079-2004,10,2020
+Puerto Rico,Juncos,72,77,2020-11-24,6,Good,Ozone,72-077-0001,1,2020
+Pennsylvania,Centre,42,27,2020-10-03,32,Good,PM2.5,42-027-0100,2,2020
+South Carolina,Richland,45,79,2020-06-03,45,Good,Ozone,45-079-1001,3,2020
+Wyoming,Big Horn,56,3,2020-02-14,41,Good,Ozone,56-003-0002,1,2020
+Delaware,Sussex,10,5,2020-03-09,44,Good,Ozone,10-005-1003,2,2020
+Alabama,Madison,1,89,2020-12-30,54,Moderate,PM2.5,01-089-0014,2,2020
+Tennessee,Williamson,47,187,2020-03-19,25,Good,Ozone,47-187-0106,1,2020
+California,Solano,6,95,2020-11-16,57,Moderate,PM2.5,06-095-0004,3,2020
+Minnesota,Olmsted,27,109,2020-07-15,29,Good,Ozone,27-109-5008,1,2020
+Wyoming,Platte,56,31,2020-07-24,13,Good,PM10,56-031-0805,1,2020
+Maryland,Garrett,24,23,2020-11-17,33,Good,Ozone,24-023-0002,1,2020
+Texas,Karnes,48,255,2020-02-11,8,Good,NO2,48-255-1070,1,2020
+Iowa,Polk,19,153,2020-09-06,50,Good,PM2.5,19-153-0030,3,2020
+Virginia,Rockbridge,51,163,2020-05-03,42,Good,Ozone,51-163-0003,1,2020
+Colorado,Denver,8,31,2020-09-08,19,Good,Ozone,08-031-0002,5,2020
+Pennsylvania,Montgomery,42,91,2020-02-22,46,Good,PM2.5,42-091-0013,1,2020
+New Mexico,Taos,35,55,2020-11-27,27,Good,PM2.5,35-055-0005,1,2020
+Illinois,McLean,17,113,2020-03-28,58,Moderate,PM2.5,17-113-2003,1,2020
+North Carolina,Avery,37,11,2020-10-26,28,Good,Ozone,37-011-9991,2,2020
+Florida,Broward,12,11,2020-07-03,54,Moderate,PM2.5,12-011-0035,6,2020
+Texas,Brazoria,48,39,2020-01-26,36,Good,Ozone,48-039-1004,2,2020
+Kentucky,Bell,21,13,2020-08-17,38,Good,Ozone,21-013-0002,1,2020
+Colorado,Montezuma,8,83,2020-02-13,44,Good,Ozone,08-083-0101,3,2020
+Wisconsin,Jefferson,55,55,2020-06-08,136,Unhealthy for Sensitive Groups,Ozone,55-055-0009,1,2020
+North Carolina,Lincoln,37,109,2020-08-31,26,Good,Ozone,37-109-0004,1,2020
+Vermont,Rutland,50,21,2020-05-28,26,Good,PM2.5,50-021-0002,1,2020
+Florida,Brevard,12,9,2020-10-17,60,Moderate,PM2.5,12-009-0007,2,2020
+New York,Orange,36,71,2020-09-07,42,Good,Ozone,36-071-5001,2,2020
+Texas,Ellis,48,139,2020-02-24,38,Good,Ozone,48-139-1044,2,2020
+Oklahoma,Sequoyah,40,135,2020-11-07,54,Moderate,PM2.5,40-135-9021,1,2020
+Wyoming,Fremont,56,13,2020-09-30,35,Good,Ozone,56-013-0232,4,2020
+New Jersey,Camden,34,7,2020-01-24,69,Moderate,PM2.5,34-007-0002,1,2020
+Kentucky,Boyd,21,19,2020-06-05,36,Good,Ozone,21-019-0017,1,2020
+Idaho,Nez Perce,16,69,2020-06-30,14,Good,PM2.5,16-069-0012,2,2020
+Georgia,Chatham,13,51,2020-06-21,53,Moderate,PM2.5,13-051-1002,2,2020
+Virginia,Charles,51,36,2020-10-24,37,Good,PM2.5,51-036-0002,1,2020
+Hawaii,Kauai,15,7,2020-08-19,13,Good,PM2.5,15-007-0007,1,2020
+North Carolina,Caldwell,37,27,2020-03-27,47,Good,Ozone,37-027-0003,1,2020
+Iowa,Harrison,19,85,2020-09-23,31,Good,Ozone,19-085-0007,1,2020
+Illinois,Madison,17,119,2020-09-17,63,Moderate,PM2.5,17-119-1007,5,2020
+Texas,Maverick,48,323,2020-11-17,29,Good,PM2.5,48-323-0004,1,2020
+Washington,Adams,53,1,2020-12-06,32,Good,PM2.5,53-001-0003,1,2020
+South Dakota,Custer,46,33,2020-01-08,37,Good,Ozone,46-033-0132,1,2020
+Massachusetts,Barnstable,25,1,2020-05-31,30,Good,Ozone,25-001-0002,1,2020
+Idaho,Valley,16,85,2020-06-30,27,Good,PM2.5,16-085-0002,1,2020
+Mississippi,Hinds,28,49,2020-01-06,41,Good,PM2.5,28-049-0021,2,2020
+Michigan,Tuscola,26,157,2020-05-01,41,Good,Ozone,26-157-9991,1,2020
+Indiana,Monroe,18,105,2020-09-29,36,Good,PM2.5,18-105-0003,1,2020
+Colorado,Mesa,8,77,2020-02-18,44,Good,Ozone,08-077-0020,2,2020
+Wyoming,Campbell,56,5,2020-08-04,50,Good,Ozone,56-005-0123,31,2020
+Virginia,Prince William,51,153,2020-10-04,38,Good,Ozone,51-153-0009,1,2020
+Virginia,Rockingham,51,165,2020-06-21,36,Good,Ozone,51-165-0003,1,2020
+Montana,Sanders,30,89,2020-10-09,34,Good,PM2.5,30-089-0007,1,2020
+Oklahoma,Washington,40,147,2020-04-11,52,Moderate,PM2.5,40-147-0217,1,2020
+Michigan,Tuscola,26,157,2020-05-08,28,Good,Ozone,26-157-9991,1,2020
+North Carolina,Macon,37,113,2020-01-21,28,Good,Ozone,37-113-9991,1,2020
+Oregon,Harney,41,25,2020-02-20,66,Moderate,PM2.5,41-025-0003,1,2020
+Wisconsin,Dodge,55,27,2020-03-15,38,Good,Ozone,55-027-0001,1,2020
+Tennessee,Putnam,47,141,2020-07-04,63,Moderate,PM2.5,47-141-0005,1,2020
+Kentucky,Boone,21,15,2020-10-26,15,Good,Ozone,21-015-0003,1,2020
+Maine,York,23,31,2020-09-28,31,Good,Ozone,23-031-0040,3,2020
+New York,Onondaga,36,67,2020-06-11,35,Good,Ozone,36-067-1015,1,2020
+Idaho,Boise,16,15,2020-09-02,29,Good,PM2.5,16-015-0002,2,2020
+New Jersey,Middlesex,34,23,2020-04-23,42,Good,PM2.5,34-023-0011,1,2020
+Missouri,St. Louis City,29,510,2020-02-10,69,Moderate,PM2.5,29-510-0085,4,2020
+Oklahoma,Johnston,40,69,2020-10-26,13,Good,Ozone,40-069-0324,1,2020
+North Carolina,Union,37,179,2020-10-14,28,Good,Ozone,37-179-0003,1,2020
+Virginia,Roanoke,51,161,2020-01-28,29,Good,PM2.5,51-161-1004,1,2020
+Idaho,Butte,16,23,2020-11-10,31,Good,Ozone,16-023-0101,1,2020
+Michigan,St. Clair,26,147,2020-01-31,63,Moderate,PM2.5,26-147-0005,1,2020
+Texas,Denton,48,121,2020-08-21,97,Moderate,Ozone,48-121-0034,2,2020
+New Jersey,Cumberland,34,11,2020-04-10,38,Good,Ozone,34-011-0007,1,2020
+Oregon,Marion,41,47,2020-10-11,20,Good,PM2.5,41-047-0004,3,2020
+Kentucky,Edmonson,21,61,2020-01-04,24,Good,PM2.5,21-061-0501,1,2020
+California,Kern,6,29,2020-05-20,48,Good,Ozone,06-029-0007,10,2020
+Maine,Androscoggin,23,1,2020-11-17,19,Good,PM2.5,23-001-0011,1,2020
+Pennsylvania,York,42,133,2020-04-14,38,Good,Ozone,42-133-0008,1,2020
+Texas,Collin,48,85,2020-10-21,37,Good,Ozone,48-085-0005,1,2020
+Texas,Victoria,48,469,2020-11-16,42,Good,Ozone,48-469-0003,1,2020
+Indiana,Allen,18,3,2020-12-23,30,Good,Ozone,18-003-0002,2,2020
+Virginia,Fauquier,51,61,2020-06-03,43,Good,Ozone,51-061-0002,1,2020
+Minnesota,Olmsted,27,109,2020-03-11,35,Good,Ozone,27-109-5008,1,2020
+Utah,Salt Lake,49,35,2020-01-31,57,Moderate,PM2.5,49-035-4002,6,2020
+Nevada,Washoe,32,31,2020-10-24,45,Good,PM2.5,32-031-1005,7,2020
+Pennsylvania,Chester,42,29,2020-04-15,52,Moderate,PM2.5,42-029-0100,1,2020
+Georgia,Washington,13,303,2020-02-24,42,Good,PM2.5,13-303-0001,1,2020
+Ohio,Jefferson,39,81,2020-08-14,71,Moderate,Ozone,39-081-0017,1,2020
+Pennsylvania,Armstrong,42,5,2020-11-22,58,Moderate,PM2.5,42-005-0001,1,2020
+Texas,Lubbock,48,303,2020-01-22,31,Good,PM2.5,48-303-1028,1,2020
+Texas,Cameron,48,61,2020-02-10,74,Moderate,PM2.5,48-061-2004,3,2020
+South Dakota,Union,46,127,2020-02-17,50,Good,PM2.5,46-127-0001,1,2020
+California,Mariposa,6,43,2020-09-06,85,Moderate,PM2.5,06-043-1001,3,2020
+Nevada,Douglas,32,5,2020-01-27,8,Good,PM2.5,32-005-0007,1,2020
+North Carolina,Pitt,37,147,2020-01-17,16,Good,PM2.5,37-147-0006,1,2020
+Texas,Potter,48,375,2020-07-16,37,Good,PM2.5,48-375-0320,1,2020
+Virginia,Wythe,51,197,2020-03-09,43,Good,Ozone,51-197-0002,1,2020
+Florida,Holmes,12,59,2020-11-21,40,Good,PM2.5,12-059-0004,1,2020
+North Carolina,Macon,37,113,2020-08-23,22,Good,Ozone,37-113-9991,1,2020
+North Carolina,Macon,37,113,2020-11-18,29,Good,Ozone,37-113-9991,1,2020
+South Dakota,Custer,46,33,2020-12-06,40,Good,Ozone,46-033-0132,1,2020
+Michigan,Huron,26,63,2020-09-30,21,Good,Ozone,26-063-0007,1,2020
+Florida,Santa Rosa,12,113,2020-05-29,44,Good,Ozone,12-113-0015,1,2020
+Illinois,Will,17,197,2020-03-18,67,Moderate,PM2.5,17-197-1002,2,2020
+Ohio,Medina,39,103,2020-10-09,44,Good,Ozone,39-103-0004,1,2020
+Pennsylvania,Bradford,42,15,2020-02-11,55,Moderate,PM2.5,42-015-0011,1,2020
+West Virginia,Brooke,54,9,2020-08-20,15,Good,PM10,54-009-0011,1,2020
+Wisconsin,Marathon,55,73,2020-08-10,20,Good,Ozone,55-073-0012,1,2020
+South Dakota,Minnehaha,46,99,2020-10-30,31,Good,PM2.5,46-099-0008,1,2020
+Oregon,Linn,41,43,2020-09-26,28,Good,PM2.5,41-043-2002,2,2020
+Mississippi,Bolivar,28,11,2020-04-02,54,Moderate,PM2.5,28-011-0002,1,2020
+Wisconsin,Sauk,55,111,2020-01-09,43,Good,PM2.5,55-111-0007,1,2020
+Minnesota,Mille Lacs,27,95,2020-03-24,30,Good,Ozone,27-095-3051,1,2020
+Oregon,Washington,41,67,2020-10-31,52,Moderate,PM2.5,41-067-0004,3,2020
+Florida,Sarasota,12,115,2020-01-23,54,Moderate,PM2.5,12-115-0013,4,2020
+Pennsylvania,Lehigh,42,77,2020-09-11,34,Good,PM2.5,42-077-0004,1,2020
+Oregon,Klamath,41,35,2020-07-30,58,Moderate,PM2.5,41-035-0004,2,2020
+Kansas,Trego,20,195,2020-03-17,15,Good,Ozone,20-195-0001,1,2020
+Florida,Okaloosa,12,91,2020-12-13,31,Good,Ozone,12-091-0002,1,2020
+Minnesota,Winona,27,169,2020-02-18,36,Good,PM2.5,27-169-9000,1,2020
+Tennessee,Dyer,47,45,2020-07-06,53,Moderate,PM2.5,47-045-0004,1,2020
+Washington,King,53,33,2020-01-14,42,Good,PM2.5,53-033-0057,10,2020
+Ohio,Lucas,39,95,2020-09-03,61,Moderate,PM2.5,39-095-1003,5,2020
+California,San Benito,6,69,2020-03-26,38,Good,Ozone,06-069-0003,2,2020
+Texas,Harrison,48,203,2020-03-18,32,Good,PM2.5,48-203-0002,1,2020
+Iowa,Black Hawk,19,13,2020-02-04,31,Good,PM2.5,19-013-0009,1,2020
+Colorado,Arapahoe,8,5,2020-01-20,44,Good,Ozone,08-005-0006,2,2020
+New York,Oswego,36,75,2020-11-29,28,Good,Ozone,36-075-0003,1,2020
+Ohio,Trumbull,39,155,2020-02-12,56,Moderate,PM2.5,39-155-0014,1,2020
+Ohio,Warren,39,165,2020-09-26,36,Good,PM2.5,39-165-0007,1,2020
+Maryland,Carroll,24,13,2020-05-15,49,Good,Ozone,24-013-0001,1,2020
+Virginia,Rockbridge,51,163,2020-07-11,40,Good,Ozone,51-163-0003,1,2020
+Connecticut,Middlesex,9,7,2020-08-02,34,Good,Ozone,09-007-9007,1,2020
+Massachusetts,Dukes,25,7,2020-12-13,38,Good,Ozone,25-007-0001,1,2020
+Virginia,Suffolk City,51,800,2020-06-26,47,Good,Ozone,51-800-0005,2,2020
+Texas,Karnes,48,255,2020-04-27,7,Good,NO2,48-255-1070,1,2020
+Minnesota,Crow Wing,27,35,2020-04-16,41,Good,Ozone,27-035-3204,1,2020
+Wisconsin,Ozaukee,55,89,2020-08-06,46,Good,Ozone,55-089-0008,2,2020
+Kentucky,Fayette,21,67,2020-09-28,36,Good,PM2.5,21-067-0012,1,2020
+Puerto Rico,Caguas,72,25,2020-10-20,9,Good,CO,72-025-0007,1,2020
+Kentucky,Bell,21,13,2020-09-03,22,Good,Ozone,21-013-0002,1,2020
+Oregon,Douglas,41,19,2020-05-28,32,Good,PM2.5,41-019-0002,1,2020
+Oregon,Josephine,41,33,2020-07-20,29,Good,PM2.5,41-033-0114,4,2020
+Virginia,Giles,51,71,2020-10-22,34,Good,Ozone,51-071-9992,1,2020
+South Dakota,Minnehaha,46,99,2020-04-10,33,Good,Ozone,46-099-0008,1,2020
+California,Trinity,6,105,2020-12-26,59,Moderate,PM2.5,06-105-0002,2,2020
+Pennsylvania,Elk,42,47,2020-08-31,28,Good,Ozone,42-047-9991,1,2020
+Pennsylvania,Montgomery,42,91,2020-05-30,44,Good,Ozone,42-091-0013,1,2020
+Pennsylvania,Mercer,42,85,2020-07-13,29,Good,Ozone,42-085-0100,1,2020
+Illinois,Will,17,197,2020-07-14,46,Good,Ozone,17-197-1011,2,2020
+Texas,Ector,48,135,2020-05-21,26,Good,PM2.5,48-135-1014,1,2020
+New York,Orange,36,71,2020-10-03,30,Good,PM2.5,36-071-0002,2,2020
+Pennsylvania,Greene,42,59,2020-06-28,55,Moderate,PM2.5,42-059-0002,1,2020
+Pennsylvania,Montgomery,42,91,2020-04-17,36,Good,PM2.5,42-091-0013,1,2020
+Florida,Leon,12,73,2020-06-29,60,Moderate,PM2.5,12-073-0012,1,2020
+Maryland,Kent,24,29,2020-03-04,40,Good,Ozone,24-029-0002,1,2020
+New Jersey,Union,34,39,2020-07-24,52,Moderate,PM2.5,34-039-0004,3,2020
+North Carolina,Montgomery,37,123,2020-01-30,51,Moderate,PM2.5,37-123-0001,2,2020
+Missouri,Monroe,29,137,2020-08-07,38,Good,Ozone,29-137-0001,1,2020
+Washington,Spokane,53,63,2020-11-03,92,Moderate,PM2.5,53-063-0021,2,2020
+Utah,Iron,49,21,2020-02-11,25,Good,PM2.5,49-021-0005,1,2020
+Minnesota,Cook,27,31,2020-07-08,22,Good,PM2.5,27-031-7810,1,2020
+Florida,Liberty,12,77,2020-11-16,35,Good,Ozone,12-077-9991,1,2020
+Michigan,Ottawa,26,139,2020-08-20,54,Moderate,Ozone,26-139-0005,1,2020
+Tennessee,Lawrence,47,99,2020-12-20,43,Good,PM2.5,47-099-0003,1,2020
+Kentucky,Trigg,21,221,2020-05-23,33,Good,Ozone,21-221-9991,1,2020
+Oregon,Columbia,41,9,2020-12-01,26,Good,PM2.5,41-009-0004,1,2020
+Hawaii,Honolulu,15,3,2020-08-18,17,Good,PM2.5,15-003-0010,4,2020
+Virginia,Caroline,51,33,2020-09-12,26,Good,Ozone,51-033-0001,1,2020
+Kentucky,Jefferson,21,111,2020-07-30,48,Good,PM2.5,21-111-0075,5,2020
+Utah,San Juan,49,37,2020-07-31,49,Good,Ozone,49-037-0004,2,2020
+Utah,Tooele,49,45,2020-02-07,31,Good,Ozone,49-045-0004,1,2020
+Utah,Box Elder,49,3,2020-01-10,36,Good,Ozone,49-003-7001,1,2020
+Nevada,White Pine,32,33,2020-12-28,35,Good,Ozone,32-033-0101,1,2020
+Virginia,Loudoun,51,107,2020-02-16,27,Good,Ozone,51-107-1005,1,2020
+Pennsylvania,Lawrence,42,73,2020-05-28,23,Good,Ozone,42-073-0015,1,2020
+Tennessee,Maury,47,119,2020-04-12,29,Good,PM2.5,47-119-2007,1,2020
+Texas,Bexar,48,29,2020-07-20,54,Moderate,Ozone,48-029-0052,7,2020
+Michigan,Macomb,26,99,2020-09-21,38,Good,Ozone,26-099-1003,2,2020
+Illinois,Cook,17,31,2020-08-23,71,Moderate,Ozone,17-031-4201,16,2020
+Tennessee,Sumner,47,165,2020-10-18,42,Good,PM2.5,47-165-0007,1,2020
+Colorado,Delta,8,29,2020-08-23,92,Moderate,PM2.5,08-029-0007,1,2020
+New York,Tompkins,36,109,2020-10-16,29,Good,Ozone,36-109-9991,1,2020
+Tennessee,Sevier,47,155,2020-03-07,41,Good,Ozone,47-155-0101,1,2020
+Michigan,Lenawee,26,91,2020-07-24,37,Good,PM2.5,26-091-0007,1,2020
+Wyoming,Laramie,56,21,2020-10-18,23,Good,PM2.5,56-021-0100,1,2020
+Rhode Island,Providence,44,7,2020-11-21,54,Moderate,PM2.5,44-007-0030,3,2020
+Colorado,Mesa,8,77,2020-10-06,66,Moderate,PM2.5,08-077-0017,2,2020
+Wisconsin,Sauk,55,111,2020-02-14,40,Good,PM2.5,55-111-0007,1,2020
+Minnesota,Beltrami,27,7,2020-10-10,16,Good,PM2.5,27-007-2304,1,2020
+Puerto Rico,Caguas,72,25,2020-03-31,15,Good,CO,72-025-0007,1,2020
+Idaho,Nez Perce,16,69,2020-06-20,22,Good,PM2.5,16-069-0012,2,2020
+South Carolina,Charleston,45,19,2020-04-13,54,Moderate,PM2.5,45-019-0046,4,2020
+Indiana,Lake,18,89,2020-12-14,54,Moderate,PM2.5,18-089-0034,6,2020
+Connecticut,Windham,9,15,2020-02-20,36,Good,Ozone,09-015-9991,1,2020
+Florida,Holmes,12,59,2020-03-28,59,Moderate,PM2.5,12-059-0004,1,2020
+Idaho,Latah,16,57,2020-09-11,81,Moderate,PM2.5,16-057-0005,1,2020
+Maryland,Baltimore (City),24,510,2020-06-15,47,Good,Ozone,24-510-0054,2,2020
+Arizona,Navajo,4,17,2020-11-12,43,Good,Ozone,04-017-0119,2,2020
+Massachusetts,Barnstable,25,1,2020-04-26,42,Good,Ozone,25-001-0002,1,2020
+Pennsylvania,Lycoming,42,81,2020-06-06,47,Good,PM2.5,42-081-0419,2,2020
+Arizona,Cochise,4,3,2020-03-15,51,Moderate,Ozone,04-003-8001,3,2020
+North Carolina,Durham,37,63,2020-10-16,30,Good,Ozone,37-063-0015,2,2020
+California,Shasta,6,89,2020-12-25,72,Moderate,PM2.5,06-089-0004,4,2020
+North Dakota,Dunn,38,25,2020-03-22,41,Good,Ozone,38-025-0004,1,2020
+Alabama,Morgan,1,103,2020-08-11,51,Moderate,PM2.5,01-103-0011,1,2020
+Florida,Wakulla,12,129,2020-01-11,57,Moderate,PM2.5,12-129-0001,1,2020
+Idaho,Bannock,16,5,2020-03-12,19,Good,PM2.5,16-005-0015,1,2020
+Oregon,Jackson,41,29,2020-04-06,26,Good,PM2.5,41-029-2129,3,2020
+Pennsylvania,Bradford,42,15,2020-01-30,50,Good,PM2.5,42-015-0011,1,2020
+California,Humboldt,6,23,2020-06-10,17,Good,Ozone,06-023-1004,1,2020
+Washington,Yakima,53,77,2020-09-25,32,Good,PM2.5,53-077-0005,2,2020
+Texas,Maverick,48,323,2020-12-10,38,Good,PM2.5,48-323-0004,1,2020
+South Carolina,Anderson,45,7,2020-09-11,39,Good,Ozone,45-007-0006,2,2020
+Florida,Holmes,12,59,2020-11-01,49,Good,PM2.5,12-059-0004,1,2020
+South Carolina,Horry,45,51,2020-03-29,35,Good,Ozone,45-051-0008,1,2020
+Pennsylvania,Lebanon,42,75,2020-11-07,77,Moderate,PM2.5,42-075-0100,1,2020
+Texas,Denton,48,121,2020-05-17,43,Good,Ozone,48-121-1032,2,2020
+North Dakota,Burke,38,13,2020-08-10,33,Good,Ozone,38-013-0004,1,2020
+Arizona,Santa Cruz,4,23,2020-05-20,18,Good,PM10,04-023-0004,1,2020
+Texas,Nueces,48,355,2020-09-10,34,Good,PM2.5,48-355-0032,4,2020
+Texas,Polk,48,373,2020-03-31,34,Good,Ozone,48-373-9991,1,2020
+Ohio,Clark,39,23,2020-03-24,58,Moderate,PM2.5,39-023-0005,3,2020
+Vermont,Chittenden,50,7,2020-01-04,50,Good,PM2.5,50-007-0014,2,2020
+Michigan,Benzie,26,19,2020-06-26,51,Moderate,Ozone,26-019-0003,1,2020
+New Mexico,Valencia,35,61,2020-03-13,38,Good,Ozone,35-061-0008,1,2020
+Idaho,Bonner,16,17,2020-10-15,10,Good,PM10,16-017-0003,1,2020
+Pennsylvania,Bradford,42,15,2020-08-29,36,Good,Ozone,42-015-0011,1,2020
+Washington,Lewis,53,41,2020-12-27,27,Good,PM2.5,53-041-0004,1,2020
+Florida,Columbia,12,23,2020-02-10,53,Moderate,PM2.5,12-023-0002,1,2020
+Texas,McLennan,48,309,2020-12-23,34,Good,Ozone,48-309-1037,1,2020
+New Mexico,San Juan,35,45,2020-07-08,42,Good,Ozone,35-045-0018,5,2020
+Illinois,DuPage,17,43,2020-09-08,20,Good,Ozone,17-043-6001,2,2020
+North Carolina,Forsyth,37,67,2020-05-30,41,Good,Ozone,37-067-1008,3,2020
+Minnesota,Becker,27,5,2020-05-26,52,Moderate,PM2.5,27-005-2013,1,2020
+Alabama,Sumter,1,119,2020-09-23,33,Good,PM2.5,01-119-0003,1,2020
+Puerto Rico,Mayagnez,72,97,2020-04-02,33,Good,PM2.5,72-097-0007,1,2020
+Minnesota,Cass,27,21,2020-04-23,43,Good,PM2.5,27-021-3410,1,2020
+New Jersey,Warren,34,41,2020-09-16,27,Good,PM2.5,34-041-0007,1,2020
+Pennsylvania,Mercer,42,85,2020-07-03,61,Moderate,PM2.5,42-085-0100,2,2020
+Alabama,Morgan,1,103,2020-01-26,27,Good,PM2.5,01-103-0011,1,2020
+Idaho,Idaho,16,49,2020-07-26,38,Good,Ozone,16-049-9991,3,2020
+Arkansas,Polk,5,113,2020-08-06,44,Good,Ozone,05-113-0003,1,2020
+New Hampshire,Cheshire,33,5,2020-10-01,36,Good,PM2.5,33-005-0007,1,2020
+Indiana,Hendricks,18,63,2020-02-07,31,Good,Ozone,18-063-0004,1,2020
+Texas,Harrison,48,203,2020-08-07,56,Moderate,PM2.5,48-203-0002,1,2020
+Indiana,Madison,18,95,2020-11-29,64,Moderate,PM2.5,18-095-0011,2,2020
+Ohio,Mahoning,39,99,2020-06-25,45,Good,Ozone,39-099-0013,2,2020
+Wisconsin,Sheboygan,55,117,2020-09-12,29,Good,Ozone,55-117-0006,2,2020
+Georgia,Washington,13,303,2020-11-17,38,Good,PM2.5,13-303-0001,1,2020
+California,San Benito,6,69,2020-02-25,39,Good,Ozone,06-069-0003,2,2020
+Michigan,Oakland,26,125,2020-03-02,32,Good,Ozone,26-125-0001,1,2020
+Minnesota,Beltrami,27,7,2020-12-18,64,Moderate,PM2.5,27-007-2304,1,2020
+Montana,Gallatin,30,31,2020-10-15,16,Good,PM2.5,30-031-0019,2,2020
+Pennsylvania,Montgomery,42,91,2020-08-07,42,Good,Ozone,42-091-0013,1,2020
+Connecticut,New Haven,9,9,2020-04-15,47,Good,Ozone,09-009-9002,3,2020
+Louisiana,Ascension,22,5,2020-11-03,36,Good,Ozone,22-005-0004,1,2020
+Illinois,Jo Daviess,17,85,2020-06-16,80,Moderate,Ozone,17-085-9991,1,2020
+New York,Queens,36,81,2020-06-24,48,Good,Ozone,36-081-0124,3,2020
+Indiana,Hamilton,18,57,2020-09-12,56,Moderate,PM2.5,18-057-0008,3,2020
+Alabama,Etowah,1,55,2020-12-23,41,Good,PM2.5,01-055-0010,1,2020
+Georgia,Rockdale,13,247,2020-05-22,38,Good,Ozone,13-247-0001,1,2020
+Pennsylvania,Montgomery,42,91,2020-02-18,45,Good,PM2.5,42-091-0013,1,2020
+Kentucky,Edmonson,21,61,2020-03-09,40,Good,Ozone,21-061-0501,1,2020
+Wisconsin,Taylor,55,119,2020-08-14,58,Moderate,Ozone,55-119-9991,2,2020
+Tennessee,Knox,47,93,2020-08-28,53,Moderate,PM2.5,47-093-1020,5,2020
+Alabama,Madison,1,89,2020-11-02,37,Good,PM2.5,01-089-0014,1,2020
+Montana,Powder River,30,75,2020-02-19,34,Good,Ozone,30-075-0001,1,2020
+Mississippi,Lauderdale,28,75,2020-11-06,31,Good,Ozone,28-075-0003,1,2020
+California,Mendocino,6,45,2020-01-09,41,Good,PM2.5,06-045-0006,4,2020
+Arizona,Yavapai,4,25,2020-05-07,119,Unhealthy for Sensitive Groups,Ozone,04-025-8034,1,2020
+Wisconsin,Kewaunee,55,61,2020-05-02,43,Good,Ozone,55-061-0002,1,2020
+New York,Bronx,36,5,2020-03-05,37,Good,PM2.5,36-005-0110,4,2020
+Virginia,Suffolk City,51,800,2020-10-16,33,Good,Ozone,51-800-0004,2,2020
+Washington,King,53,33,2020-06-21,28,Good,Ozone,53-033-1011,11,2020
+New York,Essex,36,31,2020-09-22,41,Good,Ozone,36-031-0002,3,2020
+Ohio,Warren,39,165,2020-10-26,31,Good,PM2.5,39-165-0007,1,2020
+Pennsylvania,Northampton,42,95,2020-08-15,53,Moderate,PM2.5,42-095-0025,1,2020
+Mississippi,Jackson,28,59,2020-12-07,56,Moderate,PM2.5,28-059-0006,1,2020
+New Jersey,Essex,34,13,2020-04-01,39,Good,Ozone,34-013-0003,1,2020
+Illinois,Madison,17,119,2020-07-31,31,Good,Ozone,17-119-9991,5,2020
+Texas,Travis,48,453,2020-04-17,51,Moderate,PM2.5,48-453-0021,3,2020
+California,Yolo,6,113,2020-05-16,28,Good,Ozone,06-113-1003,2,2020
+Pennsylvania,Elk,42,47,2020-04-27,42,Good,Ozone,42-047-9991,1,2020
+Illinois,DuPage,17,43,2020-04-07,57,Moderate,PM2.5,17-043-4002,2,2020
+Texas,El Paso,48,141,2020-08-27,101,Unhealthy for Sensitive Groups,Ozone,48-141-0037,7,2020
+Texas,Cameron,48,61,2020-03-09,42,Good,PM2.5,48-061-0006,2,2020
+Virginia,Madison,51,113,2020-07-24,34,Good,PM2.5,51-113-0003,1,2020
+Arizona,La Paz,4,12,2020-08-01,42,Good,Ozone,04-012-8000,1,2020
+Iowa,Scott,19,163,2020-03-07,52,Moderate,PM2.5,19-163-0015,4,2020
+Tennessee,Sullivan,47,163,2020-08-07,48,Good,PM2.5,47-163-1007,3,2020
+Iowa,Black Hawk,19,13,2020-04-19,32,Good,PM2.5,19-013-0009,1,2020
+Missouri,Jefferson,29,99,2020-12-13,14,Good,PM2.5,29-099-0019,1,2020
+Oregon,Klamath,41,35,2020-03-15,15,Good,PM2.5,41-035-0004,1,2020
+Michigan,Mason,26,105,2020-04-02,36,Good,Ozone,26-105-0007,1,2020
+Ohio,Lawrence,39,87,2020-09-18,38,Good,PM2.5,39-087-0012,2,2020
+North Carolina,Catawba,37,35,2020-09-23,46,Good,PM2.5,37-035-0004,1,2020
+Pennsylvania,Dauphin,42,43,2020-10-07,52,Moderate,PM2.5,42-043-0401,2,2020
+South Dakota,Pennington,46,103,2020-12-19,18,Good,PM2.5,46-103-0020,1,2020
+Nebraska,Scotts Bluff,31,157,2020-08-27,58,Moderate,PM2.5,31-157-0006,1,2020
+Pennsylvania,Clearfield,42,33,2020-07-11,31,Good,Ozone,42-033-4000,1,2020
+Minnesota,Mille Lacs,27,95,2020-07-12,23,Good,Ozone,27-095-3051,1,2020
+Colorado,Grand,8,49,2020-10-05,44,Good,Ozone,08-049-0003,1,2020
+Nebraska,Douglas,31,55,2020-06-17,58,Moderate,PM2.5,31-055-0019,4,2020
+North Carolina,Forsyth,37,67,2020-11-16,15,Good,PM2.5,37-067-0030,2,2020
+Ohio,Allen,39,3,2020-03-10,33,Good,PM2.5,39-003-0009,1,2020
+Florida,Highlands,12,55,2020-01-05,36,Good,Ozone,12-055-0003,1,2020
+Pennsylvania,Lawrence,42,73,2020-02-01,27,Good,Ozone,42-073-0015,1,2020
+California,Orange,6,59,2020-03-31,51,Moderate,PM2.5,06-059-0007,4,2020
+California,Stanislaus,6,99,2020-09-11,191,Unhealthy,PM2.5,06-099-0005,2,2020
+North Dakota,Ward,38,101,2020-11-11,42,Good,PM2.5,38-101-0003,1,2020
+North Carolina,Montgomery,37,123,2020-03-07,39,Good,Ozone,37-123-9991,2,2020
+Arizona,Santa Cruz,4,23,2020-08-01,24,Good,PM2.5,04-023-0004,2,2020
+Colorado,Delta,8,29,2020-07-23,42,Good,Ozone,08-029-0007,1,2020
+Puerto Rico,Caguas,72,25,2020-03-02,8,Good,NO2,72-025-0007,1,2020
+Colorado,El Paso,8,41,2020-03-13,31,Good,Ozone,08-041-0016,4,2020
+Alabama,Montgomery,1,101,2020-04-22,58,Moderate,PM2.5,01-101-1002,1,2020
+Arkansas,Jackson,5,67,2020-12-02,21,Good,PM2.5,05-067-0001,1,2020
+Texas,Cameron,48,61,2020-06-03,52,Moderate,PM2.5,48-061-2004,3,2020
+New York,Nassau,36,59,2020-11-25,35,Good,PM2.5,36-059-0005,1,2020
+Alaska,Matanuska-Susitna ,2,170,2020-08-12,11,Good,PM2.5,02-170-0008,1,2020
+Massachusetts,Barnstable,25,1,2020-03-12,39,Good,Ozone,25-001-0002,1,2020
+Florida,Brevard,12,9,2020-05-22,44,Good,PM2.5,12-009-0007,2,2020
+Vermont,Bennington,50,3,2020-07-05,51,Moderate,PM2.5,50-003-0004,1,2020
+Florida,Leon,12,73,2020-01-12,27,Good,PM2.5,12-073-0012,1,2020
+Maine,Aroostook,23,3,2020-11-09,52,Moderate,PM2.5,23-003-1100,4,2020
+Texas,Wilson,48,493,2020-09-07,7,Good,NO2,48-493-1038,1,2020
+Colorado,Mesa,8,77,2020-03-28,44,Good,Ozone,08-077-0020,2,2020
+Indiana,Howard,18,67,2020-10-05,31,Good,Ozone,18-067-0004,1,2020
+California,Tuolumne,6,109,2020-08-31,97,Moderate,Ozone,06-109-0005,1,2020
+Country Of Mexico,SONORA,80,26,2020-01-23,37,Good,Ozone,80-026-8012,1,2020
+Texas,Travis,48,453,2020-08-29,48,Good,PM2.5,48-453-1068,3,2020
+Nevada,Nye,32,23,2020-08-20,47,Good,PM10,32-023-0014,4,2020
+North Carolina,Union,37,179,2020-10-06,34,Good,Ozone,37-179-0003,1,2020
+Wyoming,Sweetwater,56,37,2020-06-05,116,Unhealthy for Sensitive Groups,PM10,56-037-0013,17,2020
+California,Riverside,6,65,2020-10-12,97,Moderate,Ozone,06-065-9001,18,2020
+Alabama,Montgomery,1,101,2020-12-22,58,Moderate,PM2.5,01-101-1002,1,2020
+North Carolina,Rowan,37,159,2020-02-17,56,Moderate,PM2.5,37-159-0021,1,2020
+North Dakota,Oliver,38,65,2020-03-05,36,Good,Ozone,38-065-0002,1,2020
+Washington,Benton,53,5,2020-06-06,33,Good,Ozone,53-005-0003,2,2020
+Louisiana,Calcasieu,22,19,2020-01-16,32,Good,PM2.5,22-019-0008,3,2020
+Ohio,Warren,39,165,2020-04-15,47,Good,PM2.5,39-165-0007,1,2020
+Maine,Washington,23,29,2020-01-02,31,Good,Ozone,23-029-0032,1,2020
+Ohio,Trumbull,39,155,2020-02-21,53,Moderate,PM2.5,39-155-0014,2,2020
+Pennsylvania,Lackawanna,42,69,2020-03-22,40,Good,Ozone,42-069-2006,2,2020
+Tennessee,Loudon,47,105,2020-02-19,29,Good,PM2.5,47-105-0109,1,2020
+Pennsylvania,Lackawanna,42,69,2020-05-30,41,Good,Ozone,42-069-2006,2,2020
+Georgia,DeKalb,13,89,2020-01-13,33,Good,PM2.5,13-089-0002,2,2020
+Colorado,Adams,8,1,2020-08-12,64,Moderate,PM10,08-001-0008,2,2020
+Wisconsin,Outagamie,55,87,2020-04-11,64,Moderate,PM2.5,55-087-0009,1,2020
+Wisconsin,Door,55,29,2020-06-16,80,Moderate,Ozone,55-029-0004,1,2020
+Minnesota,Cook,27,31,2020-07-14,14,Good,PM2.5,27-031-7810,1,2020
+Kansas,Trego,20,195,2020-12-05,31,Good,Ozone,20-195-0001,1,2020
+Ohio,Clermont,39,25,2020-05-27,33,Good,Ozone,39-025-0022,1,2020
+Colorado,Douglas,8,35,2020-09-05,48,Good,Ozone,08-035-0004,1,2020
+New Mexico,Sandoval,35,43,2020-06-01,47,Good,Ozone,35-043-1001,1,2020
+New Jersey,Atlantic,34,1,2020-03-20,55,Moderate,PM2.5,34-001-0006,1,2020
+Mississippi,Bolivar,28,11,2020-03-03,54,Moderate,PM2.5,28-011-0002,1,2020
+Iowa,Polk,19,153,2020-10-22,17,Good,PM2.5,19-153-0030,2,2020
+Indiana,Vigo,18,167,2020-06-05,51,Moderate,PM2.5,18-167-0018,2,2020
+California,Inyo,6,27,2020-04-19,45,Good,Ozone,06-027-0101,15,2020
+Tennessee,Dyer,47,45,2020-04-15,31,Good,PM2.5,47-045-0004,1,2020
+North Carolina,Macon,37,113,2020-05-14,39,Good,Ozone,37-113-9991,1,2020
+Illinois,Jersey,17,83,2020-07-07,61,Moderate,PM2.5,17-083-0117,1,2020
+West Virginia,Monongalia,54,61,2020-01-01,24,Good,PM2.5,54-061-0003,1,2020
+Michigan,Missaukee,26,113,2020-08-05,22,Good,Ozone,26-113-0001,1,2020
+Wyoming,Converse,56,9,2020-05-20,45,Good,Ozone,56-009-0010,5,2020
+West Virginia,Hancock,54,29,2020-03-26,42,Good,Ozone,54-029-0009,1,2020
+California,San Luis Obispo,6,79,2020-03-25,42,Good,Ozone,06-079-3001,10,2020
+California,Riverside,6,65,2020-04-24,129,Unhealthy for Sensitive Groups,Ozone,06-065-8005,17,2020
+Massachusetts,Essex,25,9,2020-02-14,33,Good,Ozone,25-009-5005,2,2020
+New Mexico,Valencia,35,61,2020-02-11,36,Good,Ozone,35-061-0008,1,2020
+Wisconsin,Grant,55,43,2020-04-04,39,Good,PM2.5,55-043-0009,1,2020
+Maryland,Prince George's,24,33,2020-06-24,51,Moderate,Ozone,24-033-8003,3,2020
+Wisconsin,Dodge,55,27,2020-04-06,54,Moderate,PM2.5,55-027-0001,1,2020
+Michigan,Ottawa,26,139,2020-10-06,35,Good,Ozone,26-139-0005,1,2020
+Nevada,Elko,32,7,2020-09-04,43,Good,Ozone,32-007-0006,2,2020
+Wisconsin,Racine,55,101,2020-08-03,20,Good,Ozone,55-101-0020,1,2020
+Illinois,Peoria,17,143,2020-01-05,22,Good,PM2.5,17-143-0037,1,2020
+Florida,Santa Rosa,12,113,2020-12-12,43,Good,Ozone,12-113-0015,1,2020
+Michigan,Huron,26,63,2020-05-10,38,Good,Ozone,26-063-0007,1,2020
+Georgia,DeKalb,13,89,2020-02-17,39,Good,PM2.5,13-089-0002,2,2020
+Colorado,Pueblo,8,101,2020-03-13,6,Good,PM10,08-101-0015,1,2020
+New Jersey,Camden,34,7,2020-08-20,49,Good,PM2.5,34-007-0002,2,2020
+Florida,Pinellas,12,103,2020-02-02,36,Good,PM2.5,12-103-5002,6,2020
+California,Kings,6,31,2020-01-21,79,Moderate,PM2.5,06-031-1004,3,2020
+Tennessee,DeKalb,47,41,2020-11-10,27,Good,Ozone,47-041-9991,1,2020
+Colorado,Garfield,8,45,2020-12-15,41,Good,Ozone,08-045-0016,4,2020
+New York,Kings,36,47,2020-12-17,39,Good,PM2.5,36-047-0052,3,2020
+California,San Benito,6,69,2020-07-21,38,Good,Ozone,06-069-0003,2,2020
+Georgia,Sumter,13,261,2020-09-17,18,Good,Ozone,13-261-1001,1,2020
+Louisiana,Jefferson,22,51,2020-11-17,49,Good,PM2.5,22-051-2001,2,2020
+Ohio,Ashtabula,39,7,2020-03-24,35,Good,Ozone,39-007-1001,1,2020
+New York,Albany,36,1,2020-09-17,54,Moderate,PM2.5,36-001-0005,2,2020
+California,Tuolumne,6,109,2020-05-17,25,Good,Ozone,06-109-0005,1,2020
+Michigan,Lenawee,26,91,2020-05-17,33,Good,PM2.5,26-091-0007,1,2020
+Louisiana,Calcasieu,22,19,2020-11-06,38,Good,Ozone,22-019-0009,3,2020
+California,Orange,6,59,2020-10-01,150,Unhealthy for Sensitive Groups,Ozone,06-059-2022,4,2020
+Louisiana,Caddo,22,17,2020-10-21,54,Moderate,PM2.5,22-017-0008,2,2020
+Maryland,Prince George's,24,33,2020-03-09,46,Good,Ozone,24-033-9991,1,2020
+Georgia,Chatham,13,51,2020-10-19,51,Moderate,PM2.5,13-051-1002,2,2020
+Kentucky,Jefferson,21,111,2020-02-13,44,Good,PM2.5,21-111-0075,5,2020
+Washington,Garfield,53,23,2020-02-18,44,Good,PM2.5,53-023-0001,1,2020
+Massachusetts,Barnstable,25,1,2020-09-01,27,Good,Ozone,25-001-0002,1,2020
+Georgia,Fulton,13,121,2020-06-29,56,Moderate,PM2.5,13-121-0055,3,2020
+Connecticut,Tolland,9,13,2020-04-19,50,Good,Ozone,09-013-1001,1,2020
+Utah,Cache,49,5,2020-11-26,26,Good,Ozone,49-005-0007,1,2020
+Georgia,Douglas,13,97,2020-10-19,35,Good,Ozone,13-097-0004,1,2020
+Connecticut,Middlesex,9,7,2020-09-28,31,Good,Ozone,09-007-9007,1,2020
+Ohio,Stark,39,151,2020-06-06,64,Moderate,Ozone,39-151-0016,4,2020
+Ohio,Licking,39,89,2020-04-17,38,Good,Ozone,39-089-0005,2,2020
+North Dakota,Dunn,38,25,2020-07-30,42,Good,Ozone,38-025-0004,1,2020
+Texas,Johnson,48,251,2020-07-19,29,Good,Ozone,48-251-0003,1,2020
+Colorado,Delta,8,29,2020-07-22,40,Good,Ozone,08-029-0007,1,2020
+Michigan,Washtenaw,26,161,2020-07-16,52,Moderate,PM2.5,26-161-0008,2,2020
+Florida,Manatee,12,81,2020-02-21,33,Good,Ozone,12-081-4012,3,2020
+Wisconsin,Kewaunee,55,61,2020-04-21,37,Good,Ozone,55-061-0002,1,2020
+Virginia,Hampton City,51,650,2020-08-24,53,Moderate,PM2.5,51-650-0008,1,2020
+Montana,Rosebud,30,87,2020-02-01,44,Good,Ozone,30-087-0001,5,2020
+Texas,Harrison,48,203,2020-01-25,33,Good,Ozone,48-203-0002,1,2020
+Oregon,Douglas,41,19,2020-12-26,26,Good,PM2.5,41-019-0002,1,2020
+Minnesota,Cook,27,31,2020-09-14,0,Good,PM2.5,27-031-7810,1,2020
+Michigan,Cass,26,27,2020-04-14,38,Good,Ozone,26-027-0003,1,2020
+Connecticut,New Haven,9,9,2020-09-15,31,Good,Ozone,09-009-9002,3,2020
+New Jersey,Hudson,34,17,2020-07-11,38,Good,PM2.5,34-017-1003,3,2020
+South Dakota,Codington,46,29,2020-04-17,44,Good,Ozone,46-029-0002,1,2020
+Texas,Bell,48,27,2020-03-06,43,Good,Ozone,48-027-1047,2,2020
+Ohio,Clark,39,23,2020-09-22,49,Good,PM2.5,39-023-0005,3,2020
+Missouri,Jefferson,29,99,2020-12-27,28,Good,PM2.5,29-099-0019,1,2020
+Wisconsin,Jefferson,55,55,2020-05-06,44,Good,Ozone,55-055-0009,1,2020
+Nevada,Nye,32,23,2020-01-27,15,Good,PM10,32-023-0015,4,2020
+Kentucky,Boone,21,15,2020-05-05,31,Good,Ozone,21-015-0003,1,2020
+Massachusetts,Worcester,25,27,2020-05-23,43,Good,Ozone,25-027-0015,3,2020
+Michigan,Wexford,26,165,2020-10-14,31,Good,Ozone,26-165-9991,1,2020
+Idaho,Latah,16,57,2020-02-24,22,Good,PM2.5,16-057-0005,1,2020
+Indiana,Vanderburgh,18,163,2020-03-08,50,Good,PM2.5,18-163-0021,3,2020
+Puerto Rico,Mayagnez,72,97,2020-07-27,13,Good,Ozone,72-097-0007,1,2020
+Washington,Columbia,53,13,2020-02-01,8,Good,PM2.5,53-013-0002,1,2020
+California,Plumas,6,63,2020-07-01,30,Good,PM2.5,06-063-1006,3,2020
+Washington,Yakima,53,77,2020-12-29,66,Moderate,PM2.5,53-077-0005,3,2020
+Virginia,Prince William,51,153,2020-02-28,34,Good,Ozone,51-153-0009,1,2020
+Illinois,Madison,17,119,2020-09-28,28,Good,PM2.5,17-119-1007,5,2020
+Michigan,Kent,26,81,2020-10-09,54,Moderate,Ozone,26-081-0022,2,2020
+Michigan,Monroe,26,115,2020-08-31,9,Good,PM10,26-115-0951,2,2020
+Oregon,Wallowa,41,63,2020-04-27,18,Good,PM2.5,41-063-0001,2,2020
+Tennessee,Claiborne,47,25,2020-01-30,29,Good,Ozone,47-025-9991,1,2020
+New Hampshire,Coos,33,7,2020-03-04,42,Good,Ozone,33-007-4001,2,2020
+Arizona,Navajo,4,17,2020-06-12,49,Good,Ozone,04-017-0119,2,2020
+South Dakota,Custer,46,33,2020-02-22,46,Good,Ozone,46-033-0132,1,2020
+Pennsylvania,Delaware,42,45,2020-08-06,52,Moderate,PM2.5,42-045-0109,2,2020
+Georgia,Clayton,13,63,2020-05-09,28,Good,PM2.5,13-063-0091,1,2020
+Kansas,Ford,20,57,2020-05-16,5,Good,PM10,20-057-0002,1,2020
+Utah,Carbon,49,7,2020-04-01,44,Good,Ozone,49-007-1003,1,2020
+North Carolina,Swain,37,173,2020-10-11,15,Good,Ozone,37-173-0002,2,2020
+Montana,Powder River,30,75,2020-08-24,68,Moderate,PM2.5,30-075-0001,1,2020
+North Carolina,Avery,37,11,2020-08-26,42,Good,Ozone,37-011-9991,2,2020
+Washington,Asotin,53,3,2020-02-11,43,Good,PM2.5,53-003-0004,1,2020
+Texas,Webb,48,479,2020-04-02,59,Moderate,PM2.5,48-479-0313,2,2020
+Oregon,Baker,41,1,2020-10-25,49,Good,PM2.5,41-001-0004,1,2020
+Virginia,Caroline,51,33,2020-08-12,30,Good,Ozone,51-033-0001,1,2020
+Georgia,Rockdale,13,247,2020-03-12,28,Good,Ozone,13-247-0001,1,2020
+Idaho,Jerome,16,53,2020-04-27,13,Good,PM2.5,16-053-0003,1,2020
+Iowa,Linn,19,113,2020-04-19,43,Good,Ozone,19-113-0033,2,2020
+Oregon,Harney,41,25,2020-10-20,28,Good,PM2.5,41-025-0003,1,2020
+California,Lake,6,33,2020-11-16,21,Good,Ozone,06-033-3002,1,2020
+Florida,Bay,12,5,2020-06-27,146,Unhealthy for Sensitive Groups,PM2.5,12-005-0006,1,2020
+South Dakota,Brookings,46,11,2020-04-14,39,Good,Ozone,46-011-0003,1,2020
+Illinois,Champaign,17,19,2020-04-25,59,Moderate,PM2.5,17-019-1001,2,2020
+Montana,Silver Bow,30,93,2020-06-08,11,Good,PM2.5,30-093-0005,1,2020
+North Carolina,New Hanover,37,129,2020-05-05,41,Good,Ozone,37-129-0002,1,2020
+Minnesota,Beltrami,27,7,2020-06-05,23,Good,PM2.5,27-007-2304,1,2020
+Missouri,Jefferson,29,99,2020-09-15,35,Good,Ozone,29-099-0019,1,2020
+Idaho,Nez Perce,16,69,2020-08-22,18,Good,PM2.5,16-069-0013,2,2020
+Missouri,Sainte Genevieve,29,186,2020-03-05,40,Good,Ozone,29-186-0005,1,2020
+New York,Rockland,36,87,2020-06-06,47,Good,Ozone,36-087-0005,1,2020
+Pennsylvania,Dauphin,42,43,2020-12-12,109,Unhealthy for Sensitive Groups,PM2.5,42-043-0401,2,2020
+Utah,Weber,49,57,2020-10-24,31,Good,PM10,49-057-1003,1,2020
+California,Napa,6,55,2020-02-08,47,Good,PM2.5,06-055-0004,1,2020
+West Virginia,Berkeley,54,3,2020-06-12,47,Good,Ozone,54-003-0003,1,2020
+Texas,Kleberg,48,273,2020-01-21,41,Good,PM2.5,48-273-0314,1,2020
+Idaho,Nez Perce,16,69,2020-01-26,36,Good,PM2.5,16-069-0012,2,2020
+Nebraska,Scotts Bluff,31,157,2020-12-18,13,Good,PM2.5,31-157-0006,1,2020
+South Carolina,Aiken,45,3,2020-08-16,27,Good,Ozone,45-003-0003,1,2020
+Missouri,Andrew,29,3,2020-07-15,36,Good,Ozone,29-003-0001,1,2020
+Minnesota,Cass,27,21,2020-05-05,5,Good,PM2.5,27-021-3410,1,2020
+Florida,Wakulla,12,129,2020-01-22,57,Moderate,PM2.5,12-129-0001,1,2020
+Michigan,Mason,26,105,2020-10-28,30,Good,Ozone,26-105-0007,1,2020
+Colorado,Pitkin,8,97,2020-05-06,14,Good,PM10,08-097-0008,1,2020
+Ohio,Delaware,39,41,2020-06-20,54,Moderate,Ozone,39-041-0002,1,2020
+California,Stanislaus,6,99,2020-03-28,57,Moderate,PM2.5,06-099-0006,2,2020
+Florida,Lake,12,69,2020-10-12,30,Good,Ozone,12-069-0002,1,2020
+New Mexico,Luna,35,29,2020-03-30,14,Good,PM10,35-029-0003,1,2020
+Tennessee,Putnam,47,141,2020-11-23,28,Good,PM2.5,47-141-0005,1,2020
+New York,Niagara,36,63,2020-05-04,37,Good,Ozone,36-063-1006,1,2020
+Texas,Bowie,48,37,2020-11-24,53,Moderate,PM2.5,48-037-1031,1,2020
+Florida,Wakulla,12,129,2020-07-26,32,Good,PM2.5,12-129-0001,1,2020
+Ohio,Lake,39,85,2020-11-21,30,Good,PM2.5,39-085-0007,1,2020
+Michigan,Berrien,26,21,2020-03-23,40,Good,Ozone,26-021-0014,1,2020
+Washington,Whitman,53,75,2020-08-09,17,Good,PM2.5,53-075-0006,3,2020
+Texas,Wilson,48,493,2020-10-07,13,Good,NO2,48-493-1038,1,2020
+Texas,El Paso,48,141,2020-08-22,108,Unhealthy for Sensitive Groups,Ozone,48-141-0057,7,2020
+Tennessee,Wilson,47,189,2020-10-25,4,Good,Ozone,47-189-0103,1,2020
+Ohio,Greene,39,57,2020-03-05,36,Good,Ozone,39-057-0006,1,2020
+Nevada,Churchill,32,1,2020-10-20,35,Good,Ozone,32-001-0002,1,2020
+Wisconsin,Racine,55,101,2020-05-25,50,Good,Ozone,55-101-0020,1,2020
+New Hampshire,Cheshire,33,5,2020-04-19,46,Good,Ozone,33-005-0007,1,2020
+Tennessee,Hamilton,47,65,2020-09-30,34,Good,Ozone,47-065-4003,4,2020
+Utah,San Juan,49,37,2020-12-31,38,Good,Ozone,49-037-0101,1,2020
+Wisconsin,Manitowoc,55,71,2020-09-01,29,Good,Ozone,55-071-0007,1,2020
+North Dakota,Oliver,38,65,2020-02-18,35,Good,Ozone,38-065-0002,1,2020
+Tennessee,Jefferson,47,89,2020-09-02,30,Good,Ozone,47-089-0002,1,2020
+Colorado,Park,8,93,2020-12-04,48,Good,Ozone,08-093-0001,1,2020
+West Virginia,Gilmer,54,21,2020-04-19,44,Good,Ozone,54-021-9991,1,2020
+Idaho,Shoshone,16,79,2020-08-19,46,Good,PM2.5,16-079-0017,1,2020
+Nebraska,Washington,31,177,2020-07-11,17,Good,PM2.5,31-177-0002,1,2020
+Georgia,Dougherty,13,95,2020-11-07,32,Good,PM2.5,13-095-0007,1,2020
+Delaware,New Castle,10,3,2020-07-24,38,Good,Ozone,10-003-2004,5,2020
+California,Madera,6,39,2020-08-23,193,Unhealthy,PM2.5,06-039-2010,2,2020
+Washington,Snohomish,53,61,2020-09-12,209,Very Unhealthy,PM2.5,53-061-1007,3,2020
+Illinois,Madison,17,119,2020-08-27,58,Moderate,PM2.5,17-119-1007,5,2020
+California,Sacramento,6,67,2020-11-10,57,Moderate,PM2.5,06-067-0006,5,2020
+Georgia,Coffee,13,69,2020-02-24,28,Good,PM2.5,13-069-0002,1,2020
+Maryland,Harford,24,25,2020-09-15,29,Good,PM2.5,24-025-1001,2,2020
+Texas,Ector,48,135,2020-06-02,22,Good,PM2.5,48-135-1014,1,2020
+Pennsylvania,Lancaster,42,71,2020-05-31,35,Good,Ozone,42-071-0007,2,2020
+Connecticut,Windham,9,15,2020-09-05,35,Good,Ozone,09-015-9991,1,2020
+Nevada,Churchill,32,1,2020-09-12,61,Moderate,Ozone,32-001-0002,1,2020
+Maine,Oxford,23,17,2020-12-22,29,Good,PM2.5,23-017-2011,1,2020
+New Jersey,Hunterdon,34,19,2020-09-22,38,Good,Ozone,34-019-0001,1,2020
+Virginia,Loudoun,51,107,2020-07-27,43,Good,Ozone,51-107-1005,1,2020
+Mississippi,Hancock,28,45,2020-06-02,52,Moderate,PM2.5,28-045-0003,1,2020
+New Mexico,Lincoln,35,27,2020-06-26,27,Good,PM2.5,35-027-9000,1,2020
+Oregon,Wasco,41,65,2020-07-26,21,Good,PM2.5,41-065-0007,1,2020
+New York,Rockland,36,87,2020-04-12,39,Good,Ozone,36-087-0005,1,2020
+Florida,Flagler,12,35,2020-09-23,37,Good,Ozone,12-035-0004,1,2020
+Kansas,Johnson,20,91,2020-06-14,53,Moderate,PM2.5,20-091-0010,1,2020
+South Dakota,Union,46,127,2020-08-12,39,Good,Ozone,46-127-0001,1,2020
+Georgia,Columbia,13,73,2020-05-05,42,Good,Ozone,13-073-0001,1,2020
+Virginia,Prince Edward,51,147,2020-06-20,22,Good,Ozone,51-147-9991,1,2020
+Ohio,Washington,39,167,2020-06-18,31,Good,Ozone,39-167-0004,1,2020
+Maine,Knox,23,13,2020-06-06,34,Good,Ozone,23-013-0004,1,2020
+Iowa,Polk,19,153,2020-10-31,36,Good,PM2.5,19-153-0030,2,2020
+New Jersey,Union,34,39,2020-01-18,34,Good,NO2,34-039-0004,3,2020
+Idaho,Ada,16,1,2020-05-05,50,Good,Ozone,16-001-0017,4,2020
+Kentucky,Bell,21,13,2020-05-18,32,Good,Ozone,21-013-0002,1,2020
+Maryland,Prince George's,24,33,2020-08-12,58,Moderate,Ozone,24-033-9991,3,2020
+New Hampshire,Cheshire,33,5,2020-09-11,26,Good,PM2.5,33-005-0007,1,2020
+Ohio,Lake,39,85,2020-06-21,97,Moderate,Ozone,39-085-0003,2,2020
+California,Alameda,6,1,2020-11-19,43,Good,PM2.5,06-001-0009,7,2020
+Tennessee,Roane,47,145,2020-01-08,27,Good,PM2.5,47-145-0004,1,2020
+Maryland,Garrett,24,23,2020-08-16,31,Good,Ozone,24-023-0002,1,2020
+New Mexico,Sandoval,35,43,2020-10-14,36,Good,Ozone,35-043-1001,1,2020
+Michigan,Bay,26,17,2020-01-21,21,Good,PM2.5,26-017-0014,1,2020
+North Carolina,Wake,37,183,2020-02-03,37,Good,Ozone,37-183-0014,2,2020
+Montana,Yellowstone,30,111,2020-09-29,23,Good,PM2.5,30-111-0087,1,2020
+Pennsylvania,Allegheny,42,3,2020-11-11,52,Moderate,PM2.5,42-003-1301,11,2020
+Indiana,Hamilton,18,57,2020-01-22,63,Moderate,PM2.5,18-057-0008,3,2020
+California,Calaveras,6,9,2020-03-09,33,Good,PM2.5,06-009-0001,1,2020
+North Carolina,Alexander,37,3,2020-08-27,26,Good,Ozone,37-003-0005,1,2020
+West Virginia,Monongalia,54,61,2020-07-18,67,Moderate,Ozone,54-061-0003,1,2020
+Minnesota,Dakota,27,37,2020-11-08,48,Good,PM2.5,27-037-0480,4,2020
+Pennsylvania,Tioga,42,117,2020-05-02,41,Good,Ozone,42-117-4000,1,2020
+Maine,Hancock,23,9,2020-08-17,36,Good,Ozone,23-009-0102,2,2020
+Montana,Richland,30,83,2020-04-09,38,Good,Ozone,30-083-0002,1,2020
+Maryland,Dorchester,24,19,2020-07-06,51,Moderate,PM2.5,24-019-0004,2,2020
+Tennessee,Loudon,47,105,2020-04-25,31,Good,Ozone,47-105-0109,1,2020
+California,El Dorado,6,17,2020-12-24,36,Good,Ozone,06-017-0010,2,2020
+Louisiana,Ouachita,22,73,2020-07-20,24,Good,Ozone,22-073-0004,1,2020
+Texas,Maverick,48,323,2020-10-05,32,Good,PM2.5,48-323-0004,1,2020
+Montana,Powder River,30,75,2020-03-31,39,Good,Ozone,30-075-0001,1,2020
+North Dakota,Cass,38,17,2020-02-07,35,Good,NO2,38-017-1004,1,2020
+California,Kings,6,31,2020-08-27,77,Moderate,PM10,06-031-0500,3,2020
+Georgia,Murray,13,213,2020-07-18,44,Good,Ozone,13-213-0003,1,2020
+Washington,Mason,53,45,2020-09-24,32,Good,PM2.5,53-045-0007,1,2020
+Illinois,Macoupin,17,117,2020-03-15,34,Good,Ozone,17-117-0002,1,2020
+South Carolina,Richland,45,79,2020-05-11,45,Good,Ozone,45-079-0021,3,2020
+Indiana,LaPorte,18,91,2020-04-05,39,Good,Ozone,18-091-0005,2,2020
+Georgia,Henry,13,151,2020-11-27,42,Good,PM2.5,13-151-0002,1,2020
+California,Trinity,6,105,2020-09-30,170,Unhealthy,PM2.5,06-105-9000,2,2020
+Tennessee,Blount,47,9,2020-10-20,53,Moderate,PM2.5,47-009-0011,3,2020
+Texas,Galveston,48,167,2020-08-08,39,Good,Ozone,48-167-1034,1,2020
+California,Shasta,6,89,2020-06-09,29,Good,Ozone,06-089-3003,3,2020
+Virginia,Fauquier,51,61,2020-05-23,34,Good,Ozone,51-061-0002,1,2020
+Tennessee,Anderson,47,1,2020-05-02,54,Moderate,Ozone,47-001-0101,1,2020
+West Virginia,Cabell,54,11,2020-05-14,38,Good,Ozone,54-011-0007,1,2020
+Tennessee,Hamilton,47,65,2020-10-21,59,Moderate,PM2.5,47-065-4002,4,2020
+South Carolina,Aiken,45,3,2020-07-21,25,Good,Ozone,45-003-0003,1,2020
+North Carolina,Mecklenburg,37,119,2020-10-30,30,Good,Ozone,37-119-0046,5,2020
+Massachusetts,Plymouth,25,23,2020-10-18,58,Moderate,PM2.5,25-023-0005,1,2020
+California,San Francisco,6,75,2020-08-22,75,Moderate,PM2.5,06-075-0005,1,2020
+California,Madera,6,39,2020-06-08,42,Good,Ozone,06-039-2010,2,2020
+South Dakota,Custer,46,33,2020-12-01,35,Good,Ozone,46-033-0132,1,2020
+Wisconsin,Brown,55,9,2020-11-27,53,Moderate,PM2.5,55-009-0005,1,2020
+Maine,Oxford,23,17,2020-07-05,42,Good,PM2.5,23-017-2011,2,2020
+California,Orange,6,59,2020-05-29,29,Good,Ozone,06-059-2022,4,2020
+California,Mendocino,6,45,2020-03-10,33,Good,Ozone,06-045-2002,4,2020
+Kentucky,Boyd,21,19,2020-01-01,30,Good,PM2.5,21-019-0017,1,2020
+Montana,Rosebud,30,87,2020-10-09,71,Moderate,PM2.5,30-087-0001,4,2020
+District Of Columbia,District of Columbia,11,1,2020-06-30,52,Moderate,PM2.5,11-001-0041,5,2020
+Wisconsin,Outagamie,55,87,2020-04-25,54,Moderate,PM2.5,55-087-0009,1,2020
+Colorado,Mesa,8,77,2020-08-31,48,Good,Ozone,08-077-0020,2,2020
+Pennsylvania,Armstrong,42,5,2020-10-09,45,Good,Ozone,42-005-0001,1,2020
+Idaho,Idaho,16,49,2020-11-09,28,Good,PM2.5,16-049-0003,2,2020
+Texas,Bell,48,27,2020-06-03,48,Good,PM2.5,48-027-1045,2,2020
+Tennessee,Sullivan,47,163,2020-02-19,19,Good,PM2.5,47-163-1007,1,2020
+Colorado,Park,8,93,2020-05-17,51,Moderate,Ozone,08-093-0001,1,2020
+Georgia,Glynn,13,127,2020-09-18,25,Good,Ozone,13-127-0006,1,2020
+Colorado,Grand,8,49,2020-05-25,42,Good,Ozone,08-049-0003,1,2020
+North Carolina,Cumberland,37,51,2020-03-09,41,Good,Ozone,37-051-0010,3,2020
+Colorado,Douglas,8,35,2020-07-19,48,Good,Ozone,08-035-0004,1,2020
+Colorado,Arapahoe,8,5,2020-07-04,46,Good,Ozone,08-005-0002,2,2020
+Georgia,Muscogee,13,215,2020-05-31,46,Good,Ozone,13-215-0008,1,2020
+West Virginia,Berkeley,54,3,2020-06-18,34,Good,Ozone,54-003-0003,1,2020
+Texas,Dallas,48,113,2020-10-11,58,Moderate,Ozone,48-113-0075,4,2020
+Pennsylvania,Centre,42,27,2020-03-28,34,Good,Ozone,42-027-9991,2,2020
+Louisiana,Calcasieu,22,19,2020-04-27,54,Moderate,PM2.5,22-019-0008,3,2020
+Missouri,Jefferson,29,99,2020-01-14,51,Moderate,PM2.5,29-099-0019,1,2020
+Virginia,Rockingham,51,165,2020-09-29,19,Good,NO2,51-165-0003,1,2020
+Texas,Maverick,48,323,2020-09-16,44,Good,PM2.5,48-323-0004,1,2020
+Colorado,San Miguel,8,113,2020-05-16,44,Good,Ozone,08-113-0008,1,2020
+Washington,Yakima,53,77,2020-02-05,66,Moderate,PM2.5,53-077-0009,4,2020
+North Carolina,New Hanover,37,129,2020-07-22,25,Good,Ozone,37-129-0002,1,2020
+Pennsylvania,Bucks,42,17,2020-02-06,21,Good,Ozone,42-017-0012,1,2020
+New York,Steuben,36,101,2020-04-20,40,Good,Ozone,36-101-0003,1,2020
+New York,Orange,36,71,2020-02-29,33,Good,Ozone,36-071-5001,2,2020
+Mississippi,DeSoto,28,33,2020-12-18,56,Moderate,PM2.5,28-033-0002,1,2020
+North Carolina,Guilford,37,81,2020-12-02,16,Good,PM2.5,37-081-0013,1,2020
+California,Merced,6,47,2020-03-04,61,Moderate,PM2.5,06-047-2510,2,2020
+Kansas,Sumner,20,191,2020-05-09,45,Good,Ozone,20-191-0002,1,2020
+Alaska,Juneau ,2,110,2020-11-06,55,Moderate,PM2.5,02-110-0004,1,2020
+Virginia,Rockingham,51,165,2020-01-05,7,Good,NO2,51-165-0003,1,2020
+Kentucky,Christian,21,47,2020-03-25,42,Good,PM2.5,21-047-0006,1,2020
+Ohio,Portage,39,133,2020-06-10,34,Good,Ozone,39-133-1001,1,2020
+Wisconsin,Vilas,55,125,2020-03-29,40,Good,Ozone,55-125-0001,1,2020
+Indiana,Marion,18,97,2020-05-04,32,Good,Ozone,18-097-0057,5,2020
+Ohio,Cuyahoga,39,35,2020-06-07,39,Good,PM2.5,39-035-0073,7,2020
+Massachusetts,Barnstable,25,1,2020-04-03,42,Good,Ozone,25-001-0002,1,2020
+Tennessee,Roane,47,145,2020-01-16,19,Good,PM2.5,47-145-0004,1,2020
+Florida,Sarasota,12,115,2020-04-18,48,Good,PM2.5,12-115-0013,4,2020
+Massachusetts,Norfolk,25,21,2020-11-08,69,Moderate,PM2.5,25-021-2004,2,2020
+West Virginia,Cabell,54,11,2020-05-01,27,Good,Ozone,54-011-0007,1,2020
+Texas,Travis,48,453,2020-12-24,40,Good,PM2.5,48-453-0021,4,2020
+Wyoming,Platte,56,31,2020-09-25,33,Good,PM10,56-031-0805,1,2020
+New Jersey,Ocean,34,29,2020-03-23,35,Good,Ozone,34-029-0006,2,2020
+Tennessee,Roane,47,145,2020-08-22,29,Good,PM2.5,47-145-0004,1,2020
+Indiana,LaPorte,18,91,2020-08-26,50,Good,Ozone,18-091-0005,2,2020
+Arkansas,Newton,5,101,2020-07-11,50,Good,PM2.5,05-101-9000,2,2020
+Tennessee,Loudon,47,105,2020-12-26,23,Good,PM2.5,47-105-0109,1,2020
+Tennessee,Sumner,47,165,2020-06-19,67,Moderate,Ozone,47-165-0007,1,2020
+Florida,Miami-Dade,12,86,2020-07-09,87,Moderate,PM2.5,12-086-0034,6,2020
+Missouri,Sainte Genevieve,29,186,2020-07-10,45,Good,Ozone,29-186-0005,1,2020
+North Dakota,Oliver,38,65,2020-05-02,48,Good,Ozone,38-065-0002,1,2020
+West Virginia,Kanawha,54,39,2020-10-26,33,Good,PM2.5,54-039-0020,1,2020
+Missouri,Cass,29,37,2020-11-11,23,Good,PM2.5,29-037-0003,1,2020
+Montana,Lincoln,30,53,2020-10-18,45,Good,PM2.5,30-053-0018,1,2020
+Michigan,Kalamazoo,26,77,2020-08-09,61,Moderate,PM2.5,26-077-0008,1,2020
+Massachusetts,Dukes,25,7,2020-11-22,27,Good,Ozone,25-007-0001,1,2020
+Rhode Island,Providence,44,7,2020-04-28,39,Good,Ozone,44-007-1010,3,2020
+New Hampshire,Merrimack,33,13,2020-08-14,30,Good,Ozone,33-013-1007,1,2020
+New Mexico,Eddy,35,15,2020-10-20,87,Moderate,Ozone,35-015-1005,2,2020
+Oklahoma,Sequoyah,40,135,2020-08-01,33,Good,Ozone,40-135-9021,1,2020
+North Dakota,Dunn,38,25,2020-12-15,34,Good,PM2.5,38-025-0004,1,2020
+Tennessee,Blount,47,9,2020-06-15,43,Good,Ozone,47-009-0101,3,2020
+Wyoming,Johnson,56,19,2020-12-09,34,Good,Ozone,56-019-0004,1,2020
+Mississippi,Lee,28,81,2020-10-27,7,Good,Ozone,28-081-0005,1,2020
+Louisiana,Bossier,22,15,2020-10-28,10,Good,Ozone,22-015-0008,1,2020
+North Carolina,Cumberland,37,51,2020-11-24,40,Good,PM2.5,37-051-0009,1,2020
+California,San Luis Obispo,6,79,2020-01-01,58,Moderate,PM2.5,06-079-2004,10,2020
+Kansas,Ford,20,57,2020-06-18,46,Good,PM10,20-057-0002,1,2020
+Massachusetts,Norfolk,25,21,2020-10-01,31,Good,Ozone,25-021-3003,2,2020
+Oregon,Deschutes,41,17,2020-10-07,128,Unhealthy for Sensitive Groups,PM2.5,41-017-0004,2,2020
+Kentucky,Greenup,21,89,2020-03-05,33,Good,Ozone,21-089-0007,1,2020
+Washington,Franklin,53,21,2020-05-09,12,Good,PM2.5,53-021-0002,1,2020
+Texas,Potter,48,375,2020-08-19,33,Good,PM2.5,48-375-0320,1,2020
+Florida,St. Lucie,12,111,2020-10-09,24,Good,Ozone,12-111-0013,1,2020
+Indiana,Clark,18,19,2020-05-08,36,Good,Ozone,18-019-0008,2,2020
+Colorado,El Paso,8,41,2020-08-05,52,Moderate,PM2.5,08-041-0017,4,2020
+Pennsylvania,Bradford,42,15,2020-08-13,38,Good,Ozone,42-015-0011,1,2020
+Michigan,Mason,26,105,2020-03-09,36,Good,Ozone,26-105-0007,1,2020
+Kentucky,Hancock,21,91,2020-05-26,32,Good,Ozone,21-091-0012,1,2020
+California,Ventura,6,111,2020-01-20,37,Good,PM2.5,06-111-2002,5,2020
+Texas,Bexar,48,29,2020-10-20,46,Good,PM2.5,48-029-0677,5,2020
+Oregon,Marion,41,47,2020-10-27,70,Moderate,PM2.5,41-047-0041,3,2020
+North Carolina,Mitchell,37,121,2020-10-05,35,Good,PM2.5,37-121-0004,1,2020
+Puerto Rico,Mayagnez,72,97,2020-06-22,13,Good,Ozone,72-097-0007,1,2020
+California,Calaveras,6,9,2020-05-02,28,Good,Ozone,06-009-0001,1,2020
+Texas,Rockwall,48,397,2020-01-24,29,Good,Ozone,48-397-0001,1,2020
+Louisiana,Livingston,22,63,2020-03-07,51,Moderate,PM2.5,22-063-0002,1,2020
+North Dakota,Cass,38,17,2020-01-14,39,Good,PM2.5,38-017-1004,1,2020
+Colorado,Gilpin,8,47,2020-05-28,54,Moderate,Ozone,08-047-0003,1,2020
+Maryland,Harford,24,25,2020-03-02,52,Moderate,PM2.5,24-025-1001,2,2020
+New Jersey,Camden,34,7,2020-11-14,58,Moderate,PM2.5,34-007-0002,3,2020
+Alabama,DeKalb,1,49,2020-07-25,31,Good,Ozone,01-049-9991,1,2020
+Tennessee,McMinn,47,107,2020-06-16,31,Good,PM2.5,47-107-1002,1,2020
+Kansas,Neosho,20,133,2020-05-19,33,Good,Ozone,20-133-0003,1,2020
+Idaho,Bonner,16,17,2020-01-28,44,Good,PM2.5,16-017-0003,1,2020
+Wisconsin,Kenosha,55,59,2020-07-31,31,Good,Ozone,55-059-0025,2,2020
+Washington,Lewis,53,41,2020-11-22,57,Moderate,PM2.5,53-041-0004,1,2020
+Georgia,Coffee,13,69,2020-07-23,22,Good,PM2.5,13-069-0002,1,2020
+Washington,Jefferson,53,31,2020-04-26,27,Good,PM2.5,53-031-0003,1,2020
+Tennessee,Jefferson,47,89,2020-06-26,47,Good,Ozone,47-089-0002,1,2020
+Tennessee,Lawrence,47,99,2020-09-17,32,Good,PM2.5,47-099-0003,1,2020
+Texas,Travis,48,453,2020-12-31,21,Good,Ozone,48-453-0021,4,2020
+Arizona,Santa Cruz,4,23,2020-06-04,52,Moderate,PM2.5,04-023-0004,1,2020
+New Jersey,Atlantic,34,1,2020-03-12,32,Good,PM2.5,34-001-0006,1,2020
+North Carolina,Alexander,37,3,2020-01-14,6,Good,PM10,37-003-0005,1,2020
+Pennsylvania,Cambria,42,21,2020-06-18,31,Good,Ozone,42-021-0011,1,2020
+Alaska,Juneau ,2,110,2020-06-12,19,Good,PM2.5,02-110-0004,1,2020
+New Jersey,Ocean,34,29,2020-08-29,51,Moderate,PM2.5,34-029-2002,2,2020
+Ohio,Belmont,39,13,2020-05-31,5,Good,NO2,39-013-0006,1,2020
+Georgia,Glynn,13,127,2020-09-20,30,Good,Ozone,13-127-0006,1,2020
+Delaware,Kent,10,1,2020-02-19,43,Good,PM2.5,10-001-0002,1,2020
+Montana,Phillips,30,71,2020-03-25,31,Good,Ozone,30-071-0010,1,2020
+Pennsylvania,Franklin,42,55,2020-07-19,39,Good,Ozone,42-055-0001,1,2020
+Oregon,Douglas,41,19,2020-12-11,49,Good,PM2.5,41-019-0002,1,2020
+Ohio,Montgomery,39,113,2020-09-23,59,Moderate,PM2.5,39-113-0038,2,2020
+Arkansas,Union,5,139,2020-08-10,64,Moderate,PM2.5,05-139-0006,1,2020
+Colorado,Prowers,8,99,2020-04-23,17,Good,PM10,08-099-0002,1,2020
+Michigan,Clinton,26,37,2020-10-16,26,Good,Ozone,26-037-0002,1,2020
+Hawaii,Honolulu,15,3,2020-07-22,18,Good,PM2.5,15-003-2004,4,2020
+Alaska,Aleutians East ,2,13,2020-03-13,31,Good,PM2.5,02-013-0002,1,2020
+Texas,Montgomery,48,339,2020-11-18,57,Moderate,PM2.5,48-339-0078,1,2020
+Florida,Seminole,12,117,2020-02-23,42,Good,Ozone,12-117-1002,1,2020
+New York,Chautauqua,36,13,2020-05-01,31,Good,Ozone,36-013-0006,1,2020
+New York,Essex,36,31,2020-10-26,24,Good,Ozone,36-031-0003,2,2020
+New Mexico,Santa Fe,35,49,2020-05-02,64,Moderate,Ozone,35-049-0021,1,2020
+Pennsylvania,Northampton,42,95,2020-04-10,36,Good,Ozone,42-095-0025,1,2020
+Tennessee,Hamilton,47,65,2020-02-27,26,Good,PM2.5,47-065-4002,2,2020
+Indiana,Knox,18,83,2020-11-10,27,Good,Ozone,18-083-9991,1,2020
+Massachusetts,Essex,25,9,2020-03-25,39,Good,PM2.5,25-009-2006,2,2020
+Texas,Rockwall,48,397,2020-12-19,19,Good,Ozone,48-397-0001,1,2020
+Pennsylvania,Dauphin,42,43,2020-01-16,30,Good,Ozone,42-043-0401,2,2020
+Ohio,Belmont,39,13,2020-09-26,7,Good,NO2,39-013-0006,1,2020
+California,Marin,6,41,2020-03-30,28,Good,Ozone,06-041-0001,1,2020
+Pennsylvania,Franklin,42,55,2020-08-30,25,Good,Ozone,42-055-0001,1,2020
+Pennsylvania,Erie,42,49,2020-11-02,15,Good,PM2.5,42-049-0003,1,2020
+Indiana,Shelby,18,145,2020-07-17,48,Good,Ozone,18-145-0001,1,2020
+Oregon,Columbia,41,9,2020-08-01,21,Good,PM2.5,41-009-0004,1,2020
+Pennsylvania,Blair,42,13,2020-11-05,51,Moderate,PM2.5,42-013-0801,1,2020
+Michigan,Mason,26,105,2020-04-03,43,Good,Ozone,26-105-0007,1,2020
+Florida,Lee,12,71,2020-10-07,35,Good,PM2.5,12-071-0005,3,2020
+South Dakota,Meade,46,93,2020-08-24,51,Moderate,Ozone,46-093-0001,1,2020
+Kansas,Trego,20,195,2020-03-13,30,Good,Ozone,20-195-0001,1,2020
+Texas,Hood,48,221,2020-04-25,43,Good,Ozone,48-221-0001,1,2020
+New Jersey,Middlesex,34,23,2020-09-02,33,Good,PM2.5,34-023-0011,1,2020
+Michigan,Cass,26,27,2020-03-23,40,Good,Ozone,26-027-0003,1,2020
+California,Los Angeles,6,37,2020-10-01,172,Unhealthy,Ozone,06-037-4010,16,2020
+Texas,Maverick,48,323,2020-06-16,24,Good,PM2.5,48-323-0004,1,2020
+Alaska,Fairbanks North Star ,2,90,2020-07-08,25,Good,PM2.5,02-090-0035,3,2020
+California,Colusa,6,11,2020-01-19,53,Moderate,PM2.5,06-011-1002,1,2020
+Wyoming,Laramie,56,21,2020-08-04,26,Good,PM2.5,56-021-0100,1,2020
+Oregon,Harney,41,25,2020-01-30,64,Moderate,PM2.5,41-025-0003,1,2020
+Idaho,Twin Falls,16,83,2020-07-27,32,Good,PM2.5,16-083-0007,1,2020
+Maryland,Garrett,24,23,2020-10-08,32,Good,Ozone,24-023-0002,1,2020
+California,Humboldt,6,23,2020-08-10,37,Good,PM2.5,06-023-1004,1,2020
+California,Del Norte,6,15,2020-10-19,32,Good,PM2.5,06-015-0007,1,2020
+Louisiana,Pointe Coupee,22,77,2020-12-22,40,Good,Ozone,22-077-0001,1,2020
+Nevada,Churchill,32,1,2020-02-01,30,Good,Ozone,32-001-0002,1,2020
+New York,Chautauqua,36,13,2020-02-06,29,Good,Ozone,36-013-0006,1,2020
+Minnesota,Dakota,27,37,2020-04-26,37,Good,PM2.5,27-037-0470,4,2020
+Oregon,Columbia,41,9,2020-07-05,33,Good,PM2.5,41-009-0004,1,2020
+Colorado,Delta,8,29,2020-12-16,32,Good,Ozone,08-029-0007,1,2020
+North Carolina,Rockingham,37,157,2020-05-31,35,Good,Ozone,37-157-0099,1,2020
+California,Nevada,6,57,2020-03-12,41,Good,Ozone,06-057-0005,2,2020
+Illinois,Hamilton,17,65,2020-10-28,39,Good,PM2.5,17-065-0002,1,2020
+Arizona,Pinal,4,21,2020-05-26,111,Unhealthy for Sensitive Groups,PM10,04-021-3015,14,2020
+Ohio,Clark,39,23,2020-03-19,47,Good,PM2.5,39-023-0005,3,2020
+Kentucky,Boyd,21,19,2020-12-17,57,Moderate,PM2.5,21-019-0017,2,2020
+North Carolina,Haywood,37,87,2020-04-21,47,Good,Ozone,37-087-0036,3,2020
+New Mexico,Eddy,35,15,2020-02-12,39,Good,Ozone,35-015-0010,3,2020
+West Virginia,Gilmer,54,21,2020-02-03,40,Good,Ozone,54-021-9991,1,2020
+Texas,Bowie,48,37,2020-09-19,60,Moderate,PM2.5,48-037-1031,1,2020
+California,San Mateo,6,81,2020-01-10,29,Good,PM2.5,06-081-1001,1,2020
+Maryland,Anne Arundel,24,3,2020-05-25,41,Good,Ozone,24-003-1003,1,2020
+Mississippi,Harrison,28,47,2020-01-27,38,Good,PM2.5,28-047-0008,1,2020
+New Mexico,San Juan,35,45,2020-06-17,84,Moderate,Ozone,35-045-0018,5,2020
+Florida,Putnam,12,107,2020-04-07,7,Good,PM10,12-107-1008,1,2020
+Virginia,Henrico,51,87,2020-06-09,55,Moderate,PM2.5,51-087-0014,1,2020
+Pennsylvania,Greene,42,59,2020-03-10,36,Good,Ozone,42-059-0002,1,2020
+Indiana,Warrick,18,173,2020-11-23,26,Good,Ozone,18-173-0008,2,2020
+California,Merced,6,47,2020-04-25,47,Good,PM2.5,06-047-0003,1,2020
+Ohio,Clark,39,23,2020-11-26,28,Good,PM2.5,39-023-0005,1,2020
+Wisconsin,Brown,55,9,2020-07-24,36,Good,Ozone,55-009-0026,2,2020
+Oklahoma,Ottawa,40,115,2020-08-13,50,Good,PM2.5,40-115-9007,2,2020
+California,San Mateo,6,81,2020-09-03,55,Moderate,PM2.5,06-081-1001,1,2020
+New Mexico,Luna,35,29,2020-02-09,11,Good,PM10,35-029-0003,1,2020
+Indiana,Porter,18,127,2020-09-04,39,Good,Ozone,18-127-0024,3,2020
+North Carolina,Edgecombe,37,65,2020-01-19,19,Good,PM2.5,37-065-0099,1,2020
+Missouri,Jefferson,29,99,2020-03-29,43,Good,Ozone,29-099-0019,1,2020
+Washington,Stevens,53,65,2020-11-10,53,Moderate,PM2.5,53-065-0005,2,2020
+North Dakota,Dunn,38,25,2020-11-02,28,Good,Ozone,38-025-0004,1,2020
+Idaho,Shoshone,16,79,2020-03-02,27,Good,PM2.5,16-079-0017,1,2020
+Illinois,Champaign,17,19,2020-08-10,42,Good,PM2.5,17-019-0006,3,2020
+Indiana,Henry,18,65,2020-09-30,20,Good,PM2.5,18-065-0003,1,2020
+Tennessee,DeKalb,47,41,2020-10-31,32,Good,Ozone,47-041-9991,1,2020
+Kentucky,Pulaski,21,199,2020-12-02,52,Moderate,PM2.5,21-199-0003,1,2020
+Florida,Sarasota,12,115,2020-02-03,52,Moderate,PM2.5,12-115-0013,4,2020
+Colorado,Montezuma,8,83,2020-07-12,44,Good,Ozone,08-083-8001,3,2020
+North Carolina,Lenoir,37,107,2020-09-01,30,Good,Ozone,37-107-0004,1,2020
+New York,Orange,36,71,2020-09-10,18,Good,PM2.5,36-071-0002,2,2020
+Kentucky,McCracken,21,145,2020-07-17,51,Moderate,PM2.5,21-145-1024,1,2020
+Alabama,Russell,1,113,2020-07-17,54,Moderate,PM2.5,01-113-0003,1,2020
+Texas,Dallas,48,113,2020-12-24,34,Good,Ozone,48-113-0087,4,2020
+Pennsylvania,Indiana,42,63,2020-12-22,51,Moderate,PM2.5,42-063-0004,1,2020
+Virginia,Hanover,51,85,2020-04-29,45,Good,Ozone,51-085-0003,1,2020
+Oklahoma,Creek,40,37,2020-06-18,58,Moderate,Ozone,40-037-0144,1,2020
+Montana,Lake,30,47,2020-06-29,3,Good,PM2.5,30-047-9000,1,2020
+Oregon,Jackson,41,29,2020-02-21,57,Moderate,PM2.5,41-029-2129,3,2020
+Georgia,Lowndes,13,185,2020-01-16,34,Good,PM2.5,13-185-0003,1,2020
+California,Madera,6,39,2020-12-23,74,Moderate,PM2.5,06-039-2010,2,2020
+Wyoming,Johnson,56,19,2020-11-16,34,Good,Ozone,56-019-0004,1,2020
+New Jersey,Ocean,34,29,2020-06-09,64,Moderate,Ozone,34-029-0006,2,2020
+Washington,Grays Harbor,53,27,2020-01-21,41,Good,PM2.5,53-027-0011,2,2020
+Georgia,Bibb,13,21,2020-05-18,42,Good,PM2.5,13-021-0007,2,2020
+Idaho,Benewah,16,9,2020-06-22,21,Good,PM2.5,16-009-0010,1,2020
+Pennsylvania,York,42,133,2020-09-20,52,Moderate,PM2.5,42-133-0008,2,2020
+West Virginia,Harrison,54,33,2020-04-03,26,Good,PM2.5,54-033-0003,1,2020
+Massachusetts,Middlesex,25,17,2020-07-05,72,Moderate,PM2.5,25-017-0010,2,2020
+Montana,Powder River,30,75,2020-09-26,44,Good,PM2.5,30-075-0001,1,2020
+Maine,Washington,23,29,2020-03-17,41,Good,Ozone,23-029-0019,2,2020
+Missouri,St. Louis City,29,510,2020-12-15,63,Moderate,PM2.5,29-510-0085,4,2020
+Colorado,Mesa,8,77,2020-05-31,44,Good,Ozone,08-077-0021,3,2020
+Michigan,Manistee,26,101,2020-08-16,23,Good,PM2.5,26-101-0922,1,2020
+California,San Mateo,6,81,2020-10-17,48,Good,PM2.5,06-081-1001,1,2020
+South Carolina,Edgefield,45,37,2020-11-15,38,Good,PM2.5,45-037-0001,1,2020
+Oregon,Douglas,41,19,2020-10-06,69,Moderate,PM2.5,41-019-0002,1,2020
+California,Kings,6,31,2020-03-30,52,Moderate,PM2.5,06-031-0004,3,2020
+West Virginia,Hancock,54,29,2020-08-29,38,Good,Ozone,54-029-0009,1,2020
+Arkansas,Polk,5,113,2020-09-25,26,Good,Ozone,05-113-0003,1,2020
+Washington,Grays Harbor,53,27,2020-09-27,21,Good,PM2.5,53-027-0011,2,2020
+Arizona,Coconino,4,5,2020-03-14,35,Good,Ozone,04-005-1008,2,2020
+North Carolina,Montgomery,37,123,2020-04-03,47,Good,Ozone,37-123-9991,2,2020
+Colorado,Arapahoe,8,5,2020-08-24,150,Unhealthy for Sensitive Groups,Ozone,08-005-0006,2,2020
+California,Glenn,6,21,2020-06-21,37,Good,PM2.5,06-021-0003,1,2020
+Missouri,Perry,29,157,2020-10-17,35,Good,Ozone,29-157-0001,1,2020
+New Mexico,Valencia,35,61,2020-04-24,50,Good,Ozone,35-061-0008,1,2020
+Minnesota,Cook,27,31,2020-03-15,4,Good,PM2.5,27-031-7810,1,2020
+Georgia,Washington,13,303,2020-05-24,53,Moderate,PM2.5,13-303-0001,1,2020
+Idaho,Nez Perce,16,69,2020-09-01,43,Good,PM2.5,16-069-0012,2,2020
+Oklahoma,Comanche,40,31,2020-07-05,46,Good,PM2.5,40-031-0651,1,2020
+California,Santa Barbara,6,83,2020-08-07,44,Good,PM2.5,06-083-1008,9,2020
+Minnesota,Anoka,27,3,2020-05-13,44,Good,Ozone,27-003-1001,2,2020
+Pennsylvania,Beaver,42,7,2020-07-05,78,Moderate,PM2.5,42-007-0014,3,2020
+California,Sutter,6,101,2020-09-29,97,Moderate,Ozone,06-101-0004,2,2020
+Texas,Bell,48,27,2020-04-09,67,Moderate,PM2.5,48-027-1045,2,2020
+Massachusetts,Norfolk,25,21,2020-06-22,21,Good,Ozone,25-021-3003,2,2020
+Ohio,Knox,39,83,2020-04-28,45,Good,Ozone,39-083-0003,1,2020
+Ohio,Lawrence,39,87,2020-03-19,23,Good,Ozone,39-087-0011,2,2020
+Wisconsin,Forest,55,41,2020-10-03,21,Good,Ozone,55-041-0007,1,2020
+Florida,Hillsborough,12,57,2020-12-07,41,Good,PM2.5,12-057-0113,7,2020
+New York,Steuben,36,101,2020-11-26,22,Good,Ozone,36-101-0003,1,2020
+New York,Essex,36,31,2020-12-22,29,Good,Ozone,36-031-0002,3,2020
+Minnesota,Lake,27,75,2020-01-11,39,Good,PM2.5,27-075-0005,1,2020
+Florida,Orange,12,95,2020-08-01,21,Good,Ozone,12-095-0010,2,2020
+Oregon,Benton,41,3,2020-07-07,17,Good,PM2.5,41-003-0013,1,2020
+Washington,Whatcom,53,73,2020-07-30,46,Good,Ozone,53-073-0005,2,2020
+Kentucky,Carter,21,43,2020-10-15,37,Good,Ozone,21-043-0500,1,2020
+North Carolina,Buncombe,37,21,2020-11-07,53,Moderate,PM2.5,37-021-0034,1,2020
+Texas,Brewster,48,43,2020-10-23,35,Good,Ozone,48-043-0101,1,2020
+Florida,St. Lucie,12,111,2020-08-20,30,Good,Ozone,12-111-0013,1,2020
+South Dakota,Custer,46,33,2020-07-27,48,Good,Ozone,46-033-0132,1,2020
+Maryland,Washington,24,43,2020-02-02,36,Good,PM2.5,24-043-0009,1,2020
+Arizona,Mohave,4,15,2020-12-18,11,Good,PM10,04-015-1003,1,2020
+North Dakota,Cass,38,17,2020-10-23,45,Good,PM2.5,38-017-1004,1,2020
+Maryland,Montgomery,24,31,2020-08-03,38,Good,Ozone,24-031-3001,1,2020
+Mississippi,DeSoto,28,33,2020-11-18,27,Good,PM2.5,28-033-0002,1,2020
+New York,Westchester,36,119,2020-04-14,43,Good,Ozone,36-119-2004,1,2020
+Oregon,Harney,41,25,2020-10-26,63,Moderate,PM2.5,41-025-0003,1,2020
+Pennsylvania,Armstrong,42,5,2020-09-12,37,Good,PM2.5,42-005-0001,1,2020
+California,San Mateo,6,81,2020-03-07,32,Good,Ozone,06-081-1001,1,2020
+Indiana,Lake,18,89,2020-04-06,54,Moderate,PM2.5,18-089-0034,5,2020
+New Jersey,Hudson,34,17,2020-03-26,44,Good,PM2.5,34-017-1003,3,2020
+Pennsylvania,Greene,42,59,2020-09-19,32,Good,Ozone,42-059-0002,1,2020
+Utah,Weber,49,57,2020-03-08,41,Good,Ozone,49-057-1003,1,2020
+Indiana,Knox,18,83,2020-06-09,26,Good,Ozone,18-083-9991,1,2020
+Oklahoma,Cleveland,40,27,2020-04-19,57,Moderate,PM2.5,40-027-0049,1,2020
+Alabama,Mobile,1,97,2020-04-06,56,Moderate,PM2.5,01-097-0003,1,2020
+Louisiana,Rapides,22,79,2020-05-06,29,Good,PM2.5,22-079-0002,1,2020
+Minnesota,Washington,27,163,2020-09-17,25,Good,Ozone,27-163-6016,1,2020
+Texas,El Paso,48,141,2020-03-27,76,Moderate,PM2.5,48-141-0057,7,2020
+Pennsylvania,Centre,42,27,2020-10-16,33,Good,PM2.5,42-027-0100,2,2020
+Texas,Wilson,48,493,2020-03-19,8,Good,NO2,48-493-1038,1,2020
+Georgia,Gwinnett,13,135,2020-08-18,48,Good,PM2.5,13-135-0002,1,2020
+Colorado,Weld,8,123,2020-04-01,47,Good,Ozone,08-123-0012,4,2020
+Maine,Penobscot,23,19,2020-09-17,29,Good,Ozone,23-019-4008,2,2020
+Washington,Adams,53,1,2020-11-23,44,Good,PM2.5,53-001-0003,1,2020
+Washington,Yakima,53,77,2020-02-24,27,Good,PM2.5,53-077-0005,4,2020
+Indiana,Marion,18,97,2020-05-15,54,Moderate,PM2.5,18-097-0087,7,2020
+North Carolina,Guilford,37,81,2020-08-02,54,Moderate,PM2.5,37-081-0013,1,2020
+New Mexico,Los Alamos,35,28,2020-04-21,14,Good,PM2.5,35-028-1002,1,2020
+Wisconsin,Eau Claire,55,35,2020-11-04,56,Moderate,PM2.5,55-035-0014,1,2020
+Wisconsin,Dane,55,25,2020-09-29,18,Good,PM2.5,55-025-0047,2,2020
+Montana,Flathead,30,29,2020-11-08,33,Good,Ozone,30-029-8001,4,2020
+Minnesota,Hennepin,27,53,2020-08-25,60,Moderate,PM2.5,27-053-0963,7,2020
+Wisconsin,Grant,55,43,2020-03-03,34,Good,PM2.5,55-043-0009,1,2020
+Arizona,Pima,4,19,2020-08-04,54,Moderate,Ozone,04-019-1030,17,2020
+North Carolina,Pitt,37,147,2020-12-27,47,Good,PM2.5,37-147-0006,1,2020
+Florida,Volusia,12,127,2020-07-30,49,Good,PM2.5,12-127-5002,1,2020
+Iowa,Clinton,19,45,2020-06-30,52,Moderate,PM2.5,19-045-0019,2,2020
+California,Sonoma,6,97,2020-08-12,22,Good,Ozone,06-097-0004,4,2020
+Indiana,Floyd,18,43,2020-08-30,35,Good,Ozone,18-043-1004,1,2020
+Colorado,Gunnison,8,51,2020-05-04,58,Moderate,Ozone,08-051-9991,1,2020
+Texas,Ellis,48,139,2020-10-16,35,Good,Ozone,48-139-1044,2,2020
+West Virginia,Ohio,54,69,2020-05-14,38,Good,Ozone,54-069-0010,1,2020
+Colorado,Archuleta,8,7,2020-12-31,35,Good,Ozone,08-007-7004,2,2020
+Pennsylvania,Armstrong,42,5,2020-03-14,53,Moderate,PM2.5,42-005-0001,1,2020
+Oklahoma,Tulsa,40,143,2020-08-31,43,Good,PM2.5,40-143-9029,4,2020
+Arizona,Mohave,4,15,2020-01-20,2,Good,PM10,04-015-1003,1,2020
+Minnesota,Cass,27,21,2020-02-17,20,Good,PM2.5,27-021-3410,1,2020
+California,Orange,6,59,2020-01-12,61,Moderate,PM2.5,06-059-0007,4,2020
+California,Orange,6,59,2020-07-23,36,Good,Ozone,06-059-2022,3,2020
+Colorado,Larimer,8,69,2020-11-20,38,Good,PM2.5,08-069-0009,5,2020
+Oregon,Linn,41,43,2020-01-05,31,Good,PM2.5,41-043-2002,3,2020
+New Jersey,Mercer,34,21,2020-12-22,28,Good,Ozone,34-021-9991,2,2020
+Alabama,DeKalb,1,49,2020-02-06,25,Good,Ozone,01-049-9991,1,2020
+Oklahoma,Kay,40,71,2020-05-25,34,Good,PM2.5,40-071-9030,3,2020
+North Carolina,Granville,37,77,2020-03-07,37,Good,Ozone,37-077-0001,1,2020
+Colorado,Arapahoe,8,5,2020-08-01,64,Moderate,Ozone,08-005-0006,3,2020
+California,El Dorado,6,17,2020-09-04,122,Unhealthy for Sensitive Groups,Ozone,06-017-0010,4,2020
+Texas,Galveston,48,167,2020-10-11,36,Good,PM2.5,48-167-1034,1,2020
+Arizona,Coconino,4,5,2020-09-14,47,Good,Ozone,04-005-1008,2,2020
+California,Mariposa,6,43,2020-04-26,42,Good,Ozone,06-043-0006,3,2020
+Florida,Alachua,12,1,2020-03-12,66,Moderate,PM2.5,12-001-3012,1,2020
+Maryland,Dorchester,24,19,2020-10-22,28,Good,Ozone,24-019-9991,2,2020
+New York,Dutchess,36,27,2020-08-30,25,Good,Ozone,36-027-0007,1,2020
+Louisiana,West Baton Rouge,22,121,2020-11-05,58,Moderate,PM2.5,22-121-0001,1,2020
+Florida,Indian River,12,61,2020-11-11,23,Good,Ozone,12-061-9991,1,2020
+West Virginia,Brooke,54,9,2020-08-01,47,Good,PM2.5,54-009-0011,2,2020
+Virginia,Winchester City,51,840,2020-08-19,8,Good,PM10,51-840-0002,1,2020
+Massachusetts,Plymouth,25,23,2020-11-28,47,Good,PM2.5,25-023-0005,1,2020
+Virginia,Richmond City,51,760,2020-12-23,51,Moderate,PM2.5,51-760-0025,1,2020
+New Mexico,San Juan,35,45,2020-12-03,32,Good,Ozone,35-045-1005,5,2020
+Alabama,Baldwin,1,3,2020-03-07,38,Good,Ozone,01-003-0010,1,2020
+New York,Putnam,36,79,2020-05-17,45,Good,Ozone,36-079-0005,1,2020
+Virginia,Giles,51,71,2020-12-24,35,Good,Ozone,51-071-9992,1,2020
+Wisconsin,Grant,55,43,2020-04-18,53,Moderate,PM2.5,55-043-0009,1,2020
+Virginia,Madison,51,113,2020-06-17,24,Good,Ozone,51-113-0003,1,2020
+Arizona,Cochise,4,3,2020-02-22,29,Good,Ozone,04-003-8001,3,2020
+California,Mendocino,6,45,2020-07-16,34,Good,PM2.5,06-045-0006,4,2020
+North Dakota,Oliver,38,65,2020-01-17,37,Good,PM2.5,38-065-0002,1,2020
+Connecticut,New London,9,11,2020-09-16,31,Good,Ozone,09-011-0124,1,2020
+Massachusetts,Suffolk,25,25,2020-05-30,37,Good,Ozone,25-025-0042,3,2020
+Virginia,Madison,51,113,2020-03-08,41,Good,Ozone,51-113-0003,1,2020
+California,Nevada,6,57,2020-07-17,61,Moderate,Ozone,06-057-0005,2,2020
+Michigan,Huron,26,63,2020-04-24,40,Good,Ozone,26-063-0007,1,2020
+Nebraska,Sarpy,31,153,2020-03-01,26,Good,PM2.5,31-153-0007,1,2020
+Georgia,Fulton,13,121,2020-10-18,57,Moderate,PM2.5,13-121-0055,3,2020
+North Carolina,Northampton,37,131,2020-10-14,3,Good,NO2,37-131-0003,1,2020
+Alabama,Montgomery,1,101,2020-06-25,80,Moderate,PM2.5,01-101-1002,1,2020
+Florida,Hillsborough,12,57,2020-04-30,47,Good,Ozone,12-057-1065,7,2020
+North Carolina,Lenoir,37,107,2020-03-17,26,Good,Ozone,37-107-0004,1,2020
+South Carolina,Greenville,45,45,2020-01-27,36,Good,Ozone,45-045-0016,2,2020
+Alabama,Montgomery,1,101,2020-08-24,55,Moderate,PM2.5,01-101-1002,1,2020
+Michigan,Muskegon,26,121,2020-04-01,25,Good,Ozone,26-121-0039,1,2020
+Wyoming,Converse,56,9,2020-09-24,60,Moderate,PM10,56-009-0850,5,2020
+Idaho,Bannock,16,5,2020-10-17,49,Good,PM10,16-005-0015,1,2020
+Illinois,Adams,17,1,2020-06-11,43,Good,Ozone,17-001-0007,1,2020
+Tennessee,Anderson,47,1,2020-04-05,50,Good,Ozone,47-001-0101,1,2020
+Utah,Utah,49,49,2020-06-27,67,Moderate,Ozone,49-049-5010,2,2020
+Montana,Lake,30,47,2020-04-12,9,Good,PM2.5,30-047-9000,1,2020
+California,Tulare,6,107,2020-07-10,140,Unhealthy for Sensitive Groups,Ozone,06-107-0009,4,2020
+Texas,Karnes,48,255,2020-11-19,5,Good,NO2,48-255-1070,1,2020
+Virginia,Loudoun,51,107,2020-08-22,38,Good,PM2.5,51-107-1005,1,2020
+Texas,Victoria,48,469,2020-09-03,24,Good,Ozone,48-469-0003,1,2020
+Texas,Bell,48,27,2020-07-28,35,Good,Ozone,48-027-1045,2,2020
+Nevada,Lyon,32,19,2020-12-18,25,Good,Ozone,32-019-0006,1,2020
+Maryland,Carroll,24,13,2020-04-06,44,Good,Ozone,24-013-0001,1,2020
+Alabama,DeKalb,1,49,2020-08-09,44,Good,Ozone,01-049-9991,1,2020
+Washington,Cowlitz,53,15,2020-01-23,9,Good,PM2.5,53-015-0015,1,2020
+Georgia,Murray,13,213,2020-10-21,32,Good,Ozone,13-213-0003,1,2020
+California,Mendocino,6,45,2020-11-15,53,Moderate,PM2.5,06-045-2002,4,2020
+Colorado,Mesa,8,77,2020-07-21,49,Good,Ozone,08-077-0020,2,2020
+Michigan,Washtenaw,26,161,2020-06-07,38,Good,Ozone,26-161-9991,2,2020
+Washington,Clallam,53,9,2020-08-06,21,Good,PM2.5,53-009-0017,3,2020
+Florida,Alachua,12,1,2020-12-10,49,Good,PM2.5,12-001-3012,1,2020
+Ohio,Trumbull,39,155,2020-08-21,61,Moderate,Ozone,39-155-0011,3,2020
+Pennsylvania,Elk,42,47,2020-10-30,22,Good,Ozone,42-047-9991,1,2020
+Washington,Lewis,53,41,2020-06-08,18,Good,PM2.5,53-041-0004,2,2020
+Alabama,Montgomery,1,101,2020-02-20,40,Good,PM2.5,01-101-1002,1,2020
+Ohio,Washington,39,167,2020-08-15,26,Good,Ozone,39-167-0004,1,2020
+Texas,Tarrant,48,439,2020-04-14,33,Good,Ozone,48-439-0075,6,2020
+Florida,Hillsborough,12,57,2020-05-19,49,Good,Ozone,12-057-3002,7,2020
+Illinois,McLean,17,113,2020-08-18,38,Good,Ozone,17-113-2003,1,2020
+Wyoming,Sublette,56,35,2020-10-21,39,Good,Ozone,56-035-9991,8,2020
+Montana,Ravalli,30,81,2020-08-21,72,Moderate,PM2.5,30-081-0007,1,2020
+Kansas,Chase,20,17,2020-08-19,29,Good,PM2.5,20-017-0001,1,2020
+Texas,Hidalgo,48,215,2020-04-16,39,Good,PM2.5,48-215-0043,1,2020
+Washington,Kittitas,53,37,2020-12-07,62,Moderate,PM2.5,53-037-0002,1,2020
+New York,Steuben,36,101,2020-11-09,49,Good,PM2.5,36-101-0003,1,2020
+Ohio,Medina,39,103,2020-12-25,26,Good,PM2.5,39-103-0004,1,2020
+Texas,Kaufman,48,257,2020-10-08,67,Moderate,PM2.5,48-257-0005,1,2020
+Virginia,Chesterfield,51,41,2020-10-29,16,Good,Ozone,51-041-0004,1,2020
+Florida,Volusia,12,127,2020-05-11,49,Good,Ozone,12-127-5002,1,2020
+Georgia,Walker,13,295,2020-04-28,52,Moderate,PM2.5,13-295-0002,1,2020
+New York,Orange,36,71,2020-05-19,44,Good,Ozone,36-071-5001,2,2020
+Georgia,Fulton,13,121,2020-08-25,34,Good,PM2.5,13-121-0056,3,2020
+Texas,Brazoria,48,39,2020-09-22,22,Good,Ozone,48-039-1004,2,2020
+Virginia,Arlington,51,13,2020-03-12,31,Good,Ozone,51-013-0020,1,2020
+Virginia,Stafford,51,179,2020-06-06,44,Good,Ozone,51-179-0001,1,2020
+Michigan,Mason,26,105,2020-04-15,34,Good,Ozone,26-105-0007,1,2020
+Virginia,Virginia Beach City,51,810,2020-08-31,27,Good,PM2.5,51-810-0008,1,2020
+Ohio,Scioto,39,145,2020-02-07,4,Good,PM10,39-145-0022,3,2020
+Wisconsin,Outagamie,55,87,2020-05-06,42,Good,Ozone,55-087-0009,1,2020
+Tennessee,Sumner,47,165,2020-08-23,41,Good,Ozone,47-165-0007,1,2020
+Texas,Hunt,48,231,2020-07-17,36,Good,Ozone,48-231-1006,1,2020
+Alabama,Shelby,1,117,2020-06-24,18,Good,Ozone,01-117-0004,1,2020
+Maryland,Washington,24,43,2020-04-20,53,Moderate,PM2.5,24-043-0009,1,2020
+North Carolina,New Hanover,37,129,2020-02-27,0,Good,PM2.5,37-129-0002,1,2020
+New Hampshire,Hillsborough,33,11,2020-11-12,23,Good,Ozone,33-011-5001,1,2020
+California,Madera,6,39,2020-05-09,143,Unhealthy for Sensitive Groups,Ozone,06-039-2010,2,2020
+Indiana,Marion,18,97,2020-09-15,60,Moderate,PM2.5,18-097-0081,7,2020
+Pennsylvania,Cumberland,42,41,2020-05-08,37,Good,PM2.5,42-041-0101,1,2020
+Washington,Chelan,53,7,2020-03-11,20,Good,PM2.5,53-007-0011,3,2020
+South Carolina,Spartanburg,45,83,2020-02-08,41,Good,PM2.5,45-083-0011,2,2020
+Montana,Lincoln,30,53,2020-01-01,76,Moderate,PM2.5,30-053-0018,1,2020
+Oregon,Baker,41,1,2020-11-06,19,Good,PM2.5,41-001-0004,1,2020
+Missouri,Boone,29,19,2020-09-12,15,Good,Ozone,29-019-0011,1,2020
+Colorado,San Miguel,8,113,2020-07-12,44,Good,Ozone,08-113-0008,1,2020
+Pennsylvania,Lycoming,42,81,2020-07-18,64,Moderate,Ozone,42-081-0100,2,2020
+Georgia,Hall,13,139,2020-05-13,45,Good,PM2.5,13-139-0003,1,2020
+Florida,Escambia,12,33,2020-09-29,28,Good,Ozone,12-033-0018,2,2020
+Texas,Ector,48,135,2020-02-06,45,Good,PM2.5,48-135-1014,1,2020
+Massachusetts,Bristol,25,5,2020-12-18,30,Good,Ozone,25-005-1006,2,2020
+Illinois,McLean,17,113,2020-11-24,55,Moderate,PM2.5,17-113-2003,1,2020
+Florida,Pinellas,12,103,2020-05-15,47,Good,PM2.5,12-103-5002,6,2020
+New York,Richmond,36,85,2020-09-24,62,Moderate,PM2.5,36-085-0055,2,2020
+Georgia,Richmond,13,245,2020-05-31,56,Moderate,PM2.5,13-245-0091,1,2020
+Tennessee,Loudon,47,105,2020-09-02,61,Moderate,PM2.5,47-105-0109,1,2020
+Vermont,Rutland,50,21,2020-05-29,31,Good,Ozone,50-021-0002,1,2020
+Maine,York,23,31,2020-06-01,32,Good,Ozone,23-031-0040,3,2020
+Oregon,Columbia,41,9,2020-03-17,27,Good,PM2.5,41-009-0004,1,2020
+Ohio,Athens,39,9,2020-12-23,17,Good,PM2.5,39-009-0003,1,2020
+Kentucky,McCracken,21,145,2020-11-20,58,Moderate,PM2.5,21-145-1024,1,2020
+Oklahoma,Carter,40,19,2020-10-28,19,Good,Ozone,40-019-0297,1,2020
+Alabama,Elmore,1,51,2020-09-19,24,Good,Ozone,01-051-0004,1,2020
+Utah,Washington,49,53,2020-07-02,61,Moderate,Ozone,49-053-0130,2,2020
+Montana,Lake,30,47,2020-09-03,14,Good,PM2.5,30-047-9000,1,2020
+Florida,Columbia,12,23,2020-02-04,53,Moderate,PM2.5,12-023-0002,1,2020
+New Jersey,Warren,34,41,2020-09-02,19,Good,Ozone,34-041-0007,1,2020
+Pennsylvania,Chester,42,29,2020-02-16,52,Moderate,PM2.5,42-029-0100,1,2020
+Kentucky,Fayette,21,67,2020-05-11,31,Good,Ozone,21-067-0012,1,2020
+North Carolina,Avery,37,11,2020-11-08,31,Good,Ozone,37-011-9991,2,2020
+Louisiana,St. Tammany,22,103,2020-12-01,30,Good,PM2.5,22-103-0002,1,2020
+California,Fresno,6,19,2020-06-14,40,Good,Ozone,06-019-4001,11,2020
+Washington,Columbia,53,13,2020-05-13,8,Good,PM2.5,53-013-0002,1,2020
+Alaska,Juneau ,2,110,2020-08-11,17,Good,PM2.5,02-110-0004,1,2020
+Puerto Rico,San Juan,72,127,2020-10-08,10,Good,CO,72-127-0003,1,2020
+Michigan,Bay,26,17,2020-03-11,37,Good,PM2.5,26-017-0014,1,2020
+Michigan,Muskegon,26,121,2020-08-02,31,Good,Ozone,26-121-0039,1,2020
+Virginia,Richmond City,51,760,2020-11-13,34,Good,PM2.5,51-760-0025,1,2020
+Texas,Brazoria,48,39,2020-04-27,50,Good,Ozone,48-039-1004,2,2020
+Pennsylvania,Philadelphia,42,101,2020-11-11,42,Good,PM2.5,42-101-0076,7,2020
+Washington,Grays Harbor,53,27,2020-11-23,38,Good,PM2.5,53-027-2002,2,2020
+Kentucky,Carter,21,43,2020-02-12,41,Good,PM2.5,21-043-0500,1,2020
+Michigan,Wayne,26,163,2020-03-29,37,Good,Ozone,26-163-0001,13,2020
+Ohio,Hamilton,39,61,2020-09-20,51,Moderate,PM2.5,39-061-0048,6,2020
+Oregon,Jefferson,41,31,2020-09-14,547,Hazardous,PM2.5,41-031-0007,1,2020
+Nebraska,Douglas,31,55,2020-08-10,37,Good,Ozone,31-055-0019,5,2020
+Missouri,Cass,29,37,2020-01-02,36,Good,PM2.5,29-037-0003,1,2020
+Florida,Volusia,12,127,2020-05-03,50,Good,Ozone,12-127-5002,1,2020
+Missouri,St. Louis City,29,510,2020-10-03,60,Moderate,PM2.5,29-510-0007,4,2020
+Iowa,Bremer,19,17,2020-07-06,44,Good,Ozone,19-017-0011,1,2020
+Vermont,Bennington,50,3,2020-11-01,31,Good,PM2.5,50-003-0004,1,2020
+Kansas,Johnson,20,91,2020-05-12,31,Good,Ozone,20-091-0010,1,2020
+South Carolina,Spartanburg,45,83,2020-05-11,42,Good,Ozone,45-083-0009,2,2020
+Pennsylvania,Cumberland,42,41,2020-06-11,34,Good,PM2.5,42-041-0101,1,2020
+Washington,Cowlitz,53,15,2020-07-29,19,Good,PM2.5,53-015-0015,1,2020
+Idaho,Benewah,16,9,2020-05-01,33,Good,PM2.5,16-009-0010,1,2020
+Florida,Escambia,12,33,2020-12-22,60,Moderate,PM2.5,12-033-0004,2,2020
+Alabama,Madison,1,89,2020-12-02,53,Moderate,PM2.5,01-089-0014,2,2020
+Georgia,Walker,13,295,2020-05-31,34,Good,PM2.5,13-295-0002,1,2020
+Washington,Walla Walla,53,71,2020-07-19,25,Good,PM10,53-071-0006,2,2020
+Missouri,Cass,29,37,2020-05-23,42,Good,Ozone,29-037-0003,1,2020
+Minnesota,Lake,27,75,2020-07-29,28,Good,PM2.5,27-075-0005,1,2020
+Florida,Baker,12,3,2020-01-31,31,Good,Ozone,12-003-0002,1,2020
+Pennsylvania,Somerset,42,111,2020-08-16,28,Good,Ozone,42-111-9991,1,2020
+Washington,Franklin,53,21,2020-12-24,28,Good,PM2.5,53-021-0002,1,2020
+Texas,Collin,48,85,2020-06-19,41,Good,Ozone,48-085-0005,1,2020
+Ohio,Medina,39,103,2020-01-30,41,Good,PM2.5,39-103-0004,1,2020
+Tennessee,Madison,47,113,2020-10-12,37,Good,PM2.5,47-113-0010,1,2020
+Mississippi,Forrest,28,35,2020-07-05,39,Good,PM2.5,28-035-0004,1,2020
+Rhode Island,Providence,44,7,2020-12-12,59,Moderate,PM2.5,44-007-0030,3,2020
+Montana,Flathead,30,29,2020-05-26,29,Good,Ozone,30-029-8001,4,2020
+Georgia,Rockdale,13,247,2020-05-30,46,Good,Ozone,13-247-0001,1,2020
+Maine,Hancock,23,9,2020-10-03,22,Good,Ozone,23-009-0102,2,2020
+Louisiana,Pointe Coupee,22,77,2020-07-25,24,Good,Ozone,22-077-0001,1,2020
+California,Del Norte,6,15,2020-08-23,27,Good,PM2.5,06-015-0007,1,2020
+Texas,Rockwall,48,397,2020-02-03,34,Good,Ozone,48-397-0001,1,2020
+Virginia,Prince William,51,153,2020-01-08,31,Good,Ozone,51-153-0009,1,2020
+Montana,Cascade,30,13,2020-07-07,27,Good,PM2.5,30-013-0001,1,2020
+Oklahoma,Creek,40,37,2020-01-30,24,Good,Ozone,40-037-0144,1,2020
+Oregon,Josephine,41,33,2020-04-19,26,Good,PM2.5,41-033-0036,3,2020
+Massachusetts,Essex,25,9,2020-10-24,33,Good,PM2.5,25-009-5005,2,2020
+New Hampshire,Grafton,33,9,2020-02-13,40,Good,PM2.5,33-009-0010,2,2020
+Oregon,Columbia,41,9,2020-04-11,26,Good,PM2.5,41-009-0004,1,2020
+New Mexico,Rio Arriba,35,39,2020-09-04,48,Good,Ozone,35-039-0026,1,2020
+Indiana,Floyd,18,43,2020-01-05,28,Good,Ozone,18-043-1004,1,2020
+Oregon,Multnomah,41,51,2020-11-08,75,Moderate,PM2.5,41-051-0080,2,2020
+Minnesota,Lyon,27,83,2020-10-14,52,Moderate,PM2.5,27-083-4210,1,2020
+Minnesota,Saint Louis,27,137,2020-03-02,43,Good,PM2.5,27-137-7550,4,2020
+Arkansas,Polk,5,113,2020-03-09,39,Good,Ozone,05-113-0003,1,2020
+Virginia,Giles,51,71,2020-05-17,41,Good,Ozone,51-071-9991,1,2020
+Michigan,Kent,26,81,2020-08-10,53,Moderate,PM2.5,26-081-0020,2,2020
+Florida,Lee,12,71,2020-03-03,53,Moderate,PM2.5,12-071-0005,3,2020
+Wyoming,Park,56,29,2020-06-14,26,Good,PM2.5,56-029-0001,1,2020
+Puerto Rico,Catano,72,33,2020-04-23,19,Good,Ozone,72-033-0008,1,2020
+North Carolina,Caswell,37,33,2020-08-24,24,Good,Ozone,37-033-0001,1,2020
+Georgia,Washington,13,303,2020-07-02,52,Moderate,PM2.5,13-303-0001,1,2020
+Pennsylvania,York,42,133,2020-02-25,58,Moderate,PM2.5,42-133-0008,1,2020
+Washington,Stevens,53,65,2020-05-19,37,Good,PM2.5,53-065-0005,2,2020
+Idaho,Kootenai,16,55,2020-03-03,6,Good,PM2.5,16-055-0015,1,2020
+Oregon,Wallowa,41,63,2020-07-05,39,Good,PM2.5,41-063-0001,1,2020
+California,Solano,6,95,2020-08-21,87,Moderate,PM2.5,06-095-0004,3,2020
+New York,Chautauqua,36,13,2020-08-04,36,Good,Ozone,36-013-0006,1,2020
+Iowa,Polk,19,153,2020-09-21,48,Good,PM2.5,19-153-2510,3,2020
+California,El Dorado,6,17,2020-07-24,44,Good,Ozone,06-017-0020,4,2020
+Utah,Iron,49,21,2020-05-10,50,Good,Ozone,49-021-0005,1,2020
+Wyoming,Lincoln,56,23,2020-07-03,17,Good,PM10,56-023-0814,4,2020
+North Dakota,Oliver,38,65,2020-04-28,40,Good,Ozone,38-065-0002,1,2020
+Indiana,Marion,18,97,2020-07-09,61,Moderate,PM2.5,18-097-0078,5,2020
+California,Colusa,6,11,2020-04-05,30,Good,Ozone,06-011-1002,1,2020
+West Virginia,Brooke,54,9,2020-10-18,44,Good,PM2.5,54-009-0011,2,2020
+Michigan,Wexford,26,165,2020-11-04,46,Good,Ozone,26-165-9991,1,2020
+Kentucky,Bell,21,13,2020-06-03,45,Good,Ozone,21-013-0002,1,2020
+Iowa,Van Buren,19,177,2020-05-07,47,Good,Ozone,19-177-0006,1,2020
+New York,Essex,36,31,2020-08-27,35,Good,Ozone,36-031-0002,3,2020
+Virgin Islands,St John,78,20,2020-08-31,48,Good,PM2.5,78-020-0001,1,2020
+Wisconsin,Sauk,55,111,2020-05-14,34,Good,PM2.5,55-111-0007,1,2020
+Texas,El Paso,48,141,2020-10-29,39,Good,PM2.5,48-141-0044,6,2020
+Florida,Volusia,12,127,2020-02-23,48,Good,PM2.5,12-127-5002,1,2020
+North Carolina,Caswell,37,33,2020-09-09,17,Good,Ozone,37-033-0001,1,2020
+Louisiana,St. Bernard,22,87,2020-11-20,46,Good,PM2.5,22-087-0007,2,2020
+New Mexico,Sandoval,35,43,2020-01-04,33,Good,Ozone,35-043-1001,1,2020
+Texas,Harris,48,201,2020-11-22,52,Moderate,PM2.5,48-201-1034,19,2020
+Kentucky,Livingston,21,139,2020-04-25,39,Good,Ozone,21-139-0003,1,2020
+West Virginia,Wood,54,107,2020-05-13,44,Good,Ozone,54-107-1002,1,2020
+Nebraska,Knox,31,107,2020-05-14,40,Good,Ozone,31-107-9991,1,2020
+Maryland,Cecil,24,15,2020-05-09,31,Good,Ozone,24-015-0003,1,2020
+Indiana,LaPorte,18,91,2020-03-07,36,Good,Ozone,18-091-0005,3,2020
+Iowa,Linn,19,113,2020-07-27,33,Good,Ozone,19-113-0040,2,2020
+Arkansas,Crittenden,5,35,2020-10-29,24,Good,PM2.5,05-035-0005,1,2020
+Indiana,Bartholomew,18,5,2020-11-16,30,Good,Ozone,18-005-0007,2,2020
+Georgia,Washington,13,303,2020-09-26,44,Good,PM2.5,13-303-0001,1,2020
+Montana,Lake,30,47,2020-08-07,9,Good,PM2.5,30-047-9000,1,2020
+Georgia,Gwinnett,13,135,2020-07-13,47,Good,Ozone,13-135-0002,1,2020
+Colorado,Denver,8,31,2020-09-20,78,Moderate,PM2.5,08-031-0028,5,2020
+Kentucky,Greenup,21,89,2020-03-08,36,Good,Ozone,21-089-0007,1,2020
+California,Santa Cruz,6,87,2020-11-29,75,Moderate,PM2.5,06-087-1005,2,2020
+Minnesota,Becker,27,5,2020-11-05,53,Moderate,PM2.5,27-005-2013,1,2020
+New York,Saratoga,36,91,2020-04-04,37,Good,Ozone,36-091-0004,1,2020
+Alaska,Fairbanks North Star ,2,90,2020-05-23,41,Good,PM2.5,02-090-0035,3,2020
+Minnesota,Hennepin,27,53,2020-01-05,46,Good,PM2.5,27-053-0963,6,2020
+Tennessee,Wilson,47,189,2020-04-23,36,Good,Ozone,47-189-0103,1,2020
+Oklahoma,Creek,40,37,2020-12-16,19,Good,Ozone,40-037-0144,1,2020
+California,Sacramento,6,67,2020-10-17,87,Moderate,Ozone,06-067-0006,6,2020
+Utah,Iron,49,21,2020-09-28,41,Good,Ozone,49-021-0005,1,2020
+Arizona,Yavapai,4,25,2020-04-16,50,Good,Ozone,04-025-8034,1,2020
+New York,Oneida,36,65,2020-09-27,11,Good,PM2.5,36-065-2001,1,2020
+Utah,Cache,49,5,2020-01-09,37,Good,Ozone,49-005-0007,1,2020
+Michigan,Missaukee,26,113,2020-09-10,23,Good,PM2.5,26-113-0001,1,2020
+Kentucky,Bullitt,21,29,2020-05-07,45,Good,Ozone,21-029-0006,1,2020
+Georgia,Muscogee,13,215,2020-04-05,64,Moderate,PM2.5,13-215-0008,1,2020
+Tennessee,Sullivan,47,163,2020-04-11,48,Good,Ozone,47-163-2003,3,2020
+Virginia,Prince William,51,153,2020-05-20,37,Good,Ozone,51-153-0009,1,2020
+Alabama,Madison,1,89,2020-05-04,53,Moderate,PM2.5,01-089-0014,3,2020
+Illinois,Peoria,17,143,2020-11-12,51,Moderate,PM2.5,17-143-0037,1,2020
+Iowa,Scott,19,163,2020-05-17,32,Good,Ozone,19-163-0014,4,2020
+Minnesota,Ramsey,27,123,2020-09-20,37,Good,PM2.5,27-123-0871,2,2020
+Pennsylvania,Berks,42,11,2020-04-23,49,Good,PM2.5,42-011-0011,2,2020
+Connecticut,New Haven,9,9,2020-05-03,55,Moderate,PM2.5,09-009-0027,3,2020
+Texas,Harrison,48,203,2020-02-13,31,Good,Ozone,48-203-0002,1,2020
+California,Mono,6,51,2020-02-06,61,Moderate,PM2.5,06-051-0001,3,2020
+Minnesota,Scott,27,139,2020-02-12,30,Good,Ozone,27-139-0505,1,2020
+Louisiana,Livingston,22,63,2020-11-14,62,Moderate,PM2.5,22-063-0002,1,2020
+Nebraska,Sarpy,31,153,2020-10-25,48,Good,PM2.5,31-153-0007,1,2020
+Nebraska,Lancaster,31,109,2020-08-02,23,Good,Ozone,31-109-0016,1,2020
+California,San Bernardino,6,71,2020-05-15,105,Unhealthy for Sensitive Groups,Ozone,06-071-4003,16,2020
+Kentucky,Warren,21,227,2020-09-06,38,Good,Ozone,21-227-0009,1,2020
+Colorado,La Plata,8,67,2020-08-16,50,Good,Ozone,08-067-7003,3,2020
+Pennsylvania,Somerset,42,111,2020-05-10,46,Good,Ozone,42-111-9991,1,2020
+Maryland,Howard,24,27,2020-02-06,37,Good,PM2.5,24-027-0006,1,2020
+Pennsylvania,York,42,133,2020-04-26,32,Good,Ozone,42-133-0008,1,2020
+South Carolina,Richland,45,79,2020-05-14,51,Moderate,Ozone,45-079-1001,2,2020
+Louisiana,Pointe Coupee,22,77,2020-05-23,26,Good,Ozone,22-077-0001,1,2020
+Kentucky,Bell,21,13,2020-09-04,31,Good,Ozone,21-013-0002,1,2020
+Utah,Cache,49,5,2020-08-14,55,Moderate,PM2.5,49-005-0007,1,2020
+Nebraska,Cass,31,25,2020-05-24,6,Good,PM10,31-025-0002,1,2020
+Minnesota,Saint Louis,27,137,2020-02-09,52,Moderate,PM2.5,27-137-7550,5,2020
+Texas,Randall,48,381,2020-05-20,37,Good,Ozone,48-381-9991,1,2020
+South Carolina,Greenville,45,45,2020-06-06,49,Good,PM2.5,45-045-0015,2,2020
+Puerto Rico,Caguas,72,25,2020-04-18,11,Good,CO,72-025-0007,1,2020
+Colorado,Rio Blanco,8,103,2020-08-31,65,Moderate,PM2.5,08-103-0006,2,2020
+Oklahoma,Osage,40,113,2020-10-04,31,Good,Ozone,40-113-0226,1,2020
+Wyoming,Campbell,56,5,2020-07-21,42,Good,Ozone,56-005-0123,23,2020
+Wisconsin,Forest,55,41,2020-10-06,37,Good,PM2.5,55-041-0007,1,2020
+Tennessee,Sullivan,47,163,2020-03-28,57,Moderate,PM2.5,47-163-1007,3,2020
+West Virginia,Hancock,54,29,2020-03-05,36,Good,Ozone,54-029-0009,1,2020
+Minnesota,Stearns,27,145,2020-10-15,25,Good,Ozone,27-145-3052,1,2020
+Pennsylvania,Somerset,42,111,2020-10-18,34,Good,Ozone,42-111-9991,1,2020
+West Virginia,Kanawha,54,39,2020-04-01,32,Good,PM2.5,54-039-0020,1,2020
+Utah,Duchesne,49,13,2020-03-22,45,Good,Ozone,49-013-0002,2,2020
+Tennessee,Davidson,47,37,2020-04-14,37,Good,Ozone,47-037-0026,3,2020
+Texas,Karnes,48,255,2020-08-09,1,Good,NO2,48-255-1070,1,2020
+New Hampshire,Cheshire,33,5,2020-07-07,47,Good,PM2.5,33-005-0007,1,2020
+California,Calaveras,6,9,2020-04-28,40,Good,Ozone,06-009-0001,1,2020
+Mississippi,Lee,28,81,2020-04-01,43,Good,Ozone,28-081-0005,1,2020
+California,Madera,6,39,2020-02-14,64,Moderate,PM2.5,06-039-2010,2,2020
+Tennessee,Claiborne,47,25,2020-02-11,26,Good,Ozone,47-025-9991,1,2020
+Connecticut,Litchfield,9,5,2020-11-14,32,Good,PM2.5,09-005-0005,1,2020
+Alabama,Tuscaloosa,1,125,2020-12-26,21,Good,PM2.5,01-125-0004,1,2020
+Florida,Liberty,12,77,2020-02-16,28,Good,Ozone,12-077-9991,1,2020
+Virginia,Richmond City,51,760,2020-12-31,38,Good,PM2.5,51-760-0025,1,2020
+Oklahoma,Mayes,40,97,2020-04-04,14,Good,Ozone,40-097-9014,1,2020
+Nebraska,Hall,31,79,2020-12-28,31,Good,PM2.5,31-079-0005,1,2020
+Puerto Rico,Catano,72,33,2020-07-27,57,Moderate,PM2.5,72-033-0004,2,2020
+Tennessee,DeKalb,47,41,2020-12-08,28,Good,Ozone,47-041-9991,1,2020
+Idaho,Idaho,16,49,2020-01-25,25,Good,PM2.5,16-049-0003,2,2020
+Colorado,Adams,8,1,2020-03-31,45,Good,Ozone,08-001-3001,2,2020
+California,Glenn,6,21,2020-02-01,57,Moderate,PM2.5,06-021-0003,1,2020
+North Carolina,Graham,37,75,2020-08-28,16,Good,Ozone,37-075-0001,1,2020
+Pennsylvania,Dauphin,42,43,2020-02-13,32,Good,Ozone,42-043-0401,2,2020
+New York,Putnam,36,79,2020-07-12,29,Good,Ozone,36-079-0005,1,2020
+Tennessee,Sullivan,47,163,2020-05-07,42,Good,Ozone,47-163-2003,3,2020
+Mississippi,Jackson,28,59,2020-07-24,28,Good,PM2.5,28-059-0006,1,2020
+Maine,Cumberland,23,5,2020-05-15,58,Moderate,PM2.5,23-005-0029,4,2020
+Wyoming,Fremont,56,13,2020-08-12,48,Good,Ozone,56-013-0099,2,2020
+Washington,Yakima,53,77,2020-12-15,60,Moderate,PM2.5,53-077-0005,4,2020
+Puerto Rico,Ponce,72,113,2020-07-06,35,Good,PM10,72-113-0004,1,2020
+South Dakota,Minnehaha,46,99,2020-09-30,31,Good,Ozone,46-099-0008,1,2020
+Louisiana,St. Martin,22,99,2020-09-24,19,Good,Ozone,22-099-0001,1,2020
+Maryland,Prince George's,24,33,2020-09-20,37,Good,PM2.5,24-033-0030,3,2020
+Indiana,Monroe,18,105,2020-11-20,59,Moderate,PM2.5,18-105-0003,1,2020
+Michigan,St. Clair,26,147,2020-07-23,28,Good,Ozone,26-147-0005,1,2020
+South Dakota,Custer,46,33,2020-07-16,47,Good,Ozone,46-033-0132,1,2020
+Oregon,Jefferson,41,31,2020-03-21,38,Good,PM2.5,41-031-0007,1,2020
+Washington,Mason,53,45,2020-08-04,34,Good,PM2.5,53-045-0007,1,2020
+New York,Jefferson,36,45,2020-01-14,18,Good,Ozone,36-045-0002,1,2020
+Illinois,Sangamon,17,167,2020-01-25,35,Good,PM2.5,17-167-0012,1,2020
+Indiana,Tippecanoe,18,157,2020-10-16,49,Good,PM2.5,18-157-0008,1,2020
+Utah,Duchesne,49,13,2020-06-25,49,Good,Ozone,49-013-7011,2,2020
+Oklahoma,Mayes,40,97,2020-07-02,35,Good,Ozone,40-097-9014,1,2020
+Kentucky,Washington,21,229,2020-05-11,35,Good,Ozone,21-229-9991,1,2020
+California,Sacramento,6,67,2020-04-12,47,Good,PM2.5,06-067-0006,6,2020
+Illinois,Randolph,17,157,2020-11-23,49,Good,PM2.5,17-157-0001,1,2020
+South Dakota,Codington,46,29,2020-09-06,31,Good,PM2.5,46-029-0002,1,2020
+Maine,Aroostook,23,3,2020-11-18,31,Good,Ozone,23-003-9991,4,2020
+South Carolina,Aiken,45,3,2020-03-17,30,Good,Ozone,45-003-0003,1,2020
+Pennsylvania,Westmoreland,42,129,2020-02-27,31,Good,Ozone,42-129-0008,1,2020
+Louisiana,Lafourche,22,57,2020-03-14,42,Good,PM2.5,22-057-0004,1,2020
+Minnesota,Stearns,27,145,2020-01-17,52,Moderate,PM2.5,27-145-3052,1,2020
+Washington,Spokane,53,63,2020-02-21,52,Moderate,PM2.5,53-063-0021,1,2020
+Florida,Broward,12,11,2020-05-29,39,Good,PM2.5,12-011-0035,6,2020
+Wyoming,Park,56,29,2020-09-18,113,Unhealthy for Sensitive Groups,PM2.5,56-029-0001,2,2020
+New Jersey,Morris,34,27,2020-02-04,30,Good,Ozone,34-027-3001,1,2020
+Maryland,Harford,24,25,2020-10-26,33,Good,PM2.5,24-025-1001,2,2020
+California,Solano,6,95,2020-02-08,49,Good,PM2.5,06-095-0004,3,2020
+Kentucky,Boyd,21,19,2020-07-01,61,Moderate,Ozone,21-019-0017,1,2020
+Minnesota,Stearns,27,145,2020-09-14,32,Good,Ozone,27-145-3052,1,2020
+Wyoming,Teton,56,39,2020-01-15,41,Good,Ozone,56-039-1011,3,2020
+Illinois,McHenry,17,111,2020-10-14,42,Good,Ozone,17-111-0001,1,2020
+North Carolina,Mitchell,37,121,2020-02-02,8,Good,PM2.5,37-121-0004,1,2020
+Texas,Randall,48,381,2020-04-16,47,Good,Ozone,48-381-9991,1,2020
+Utah,Washington,49,53,2020-02-15,43,Good,Ozone,49-053-0130,2,2020
+California,Lake,6,33,2020-09-21,35,Good,Ozone,06-033-3002,1,2020
+Texas,Ellis,48,139,2020-01-04,33,Good,PM2.5,48-139-0016,2,2020
+Iowa,Bremer,19,17,2020-10-06,38,Good,Ozone,19-017-0011,1,2020
+New Mexico,Bernalillo,35,1,2020-12-05,66,Moderate,PM2.5,35-001-1013,5,2020
+Ohio,Scioto,39,145,2020-04-02,8,Good,PM10,39-145-0021,3,2020
+Michigan,Schoolcraft,26,153,2020-08-26,20,Good,Ozone,26-153-0001,1,2020
+California,Madera,6,39,2020-03-01,38,Good,PM2.5,06-039-2010,2,2020
+Pennsylvania,Centre,42,27,2020-08-25,56,Moderate,PM2.5,42-027-0100,2,2020
+Illinois,Sangamon,17,167,2020-03-18,36,Good,PM2.5,17-167-0012,2,2020
+Virginia,Loudoun,51,107,2020-03-05,34,Good,Ozone,51-107-1005,1,2020
+Washington,Skagit,53,57,2020-03-29,5,Good,PM2.5,53-057-0011,2,2020
+Pennsylvania,Philadelphia,42,101,2020-07-23,71,Moderate,Ozone,42-101-0024,6,2020
+Kentucky,McCracken,21,145,2020-02-09,42,Good,PM2.5,21-145-1024,1,2020
+Missouri,Lincoln,29,113,2020-09-04,33,Good,Ozone,29-113-0004,1,2020
+Louisiana,Ascension,22,5,2020-03-17,25,Good,Ozone,22-005-0004,1,2020
+Texas,Parker,48,367,2020-03-20,23,Good,Ozone,48-367-0081,1,2020
+Kentucky,Morgan,21,175,2020-05-27,26,Good,Ozone,21-175-9991,1,2020
+Kentucky,Warren,21,227,2020-11-09,34,Good,PM2.5,21-227-0009,1,2020
+Oregon,Lane,41,39,2020-09-11,740,Hazardous,PM2.5,41-039-0101,7,2020
+Louisiana,East Baton Rouge,22,33,2020-07-23,25,Good,Ozone,22-033-0009,3,2020
+South Dakota,Minnehaha,46,99,2020-10-17,28,Good,Ozone,46-099-0008,1,2020
+Minnesota,Washington,27,163,2020-08-10,27,Good,Ozone,27-163-6016,1,2020
+North Carolina,Edgecombe,37,65,2020-01-04,12,Good,PM2.5,37-065-0099,1,2020
+Idaho,Canyon,16,27,2020-03-26,32,Good,PM2.5,16-027-0002,1,2020
+Michigan,Mason,26,105,2020-10-15,25,Good,Ozone,26-105-0007,1,2020
+Pennsylvania,Erie,42,49,2020-07-13,29,Good,Ozone,42-049-0003,1,2020
+Florida,Putnam,12,107,2020-01-26,10,Good,PM10,12-107-1008,1,2020
+Ohio,Greene,39,57,2020-03-13,36,Good,Ozone,39-057-0006,1,2020
+South Dakota,Union,46,127,2020-01-26,31,Good,Ozone,46-127-0001,1,2020
+New Hampshire,Coos,33,7,2020-05-04,38,Good,Ozone,33-007-4001,2,2020
+Washington,Okanogan,53,47,2020-12-15,58,Moderate,PM2.5,53-047-0016,3,2020
+Idaho,Shoshone,16,79,2020-10-03,55,Moderate,PM2.5,16-079-0017,1,2020
+Colorado,Routt,8,107,2020-06-16,26,Good,PM10,08-107-0003,1,2020
+South Carolina,York,45,91,2020-03-22,32,Good,PM2.5,45-091-8801,2,2020
+Idaho,Benewah,16,9,2020-07-26,24,Good,PM2.5,16-009-0010,1,2020
+South Carolina,Edgefield,45,37,2020-09-30,31,Good,PM2.5,45-037-0001,1,2020
+Oregon,Jackson,41,29,2020-08-05,40,Good,Ozone,41-029-0201,4,2020
+Georgia,Murray,13,213,2020-02-15,15,Good,PM2.5,13-213-0003,1,2020
+Virginia,Prince Edward,51,147,2020-01-22,33,Good,Ozone,51-147-9991,1,2020
+Pennsylvania,Delaware,42,45,2020-09-30,31,Good,Ozone,42-045-0002,1,2020
+Oklahoma,Oklahoma,40,109,2020-02-14,33,Good,PM2.5,40-109-0097,3,2020
+California,El Dorado,6,17,2020-06-10,46,Good,Ozone,06-017-0010,4,2020
+Indiana,Greene,18,55,2020-01-04,44,Good,PM2.5,18-055-0001,1,2020
+Massachusetts,Plymouth,25,23,2020-05-24,52,Moderate,PM2.5,25-023-0005,1,2020
+Arizona,Gila,4,7,2020-03-15,40,Good,Ozone,04-007-0010,4,2020
+New York,Erie,36,29,2020-06-06,47,Good,Ozone,36-029-0002,4,2020
+Ohio,Franklin,39,49,2020-08-18,35,Good,Ozone,39-049-0029,4,2020
+Ohio,Clermont,39,25,2020-09-30,32,Good,Ozone,39-025-0022,1,2020
+Michigan,Ingham,26,65,2020-03-12,48,Good,PM2.5,26-065-0018,1,2020
+District Of Columbia,District of Columbia,11,1,2020-06-11,47,Good,PM2.5,11-001-0051,4,2020
+Michigan,Tuscola,26,157,2020-11-28,26,Good,Ozone,26-157-9991,1,2020
+Louisiana,St. Tammany,22,103,2020-08-12,41,Good,PM2.5,22-103-0002,1,2020
+Arizona,Santa Cruz,4,23,2020-08-14,26,Good,PM2.5,04-023-0004,1,2020
+Minnesota,Stearns,27,145,2020-01-29,60,Moderate,PM2.5,27-145-3052,1,2020
+Alaska,Fairbanks North Star ,2,90,2020-01-21,80,Moderate,PM2.5,02-090-0035,3,2020
+Missouri,Clinton,29,49,2020-06-30,47,Good,Ozone,29-049-0001,1,2020
+Oklahoma,Johnston,40,69,2020-03-20,25,Good,Ozone,40-069-0324,1,2020
+California,San Joaquin,6,77,2020-08-11,50,Good,PM2.5,06-077-2010,3,2020
+Michigan,Ottawa,26,139,2020-07-27,34,Good,Ozone,26-139-0005,1,2020
+Wyoming,Uinta,56,41,2020-06-10,43,Good,Ozone,56-041-0101,3,2020
+California,Kern,6,29,2020-04-04,45,Good,Ozone,06-029-0007,10,2020
+Washington,Garfield,53,23,2020-08-08,22,Good,PM2.5,53-023-0001,1,2020
+Utah,Weber,49,57,2020-04-10,47,Good,Ozone,49-057-1003,1,2020
+Arizona,Coconino,4,5,2020-03-16,45,Good,Ozone,04-005-1008,4,2020
+South Dakota,Brookings,46,11,2020-08-02,29,Good,Ozone,46-011-0003,1,2020
+Texas,Johnson,48,251,2020-07-17,33,Good,Ozone,48-251-0003,1,2020
+Texas,El Paso,48,141,2020-09-30,81,Moderate,PM10,48-141-0038,9,2020
+Texas,Ector,48,135,2020-04-27,49,Good,PM2.5,48-135-1014,1,2020
+North Dakota,Burke,38,13,2020-09-21,67,Moderate,PM2.5,38-013-0004,1,2020
+South Dakota,Meade,46,93,2020-06-06,45,Good,Ozone,46-093-0001,1,2020
+North Carolina,Hyde,37,95,2020-04-18,28,Good,PM2.5,37-095-9000,1,2020
+California,Mendocino,6,45,2020-09-25,38,Good,Ozone,06-045-0008,4,2020
+Oklahoma,Carter,40,19,2020-08-16,61,Moderate,PM2.5,40-019-0297,1,2020
+Washington,Cowlitz,53,15,2020-11-02,57,Moderate,PM2.5,53-015-0015,1,2020
+Mississippi,Lee,28,81,2020-04-17,46,Good,Ozone,28-081-0005,1,2020
+Idaho,Lemhi,16,59,2020-06-24,19,Good,PM2.5,16-059-0004,1,2020
+Nebraska,Sarpy,31,153,2020-09-23,32,Good,PM2.5,31-153-0007,1,2020
+South Dakota,Jackson,46,71,2020-03-14,33,Good,Ozone,46-071-0001,1,2020
+Mississippi,Yalobusha,28,161,2020-11-27,20,Good,Ozone,28-161-9991,1,2020
+Indiana,Carroll,18,15,2020-08-25,44,Good,Ozone,18-015-0002,1,2020
+Pennsylvania,Lycoming,42,81,2020-02-17,57,Moderate,PM2.5,42-081-0419,2,2020
+California,Lake,6,33,2020-01-27,19,Good,Ozone,06-033-3002,1,2020
+Illinois,Cook,17,31,2020-07-16,74,Moderate,Ozone,17-031-0032,14,2020
+Indiana,Lake,18,89,2020-12-07,67,Moderate,PM2.5,18-089-0034,4,2020
+Pennsylvania,Cumberland,42,41,2020-10-08,17,Good,PM2.5,42-041-0101,1,2020
+Puerto Rico,Bayamon,72,21,2020-08-20,2,Good,CO,72-021-0010,1,2020
+North Carolina,Yancey,37,199,2020-09-20,47,Good,Ozone,37-199-0004,1,2020
+West Virginia,Monongalia,54,61,2020-08-12,77,Moderate,Ozone,54-061-0003,1,2020
+New York,Hamilton,36,41,2020-10-17,33,Good,Ozone,36-041-0005,1,2020
+Pennsylvania,York,42,133,2020-10-01,33,Good,PM2.5,42-133-0008,2,2020
+Florida,Brevard,12,9,2020-03-27,56,Moderate,PM2.5,12-009-0007,2,2020
+Indiana,Brown,18,13,2020-06-13,47,Good,Ozone,18-013-0001,1,2020
+Arkansas,Polk,5,113,2020-06-11,42,Good,Ozone,05-113-0003,2,2020
+Florida,Orange,12,95,2020-01-18,36,Good,Ozone,12-095-2002,1,2020
+North Carolina,Northampton,37,131,2020-03-21,22,Good,PM2.5,37-131-0003,1,2020
+Indiana,Brown,18,13,2020-05-07,45,Good,Ozone,18-013-0001,1,2020
+Indiana,Whitley,18,183,2020-03-19,41,Good,PM2.5,18-183-0003,1,2020
+Connecticut,New Haven,9,9,2020-05-16,44,Good,Ozone,09-009-9002,3,2020
+Indiana,St. Joseph,18,141,2020-07-10,42,Good,Ozone,18-141-0010,3,2020
+Texas,Smith,48,423,2020-10-04,35,Good,Ozone,48-423-0007,1,2020
+Ohio,Cuyahoga,39,35,2020-12-03,66,Moderate,PM2.5,39-035-0073,3,2020
+Indiana,Hamilton,18,57,2020-11-14,61,Moderate,PM2.5,18-057-0008,3,2020
+Kansas,Neosho,20,133,2020-06-01,44,Good,Ozone,20-133-0003,1,2020
+Nevada,Nye,32,23,2020-09-27,36,Good,PM10,32-023-0015,4,2020
+Florida,Bay,12,5,2020-06-20,49,Good,Ozone,12-005-0006,1,2020
+North Carolina,Johnston,37,101,2020-05-09,43,Good,Ozone,37-101-0002,1,2020
+Texas,Karnes,48,255,2020-01-29,8,Good,NO2,48-255-1070,1,2020
+Florida,Putnam,12,107,2020-01-12,19,Good,PM10,12-107-1008,1,2020
+Louisiana,St. John the Baptist,22,95,2020-07-29,16,Good,Ozone,22-095-0002,1,2020
+Maryland,Carroll,24,13,2020-06-23,50,Good,Ozone,24-013-0001,1,2020
+Utah,Utah,49,49,2020-10-30,36,Good,PM2.5,49-049-4001,2,2020
+Missouri,Jackson,29,95,2020-11-27,55,Moderate,PM2.5,29-095-0034,3,2020
+Texas,Galveston,48,167,2020-10-03,48,Good,Ozone,48-167-1034,1,2020
+Rhode Island,Kent,44,3,2020-08-16,27,Good,PM2.5,44-003-0002,1,2020
+Florida,Pinellas,12,103,2020-12-23,63,Moderate,PM2.5,12-103-0018,6,2020
+California,Santa Clara,6,85,2020-01-05,47,Good,PM2.5,06-085-0006,5,2020
+Kentucky,Daviess,21,59,2020-12-25,27,Good,PM2.5,21-059-0005,1,2020
+Maine,Hancock,23,9,2020-09-30,33,Good,Ozone,23-009-0102,2,2020
+Michigan,Wexford,26,165,2020-02-23,41,Good,Ozone,26-165-9991,1,2020
+California,Sacramento,6,67,2020-06-15,31,Good,Ozone,06-067-0006,6,2020
+Indiana,St. Joseph,18,141,2020-02-01,63,Moderate,PM2.5,18-141-0015,3,2020
+Washington,Chelan,53,7,2020-03-13,32,Good,PM2.5,53-007-0010,3,2020
+Alaska,Matanuska-Susitna ,2,170,2020-09-26,7,Good,PM2.5,02-170-0008,1,2020
+California,San Joaquin,6,77,2020-01-23,73,Moderate,PM2.5,06-077-1002,3,2020
+Idaho,Jerome,16,53,2020-07-31,26,Good,PM2.5,16-053-0003,1,2020
+California,Mariposa,6,43,2020-11-29,34,Good,Ozone,06-043-0003,2,2020
+California,Placer,6,61,2020-10-19,52,Moderate,PM2.5,06-061-2003,5,2020
+Montana,Silver Bow,30,93,2020-01-29,28,Good,PM2.5,30-093-0005,1,2020
+Illinois,Macoupin,17,117,2020-03-04,38,Good,Ozone,17-117-0002,1,2020
+Virginia,Albemarle,51,3,2020-03-18,39,Good,PM2.5,51-003-0001,1,2020
+Oregon,Washington,41,67,2020-01-26,26,Good,Ozone,41-067-0005,3,2020
+Michigan,Kent,26,81,2020-01-02,42,Good,PM2.5,26-081-0020,1,2020
+Missouri,Saint Charles,29,183,2020-08-22,87,Moderate,Ozone,29-183-1002,2,2020
+Massachusetts,Hampden,25,13,2020-01-15,55,Moderate,PM2.5,25-013-0018,2,2020
+Tennessee,Sumner,47,165,2020-10-14,37,Good,Ozone,47-165-0007,1,2020
+California,Fresno,6,19,2020-03-28,51,Moderate,PM2.5,06-019-5025,11,2020
+North Carolina,Haywood,37,87,2020-02-06,2,Good,PM2.5,37-087-0035,1,2020
+Kentucky,Daviess,21,59,2020-01-24,30,Good,PM2.5,21-059-0005,1,2020
+New Mexico,Santa Fe,35,49,2020-02-14,41,Good,Ozone,35-049-0021,1,2020
+Louisiana,St. Martin,22,99,2020-09-14,21,Good,Ozone,22-099-0001,1,2020
+Illinois,McHenry,17,111,2020-04-26,54,Moderate,PM2.5,17-111-0001,1,2020
+Pennsylvania,Philadelphia,42,101,2020-12-17,35,Good,PM2.5,42-101-0075,7,2020
+New York,Onondaga,36,67,2020-03-29,36,Good,Ozone,36-067-1015,1,2020
+Ohio,Trumbull,39,155,2020-10-04,39,Good,PM2.5,39-155-0014,3,2020
+Idaho,Latah,16,57,2020-06-11,17,Good,PM2.5,16-057-0005,1,2020
+Kentucky,Morgan,21,175,2020-07-29,32,Good,Ozone,21-175-9991,1,2020
+Arkansas,Clark,5,19,2020-02-02,40,Good,Ozone,05-019-9991,1,2020
+California,Plumas,6,63,2020-11-09,61,Moderate,PM2.5,06-063-1007,2,2020
+Alabama,Russell,1,113,2020-11-21,55,Moderate,PM2.5,01-113-0003,1,2020
+Puerto Rico,Caguas,72,25,2020-06-15,4,Good,NO2,72-025-0007,1,2020
+California,Calaveras,6,9,2020-05-17,21,Good,Ozone,06-009-0001,1,2020
+South Dakota,Brookings,46,11,2020-12-23,36,Good,Ozone,46-011-0003,1,2020
+Indiana,Warrick,18,173,2020-10-03,27,Good,Ozone,18-173-0008,1,2020
+West Virginia,Gilmer,54,21,2020-03-28,40,Good,Ozone,54-021-9991,1,2020
+Illinois,Jo Daviess,17,85,2020-10-29,24,Good,Ozone,17-085-9991,1,2020
+California,Alameda,6,1,2020-10-31,80,Moderate,Ozone,06-001-2001,7,2020
+California,Tulare,6,107,2020-10-05,152,Unhealthy,PM2.5,06-107-2002,4,2020
+Alabama,Madison,1,89,2020-04-16,53,Moderate,PM2.5,01-089-0014,3,2020
+Alaska,Denali ,2,68,2020-08-09,19,Good,Ozone,02-068-0003,1,2020
+Indiana,Tippecanoe,18,157,2020-05-20,19,Good,PM2.5,18-157-0008,1,2020
+Colorado,La Plata,8,67,2020-08-12,44,Good,Ozone,08-067-7003,3,2020
+Oklahoma,Carter,40,19,2020-03-31,46,Good,Ozone,40-019-0297,1,2020
+Oregon,Grant,41,23,2020-08-13,24,Good,PM2.5,41-023-0002,1,2020
+Wyoming,Teton,56,39,2020-06-22,42,Good,Ozone,56-039-0008,3,2020
+California,San Mateo,6,81,2020-11-22,55,Moderate,PM2.5,06-081-1001,1,2020
+Texas,Rockwall,48,397,2020-01-30,19,Good,Ozone,48-397-0001,1,2020
+Iowa,Clinton,19,45,2020-03-18,56,Moderate,PM2.5,19-045-0019,2,2020
+Texas,Polk,48,373,2020-10-26,28,Good,Ozone,48-373-9991,1,2020
+Texas,Victoria,48,469,2020-01-15,22,Good,Ozone,48-469-0003,1,2020
+Arizona,Maricopa,4,13,2020-09-06,87,Moderate,Ozone,04-013-3003,29,2020
+Nevada,Washoe,32,31,2020-11-18,39,Good,Ozone,32-031-2002,7,2020
+Maryland,Charles,24,17,2020-09-26,26,Good,Ozone,24-017-0010,1,2020
+Virginia,Virginia Beach City,51,810,2020-09-27,32,Good,PM2.5,51-810-0008,1,2020
+California,Kern,6,29,2020-11-19,56,Moderate,PM2.5,06-029-0014,9,2020
+Texas,McLennan,48,309,2020-08-10,52,Moderate,PM2.5,48-309-1037,1,2020
+North Carolina,Guilford,37,81,2020-09-05,39,Good,Ozone,37-081-0013,1,2020
+Ohio,Lawrence,39,87,2020-12-03,56,Moderate,PM2.5,39-087-0012,1,2020
+Wyoming,Sublette,56,35,2020-08-24,97,Moderate,Ozone,56-035-9991,5,2020
+North Carolina,Lenoir,37,107,2020-11-27,5,Good,PM10,37-107-0004,1,2020
+Florida,Holmes,12,59,2020-07-03,52,Moderate,PM2.5,12-059-0004,1,2020
+North Dakota,McKenzie,38,53,2020-04-15,41,Good,Ozone,38-053-0002,1,2020
+Pennsylvania,Beaver,42,7,2020-03-15,38,Good,Ozone,42-007-0005,3,2020
+South Dakota,Custer,46,33,2020-01-20,42,Good,Ozone,46-033-0132,1,2020
+Virginia,Prince William,51,153,2020-02-19,34,Good,Ozone,51-153-0009,1,2020
+Oregon,Jackson,41,29,2020-11-12,55,Moderate,PM2.5,41-029-2129,4,2020
+Texas,Johnson,48,251,2020-06-05,34,Good,Ozone,48-251-0003,1,2020
+Tennessee,Maury,47,119,2020-02-28,15,Good,PM2.5,47-119-2007,1,2020
+Ohio,Portage,39,133,2020-09-05,42,Good,Ozone,39-133-1001,1,2020
+Tennessee,Claiborne,47,25,2020-05-07,44,Good,Ozone,47-025-9991,1,2020
+Minnesota,Carlton,27,17,2020-12-01,7,Good,PM2.5,27-017-7417,1,2020
+Arizona,Cochise,4,3,2020-06-23,71,Moderate,Ozone,04-003-8001,3,2020
+Wisconsin,Ashland,55,3,2020-12-03,36,Good,PM2.5,55-003-0010,1,2020
+Tennessee,Sullivan,47,163,2020-11-25,33,Good,PM2.5,47-163-1007,1,2020
+Colorado,Garfield,8,45,2020-06-27,97,Moderate,Ozone,08-045-0021,5,2020
+Texas,Jefferson,48,245,2020-12-31,30,Good,Ozone,48-245-0102,7,2020
+Tennessee,Madison,47,113,2020-06-19,48,Good,PM2.5,47-113-0010,1,2020
+Alaska,Juneau ,2,110,2020-07-15,5,Good,PM10,02-110-0004,1,2020
+Iowa,Clinton,19,45,2020-09-30,30,Good,Ozone,19-045-0021,2,2020
+Georgia,DeKalb,13,89,2020-05-24,42,Good,PM2.5,13-089-0002,2,2020
+Pennsylvania,Philadelphia,42,101,2020-05-13,48,Good,Ozone,42-101-0024,7,2020
+Colorado,Montezuma,8,83,2020-11-03,42,Good,Ozone,08-083-0101,3,2020

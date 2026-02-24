@@ -1,0 +1,12 @@
+2026-02-22 23:44:24,520-INFO-Data Loading has started
+2026-02-22 23:44:32,502-INFO-Data Loading has started
+2026-02-22 23:44:32,506-INFO-Date handling is done
+2026-02-22 23:44:32,507-INFO-Unnecesary columns are dropped
+2026-02-22 23:44:32,509-INFO-Data Type has done
+2026-02-22 23:44:32,513-INFO-Data is saved at C:\air_quality\Data\Raw_data
+2026-02-23 01:42:46,896-INFO-Data Loading has started
+2026-02-23 01:42:51,712-INFO-Data Loading has started
+2026-02-23 01:42:51,718-INFO-Date handling is done
+2026-02-23 01:42:51,721-INFO-Unnecesary columns are dropped
+2026-02-23 01:42:51,723-INFO-Data Type has done
+2026-02-23 01:42:51,730-INFO-Data is saved at C:\air_quality\Data\Raw_data

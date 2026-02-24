@@ -1,0 +1,22 @@
+2026-02-24 02:32:38,034-INFO-Feature adding is done
+2026-02-24 02:32:38,171-INFO-Feature selection is done. Selected features are: ['AQI', 'Defining Parameter', 'Number of Sites Reporting', 'Defining Site', 'Day', 'Month']
+2026-02-24 02:32:38,172-ERROR-Error while handling skewness. Error: cannot concatenate object of type '<class 'numpy.ndarray'>'; only Series and DataFrame objs are valid
+2026-02-24 02:32:38,175-ERROR-Error while Over Sampling. Error: could not convert string to float: 'PM2.5'
+2026-02-24 02:34:56,189-INFO-Feature adding is done
+2026-02-24 02:34:56,355-INFO-Feature selection is done. Selected features are: ['AQI', 'Defining Parameter', 'Number of Sites Reporting', 'Defining Site', 'Day', 'Month']
+2026-02-24 02:34:56,357-ERROR-Error while handling skewness. Error: cannot concatenate object of type '<class 'numpy.ndarray'>'; only Series and DataFrame objs are valid
+2026-02-24 02:34:56,359-ERROR-Error while Over Sampling. Error: could not convert string to float: 'PM2.5'
+2026-02-24 03:21:06,639-INFO-Feature adding is done
+2026-02-24 03:21:06,832-INFO-Feature selection is done. Selected features are: ['AQI', 'Defining Parameter', 'Number of Sites Reporting', 'Defining Site', 'Day', 'Month']
+2026-02-24 03:21:06,834-INFO-Skewnes is handled successfully. Skewed Features: ['AQI', 'Number of Sites Reporting']
+2026-02-24 03:21:06,838-ERROR-Error while Over Sampling. Error: could not convert string to float: 'PM2.5'
+2026-02-24 03:24:22,357-INFO-Feature adding is done
+2026-02-24 03:24:22,485-INFO-Feature selection is done. Selected features are: ['AQI', 'Defining Parameter', 'Number of Sites Reporting', 'Defining Site', 'Day', 'Month']
+2026-02-24 03:24:22,487-INFO-Skewnes is handled successfully. Skewed Features: ['AQI', 'Number of Sites Reporting']
+2026-02-24 03:24:25,478-INFO-Over sampling with SMOTE is done. Categories: Counter({np.int64(1): 1941, np.int64(0): 1941, np.int64(4): 1941, np.int64(3): 1941, np.int64(2): 1941})
+2026-02-24 03:24:25,478-ERROR-Error while saving data : cannot concatenate object of type '<class 'numpy.ndarray'>'; only Series and DataFrame objs are valid
+2026-02-24 03:26:10,592-INFO-Feature adding is done
+2026-02-24 03:26:10,731-INFO-Feature selection is done. Selected features are: ['AQI', 'Defining Parameter', 'Number of Sites Reporting', 'Defining Site', 'Day', 'Month']
+2026-02-24 03:26:10,733-INFO-Skewnes is handled successfully. Skewed Features: ['AQI', 'Number of Sites Reporting']
+2026-02-24 03:26:12,264-INFO-Over sampling with SMOTE is done. Categories: Counter({np.int64(1): 1941, np.int64(0): 1941, np.int64(4): 1941, np.int64(3): 1941, np.int64(2): 1941})
+2026-02-24 03:26:12,291-INFO-Engineered data is saved at C:\air_quality\Data\Engineered_Data\engineered.csv

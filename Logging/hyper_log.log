@@ -1,0 +1,28 @@
+2026-02-24 05:00:30,490-INFO-Hyperparameter tuning process has started
+2026-02-24 05:07:42,697-INFO-Hyperparameter tuning process has started
+2026-02-24 05:09:42,400-INFO-Hyperparameter tuning process has started
+2026-02-24 05:11:35,768-INFO-Hyperparameter tuning process has started
+2026-02-24 05:11:35,779-INFO-Numeric and Categorical Pipelines are done for hyperparameter tuning
+2026-02-24 05:11:35,780-INFO-Numeric and Categorical Pipelines are done for hyperparameter tuning
+2026-02-24 05:11:36,104-INFO-Random_Forest is trained successfully
+2026-02-24 05:11:36,127-INFO-Random_Forest was saved at C:\air_quality\Models\hyper_models\Random_Forest.joblib
+2026-02-24 05:11:36,142-INFO-Prediction is done for Random_Forest
+2026-02-24 05:11:36,148-INFO-Metrics for Random_Forest is saved at C:\air_quality\Metrics\Hyper_metrics
+2026-02-24 05:11:36,150-INFO-Numeric and Categorical Pipelines are done for hyperparameter tuning
+2026-02-24 05:11:36,151-INFO-Numeric and Categorical Pipelines are done for hyperparameter tuning
+2026-02-24 05:11:36,161-INFO-Decision_Tree is trained successfully
+2026-02-24 05:11:36,162-INFO-Decision_Tree was saved at C:\air_quality\Models\hyper_models\Decision_Tree.joblib
+2026-02-24 05:11:36,165-INFO-Prediction is done for Decision_Tree
+2026-02-24 05:11:36,170-INFO-Metrics for Decision_Tree is saved at C:\air_quality\Metrics\Hyper_metrics
+2026-02-24 05:11:36,171-INFO-Numeric and Categorical Pipelines are done for hyperparameter tuning
+2026-02-24 05:11:36,172-INFO-Numeric and Categorical Pipelines are done for hyperparameter tuning
+2026-02-24 05:11:37,344-INFO-OvO is trained successfully
+2026-02-24 05:11:37,350-INFO-OvO was saved at C:\air_quality\Models\hyper_models\OvO.joblib
+2026-02-24 05:11:37,354-INFO-Prediction is done for OvO
+2026-02-24 05:11:37,359-INFO-Metrics for OvO is saved at C:\air_quality\Metrics\Hyper_metrics
+2026-02-24 05:11:37,361-INFO-Numeric and Categorical Pipelines are done for hyperparameter tuning
+2026-02-24 05:11:37,362-INFO-Numeric and Categorical Pipelines are done for hyperparameter tuning
+2026-02-24 05:11:38,363-INFO-OvR is trained successfully
+2026-02-24 05:11:38,367-INFO-OvR was saved at C:\air_quality\Models\hyper_models\OvR.joblib
+2026-02-24 05:11:38,370-INFO-Prediction is done for OvR
+2026-02-24 05:11:38,377-INFO-Metrics for OvR is saved at C:\air_quality\Metrics\Hyper_metrics
